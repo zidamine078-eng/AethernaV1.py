@@ -1,0 +1,1753 @@
+domicile,exterieur,date_match_utc,resultat,buts_domicile,buts_exterieur,id_ligue,saison,cote_D,cote_N,cote_E
+Betis,Girona,2024-08-15,N,1,1,ESP1,2024-25,2.35,3.4,3.0
+Ath Bilbao,Getafe,2024-08-15,N,1,1,ESP1,2024-25,1.48,4.0,8.0
+Man United,Fulham,2024-08-16,D,1,0,ENG1,2024-25,1.6,4.2,5.25
+Las Palmas,Sevilla,2024-08-16,N,2,2,ESP1,2024-25,2.8,3.25,2.63
+Celta,Alaves,2024-08-16,D,2,1,ESP1,2024-25,2.0,3.2,4.1
+Le Havre,Paris SG,2024-08-16,E,1,4,FRA1,2024-25,7.0,4.75,1.42
+Valencia,Barcelona,2024-08-17,E,1,2,ESP1,2024-25,4.75,3.8,1.73
+Osasuna,Leganes,2024-08-17,N,1,1,ESP1,2024-25,1.85,3.3,4.5
+Brest,Marseille,2024-08-17,E,1,5,FRA1,2024-25,3.0,3.3,2.4
+Milan,Torino,2024-08-17,N,2,2,ITA1,2024-25,1.62,3.8,5.75
+Empoli,Monza,2024-08-17,N,0,0,ITA1,2024-25,2.5,3.2,3.0
+Parma,Fiorentina,2024-08-17,N,1,1,ITA1,2024-25,3.5,3.2,2.2
+Genoa,Inter,2024-08-17,N,2,2,ITA1,2024-25,6.5,4.0,1.53
+Reims,Lille,2024-08-17,E,0,2,FRA1,2024-25,3.3,3.4,2.2
+Monaco,St Etienne,2024-08-17,D,1,0,FRA1,2024-25,1.48,4.5,6.25
+West Ham,Aston Villa,2024-08-17,E,1,2,ENG1,2024-25,2.45,3.6,2.75
+Nott'm Forest,Bournemouth,2024-08-17,N,1,1,ENG1,2024-25,2.45,3.5,2.8
+Newcastle,Southampton,2024-08-17,D,1,0,ENG1,2024-25,1.36,5.25,8.0
+Everton,Brighton,2024-08-17,E,0,3,ENG1,2024-25,2.63,3.3,2.63
+Arsenal,Wolves,2024-08-17,D,2,0,ENG1,2024-25,1.18,7.5,13.0
+Ipswich,Liverpool,2024-08-17,E,0,2,ENG1,2024-25,8.5,5.5,1.33
+Auxerre,Nice,2024-08-18,D,2,1,FRA1,2024-25,3.1,3.25,2.35
+Sociedad,Vallecano,2024-08-18,E,1,2,ESP1,2024-25,1.57,3.75,7.0
+Mallorca,Real Madrid,2024-08-18,N,1,1,ESP1,2024-25,8.0,4.2,1.45
+Montpellier,Strasbourg,2024-08-18,N,1,1,FRA1,2024-25,2.0,3.3,3.75
+Toulouse,Nantes,2024-08-18,N,0,0,FRA1,2024-25,2.1,3.3,3.7
+Rennes,Lyon,2024-08-18,D,3,0,FRA1,2024-25,2.35,3.5,2.9
+Angers,Lens,2024-08-18,E,0,1,FRA1,2024-25,5.75,3.8,1.62
+Lazio,Venezia,2024-08-18,D,3,1,ITA1,2024-25,1.48,4.1,7.5
+Cagliari,Roma,2024-08-18,N,0,0,ITA1,2024-25,4.1,3.4,1.95
+Verona,Napoli,2024-08-18,D,3,0,ITA1,2024-25,4.75,3.6,1.75
+Bologna,Udinese,2024-08-18,N,1,1,ITA1,2024-25,1.91,3.4,4.33
+Chelsea,Man City,2024-08-18,E,0,2,ENG1,2024-25,4.1,3.9,1.8
+Brentford,Crystal Palace,2024-08-18,D,2,1,ENG1,2024-25,2.4,3.4,2.9
+Villarreal,Ath Madrid,2024-08-19,N,2,2,ESP1,2024-25,3.3,3.7,2.1
+Lecce,Atalanta,2024-08-19,E,0,4,ITA1,2024-25,4.2,3.7,1.85
+Leicester,Tottenham,2024-08-19,N,1,1,ENG1,2024-25,5.0,4.33,1.62
+Valladolid,Espanol,2024-08-19,D,1,0,ESP1,2024-25,2.38,3.0,3.4
+Juventus,Como,2024-08-19,D,3,0,ITA1,2024-25,1.33,5.0,9.5
+Sevilla,Villarreal,2024-08-23,E,1,2,ESP1,2024-25,2.4,3.6,2.8
+Celta,Valencia,2024-08-23,D,3,1,ESP1,2024-25,2.1,3.4,3.6
+Paris SG,Montpellier,2024-08-23,D,6,0,FRA1,2024-25,1.25,7.0,10.0
+M'gladbach,Leverkusen,2024-08-23,E,2,3,GER1,2024-25,5.25,4.5,1.55
+Crystal Palace,West Ham,2024-08-24,E,0,2,ENG1,2024-25,2.15,3.6,3.2
+Parma,Milan,2024-08-24,D,2,1,ITA1,2024-25,4.75,3.9,1.7
+Udinese,Lazio,2024-08-24,D,2,1,ITA1,2024-25,3.3,3.1,2.35
+Inter,Lecce,2024-08-24,D,2,0,ITA1,2024-25,1.2,7.0,13.0
+Monza,Genoa,2024-08-24,E,0,1,ITA1,2024-25,2.6,3.1,2.88
+St Etienne,Le Havre,2024-08-24,E,0,2,FRA1,2024-25,2.1,3.4,3.5
+Brighton,Man United,2024-08-24,D,2,1,ENG1,2024-25,2.5,3.7,2.63
+Augsburg,Werder Bremen,2024-08-24,N,2,2,GER1,2024-25,2.2,3.6,3.1
+Osasuna,Mallorca,2024-08-24,D,1,0,ESP1,2024-25,2.45,3.1,3.1
+Barcelona,Ath Bilbao,2024-08-24,D,2,1,ESP1,2024-25,1.62,4.2,5.0
+Getafe,Vallecano,2024-08-24,N,0,0,ESP1,2024-25,2.45,3.0,3.2
+Aston Villa,Arsenal,2024-08-24,E,0,2,ENG1,2024-25,4.33,3.8,1.75
+Espanol,Sociedad,2024-08-24,E,0,1,ESP1,2024-25,3.9,3.2,2.05
+Mainz,Union Berlin,2024-08-24,N,1,1,GER1,2024-25,2.0,3.4,3.9
+Lille,Angers,2024-08-24,D,2,0,FRA1,2024-25,1.36,4.75,9.0
+Freiburg,Stuttgart,2024-08-24,D,3,1,GER1,2024-25,3.5,3.6,2.05
+Hoffenheim,Holstein Kiel,2024-08-24,D,3,2,GER1,2024-25,1.65,4.5,4.5
+RB Leipzig,Bochum,2024-08-24,D,1,0,GER1,2024-25,1.25,7.0,9.0
+Lyon,Monaco,2024-08-24,E,0,2,FRA1,2024-25,2.5,3.8,2.6
+Southampton,Nott'm Forest,2024-08-24,E,0,1,ENG1,2024-25,2.55,3.3,2.8
+Man City,Ipswich,2024-08-24,D,4,1,ENG1,2024-25,1.08,12.0,21.0
+Fulham,Leicester,2024-08-24,D,2,1,ENG1,2024-25,1.8,3.75,4.2
+Dortmund,Ein Frankfurt,2024-08-24,D,2,0,GER1,2024-25,1.7,4.1,4.5
+Tottenham,Everton,2024-08-24,D,4,0,ENG1,2024-25,1.44,4.75,6.5
+Marseille,Reims,2024-08-25,N,2,2,FRA1,2024-25,1.53,4.5,5.5
+Lens,Brest,2024-08-25,D,2,0,FRA1,2024-25,1.8,3.7,4.5
+Strasbourg,Rennes,2024-08-25,D,3,1,FRA1,2024-25,3.1,3.5,2.25
+Nice,Toulouse,2024-08-25,N,1,1,FRA1,2024-25,1.85,3.4,4.5
+Nantes,Auxerre,2024-08-25,D,2,0,FRA1,2024-25,2.25,3.3,3.25
+St Pauli,Heidenheim,2024-08-25,E,0,2,GER1,2024-25,2.1,3.5,3.4
+Napoli,Bologna,2024-08-25,D,3,0,ITA1,2024-25,1.9,3.5,4.1
+Torino,Atalanta,2024-08-25,D,2,1,ITA1,2024-25,3.2,3.1,2.38
+Wolfsburg,Bayern Munich,2024-08-25,E,2,3,GER1,2024-25,6.25,4.75,1.45
+Roma,Empoli,2024-08-25,E,1,2,ITA1,2024-25,1.5,4.33,6.5
+Bournemouth,Newcastle,2024-08-25,N,1,1,ENG1,2024-25,2.9,3.8,2.2
+Liverpool,Brentford,2024-08-25,D,2,0,ENG1,2024-25,1.27,5.75,11.0
+Real Madrid,Valladolid,2024-08-25,D,3,0,ESP1,2024-25,1.18,7.5,15.0
+Leganes,Las Palmas,2024-08-25,D,2,1,ESP1,2024-25,2.25,3.0,3.6
+Alaves,Betis,2024-08-25,N,0,0,ESP1,2024-25,2.38,3.1,3.25
+Ath Madrid,Girona,2024-08-25,D,3,0,ESP1,2024-25,1.6,4.1,5.5
+Fiorentina,Venezia,2024-08-25,N,0,0,ITA1,2024-25,1.42,4.75,7.0
+Wolves,Chelsea,2024-08-25,E,2,6,ENG1,2024-25,4.33,4.0,1.75
+Verona,Juventus,2024-08-26,E,0,3,ITA1,2024-25,5.25,3.75,1.67
+Villarreal,Celta,2024-08-26,D,4,3,ESP1,2024-25,1.91,3.4,3.8
+Cagliari,Como,2024-08-26,N,1,1,ITA1,2024-25,2.1,3.4,3.4
+Mallorca,Sevilla,2024-08-27,N,0,0,ESP1,2024-25,2.38,3.1,3.25
+Vallecano,Barcelona,2024-08-27,E,1,2,ESP1,2024-25,5.25,3.8,1.62
+Ath Bilbao,Valencia,2024-08-28,D,1,0,ESP1,2024-25,1.62,3.9,5.75
+Sociedad,Alaves,2024-08-28,E,1,2,ESP1,2024-25,1.7,3.5,5.75
+Ath Madrid,Espanol,2024-08-28,N,0,0,ESP1,2024-25,1.3,5.25,11.0
+Valladolid,Leganes,2024-08-28,N,0,0,ESP1,2024-25,2.3,3.0,3.6
+Las Palmas,Real Madrid,2024-08-29,N,1,1,ESP1,2024-25,8.0,5.0,1.38
+Girona,Osasuna,2024-08-29,D,4,0,ESP1,2024-25,1.7,4.0,4.33
+Venezia,Torino,2024-08-30,E,0,1,ITA1,2024-25,3.4,3.3,2.2
+Inter,Atalanta,2024-08-30,D,4,0,ITA1,2024-25,1.57,4.33,5.5
+Lyon,Strasbourg,2024-08-30,D,4,3,FRA1,2024-25,1.85,3.75,4.0
+Union Berlin,St Pauli,2024-08-30,D,1,0,GER1,2024-25,1.91,3.5,4.1
+Lecce,Cagliari,2024-08-31,D,1,0,ITA1,2024-25,2.25,3.2,3.4
+West Ham,Man City,2024-08-31,E,1,3,ENG1,2024-25,7.0,5.5,1.38
+Nott'm Forest,Wolves,2024-08-31,N,1,1,ENG1,2024-25,2.0,3.7,3.7
+Ein Frankfurt,Hoffenheim,2024-08-31,D,3,1,GER1,2024-25,1.8,4.2,3.9
+Valencia,Villarreal,2024-08-31,N,1,1,ESP1,2024-25,2.8,3.4,2.45
+Leganes,Mallorca,2024-08-31,E,0,1,ESP1,2024-25,2.5,3.0,3.2
+Leicester,Aston Villa,2024-08-31,E,1,2,ENG1,2024-25,4.5,4.0,1.7
+Ipswich,Fulham,2024-08-31,N,1,1,ENG1,2024-25,3.0,3.5,2.3
+Everton,Bournemouth,2024-08-31,E,2,3,ENG1,2024-25,2.75,3.4,2.55
+Brentford,Southampton,2024-08-31,D,3,1,ENG1,2024-25,1.75,3.9,4.33
+Napoli,Parma,2024-08-31,D,2,1,ITA1,2024-25,1.48,4.33,7.0
+Lazio,Milan,2024-08-31,N,2,2,ITA1,2024-25,2.9,3.4,2.4
+Bologna,Empoli,2024-08-31,N,1,1,ITA1,2024-25,1.62,3.75,6.0
+Bochum,M'gladbach,2024-08-31,E,0,2,GER1,2024-25,2.6,3.6,2.6
+Espanol,Vallecano,2024-08-31,D,2,1,ESP1,2024-25,2.8,3.0,2.8
+Ath Bilbao,Ath Madrid,2024-08-31,E,0,1,ESP1,2024-25,3.0,3.3,2.38
+Barcelona,Valladolid,2024-08-31,D,7,0,ESP1,2024-25,1.25,6.25,10.0
+Stuttgart,Mainz,2024-08-31,N,3,3,GER1,2024-25,1.62,4.33,5.25
+Werder Bremen,Dortmund,2024-08-31,N,0,0,GER1,2024-25,4.1,4.0,1.8
+Arsenal,Brighton,2024-08-31,N,1,1,ENG1,2024-25,1.33,5.5,8.5
+Leverkusen,RB Leipzig,2024-08-31,E,2,3,GER1,2024-25,1.75,4.2,4.1
+Brest,St Etienne,2024-08-31,D,4,0,FRA1,2024-25,1.8,3.8,4.33
+Montpellier,Nantes,2024-08-31,E,1,3,FRA1,2024-25,2.25,3.4,3.2
+Toulouse,Marseille,2024-08-31,E,1,3,FRA1,2024-25,3.8,3.8,1.9
+Holstein Kiel,Wolfsburg,2024-08-31,E,0,2,GER1,2024-25,3.2,3.7,2.15
+Heidenheim,Augsburg,2024-09-01,D,4,0,GER1,2024-25,2.38,3.5,2.9
+Newcastle,Tottenham,2024-09-01,D,2,1,ENG1,2024-25,2.5,4.0,2.5
+Chelsea,Crystal Palace,2024-09-01,N,1,1,ENG1,2024-25,1.6,4.33,5.0
+Bayern Munich,Freiburg,2024-09-01,D,2,0,GER1,2024-25,1.2,8.0,11.0
+Man United,Liverpool,2024-09-01,E,0,3,ENG1,2024-25,3.7,4.2,1.85
+Udinese,Como,2024-09-01,D,1,0,ITA1,2024-25,2.05,3.4,3.75
+Lille,Paris SG,2024-09-01,E,1,3,FRA1,2024-25,3.9,3.8,1.85
+Reims,Rennes,2024-09-01,D,2,1,FRA1,2024-25,2.9,3.5,2.38
+Le Havre,Auxerre,2024-09-01,D,3,1,FRA1,2024-25,2.75,3.3,2.6
+Angers,Nice,2024-09-01,E,1,4,FRA1,2024-25,4.0,3.3,2.0
+Monaco,Lens,2024-09-01,N,1,1,FRA1,2024-25,1.85,3.9,3.9
+Fiorentina,Monza,2024-09-01,N,2,2,ITA1,2024-25,1.67,3.9,5.0
+Genoa,Verona,2024-09-01,E,0,2,ITA1,2024-25,2.0,3.3,4.0
+Juventus,Roma,2024-09-01,N,0,0,ITA1,2024-25,1.75,3.6,5.0
+Osasuna,Celta,2024-09-01,D,3,2,ESP1,2024-25,2.45,3.25,3.0
+Alaves,Las Palmas,2024-09-01,D,2,0,ESP1,2024-25,1.95,3.4,4.0
+Getafe,Sociedad,2024-09-01,N,0,0,ESP1,2024-25,3.5,2.9,2.38
+Real Madrid,Betis,2024-09-01,D,2,0,ESP1,2024-25,1.29,5.75,9.5
+Sevilla,Girona,2024-09-01,E,0,2,ESP1,2024-25,2.35,3.8,2.75
+Betis,Leganes,2024-09-13,D,2,0,ESP1,2024-25,1.62,3.7,6.25
+Dortmund,Heidenheim,2024-09-13,D,4,2,GER1,2024-25,1.4,5.5,6.5
+St Etienne,Lille,2024-09-13,D,1,0,FRA1,2024-25,5.5,3.6,1.7
+Mallorca,Villarreal,2024-09-14,E,1,2,ESP1,2024-25,2.45,3.4,2.88
+Aston Villa,Everton,2024-09-14,D,3,2,ENG1,2024-25,1.5,4.2,6.5
+Man City,Brentford,2024-09-14,D,2,1,ENG1,2024-25,1.18,8.0,12.0
+Bournemouth,Chelsea,2024-09-14,E,0,1,ENG1,2024-25,3.4,3.8,2.0
+Sociedad,Real Madrid,2024-09-14,E,0,2,ESP1,2024-25,4.75,3.9,1.67
+Sevilla,Getafe,2024-09-14,D,1,0,ESP1,2024-25,2.2,3.0,3.7
+Espanol,Alaves,2024-09-14,D,3,2,ESP1,2024-25,2.63,3.2,2.8
+Marseille,Nice,2024-09-14,D,2,0,FRA1,2024-25,1.7,3.9,4.5
+Southampton,Man United,2024-09-14,E,0,3,ENG1,2024-25,4.5,4.0,1.7
+Holstein Kiel,Bayern Munich,2024-09-14,E,1,6,GER1,2024-25,11.0,7.0,1.22
+Wolfsburg,Ein Frankfurt,2024-09-14,E,1,2,GER1,2024-25,2.63,3.6,2.5
+RB Leipzig,Union Berlin,2024-09-14,N,0,0,GER1,2024-25,1.48,4.5,6.5
+M'gladbach,Stuttgart,2024-09-14,E,1,3,GER1,2024-25,2.75,4.0,2.3
+Hoffenheim,Leverkusen,2024-09-14,E,1,4,GER1,2024-25,5.75,4.5,1.48
+Freiburg,Bochum,2024-09-14,D,2,1,GER1,2024-25,1.7,3.9,5.0
+Como,Bologna,2024-09-14,N,2,2,ITA1,2024-25,3.0,3.25,2.45
+Empoli,Juventus,2024-09-14,N,0,0,ITA1,2024-25,5.25,3.6,1.7
+Milan,Venezia,2024-09-14,D,4,0,ITA1,2024-25,1.3,5.75,9.0
+Paris SG,Brest,2024-09-14,D,3,1,FRA1,2024-25,1.27,6.0,10.0
+Liverpool,Nott'm Forest,2024-09-14,E,0,1,ENG1,2024-25,1.22,6.5,12.0
+Fulham,West Ham,2024-09-14,N,1,1,ENG1,2024-25,2.38,3.25,3.0
+Crystal Palace,Leicester,2024-09-14,N,2,2,ENG1,2024-25,1.62,4.0,5.5
+Brighton,Ipswich,2024-09-14,N,0,0,ENG1,2024-25,1.38,5.0,7.5
+Auxerre,Monaco,2024-09-14,E,0,3,FRA1,2024-25,3.9,3.75,1.85
+Nantes,Reims,2024-09-15,E,1,2,FRA1,2024-25,2.38,3.4,3.0
+Strasbourg,Angers,2024-09-15,N,1,1,FRA1,2024-25,1.7,3.8,5.25
+Toulouse,Le Havre,2024-09-15,D,2,0,FRA1,2024-25,1.8,3.6,4.5
+Lens,Lyon,2024-09-15,N,0,0,FRA1,2024-25,1.8,3.75,4.33
+Monza,Inter,2024-09-15,N,1,1,ITA1,2024-25,8.0,4.75,1.4
+Tottenham,Arsenal,2024-09-15,E,0,1,ENG1,2024-25,3.0,3.5,2.3
+Wolves,Newcastle,2024-09-15,E,1,2,ENG1,2024-25,3.4,3.5,2.1
+Rennes,Montpellier,2024-09-15,D,3,0,FRA1,2024-25,1.62,4.0,5.25
+Ath Madrid,Valencia,2024-09-15,D,3,0,ESP1,2024-25,1.33,4.5,11.0
+Girona,Barcelona,2024-09-15,E,1,4,ESP1,2024-25,4.2,3.8,1.8
+Torino,Lecce,2024-09-15,N,0,0,ITA1,2024-25,1.8,3.5,4.75
+Celta,Valladolid,2024-09-15,D,3,1,ESP1,2024-25,1.67,3.75,5.5
+Mainz,Werder Bremen,2024-09-15,E,1,2,GER1,2024-25,2.0,3.7,3.5
+Augsburg,St Pauli,2024-09-15,D,3,1,GER1,2024-25,2.1,3.6,3.4
+Genoa,Roma,2024-09-15,N,1,1,ITA1,2024-25,3.25,3.3,2.25
+Cagliari,Napoli,2024-09-15,E,0,4,ITA1,2024-25,4.33,3.75,1.8
+Las Palmas,Ath Bilbao,2024-09-15,E,2,3,ESP1,2024-25,3.8,3.4,2.0
+Atalanta,Fiorentina,2024-09-15,D,3,2,ITA1,2024-25,1.8,3.6,4.5
+Vallecano,Osasuna,2024-09-16,D,3,1,ESP1,2024-25,2.05,3.1,4.0
+Lazio,Verona,2024-09-16,D,2,1,ITA1,2024-25,1.62,3.8,6.0
+Parma,Udinese,2024-09-16,E,2,3,ITA1,2024-25,2.25,3.4,3.2
+Mallorca,Sociedad,2024-09-17,D,1,0,ESP1,2024-25,2.9,2.75,3.0
+Betis,Getafe,2024-09-18,D,2,1,ESP1,2024-25,1.91,3.0,5.0
+Leganes,Ath Bilbao,2024-09-19,E,0,2,ESP1,2024-25,3.75,3.2,2.05
+Nice,St Etienne,2024-09-20,D,8,0,FRA1,2024-25,1.53,4.1,6.5
+Verona,Torino,2024-09-20,E,2,3,ITA1,2024-25,2.7,3.0,2.8
+Augsburg,Mainz,2024-09-20,E,2,3,GER1,2024-25,2.38,3.5,2.9
+Cagliari,Empoli,2024-09-20,E,0,2,ITA1,2024-25,2.15,3.4,3.4
+Alaves,Sevilla,2024-09-20,D,2,1,ESP1,2024-25,2.15,3.1,3.7
+Reims,Paris SG,2024-09-21,N,1,1,FRA1,2024-25,6.5,4.75,1.44
+Rennes,Lens,2024-09-21,N,1,1,FRA1,2024-25,2.35,3.4,3.0
+Lille,Strasbourg,2024-09-21,N,3,3,FRA1,2024-25,1.7,4.0,4.75
+Heidenheim,Freiburg,2024-09-21,E,0,3,GER1,2024-25,2.7,3.5,2.55
+Werder Bremen,Bayern Munich,2024-09-21,E,0,5,GER1,2024-25,8.0,5.5,1.36
+Union Berlin,Hoffenheim,2024-09-21,D,2,1,GER1,2024-25,2.0,3.6,3.7
+Bochum,Holstein Kiel,2024-09-21,N,2,2,GER1,2024-25,1.91,3.5,4.0
+Aston Villa,Wolves,2024-09-21,D,3,1,ENG1,2024-25,1.57,4.2,5.25
+West Ham,Chelsea,2024-09-21,E,0,3,ENG1,2024-25,3.6,3.9,1.95
+Crystal Palace,Man United,2024-09-21,N,0,0,ENG1,2024-25,2.88,3.75,2.3
+Tottenham,Brentford,2024-09-21,D,3,1,ENG1,2024-25,1.55,4.5,5.5
+Southampton,Ipswich,2024-09-21,N,1,1,ENG1,2024-25,2.25,3.5,3.2
+Liverpool,Bournemouth,2024-09-21,D,3,0,ENG1,2024-25,1.3,6.25,9.0
+Ein Frankfurt,M'gladbach,2024-09-21,D,2,0,GER1,2024-25,1.75,4.0,4.33
+Fulham,Newcastle,2024-09-21,D,3,1,ENG1,2024-25,3.0,3.4,2.4
+Leicester,Everton,2024-09-21,N,1,1,ENG1,2024-25,2.45,3.4,2.88
+Juventus,Napoli,2024-09-21,N,0,0,ITA1,2024-25,2.2,3.4,3.3
+Valladolid,Sociedad,2024-09-21,N,0,0,ESP1,2024-25,3.9,3.0,2.2
+Osasuna,Las Palmas,2024-09-21,D,2,1,ESP1,2024-25,1.9,3.4,4.2
+Valencia,Girona,2024-09-21,D,2,0,ESP1,2024-25,2.88,3.3,2.5
+Real Madrid,Espanol,2024-09-21,D,4,1,ESP1,2024-25,1.17,7.0,19.0
+Venezia,Genoa,2024-09-21,D,2,0,ITA1,2024-25,3.25,3.2,2.35
+Lecce,Parma,2024-09-21,N,2,2,ITA1,2024-25,2.2,3.5,3.25
+Vallecano,Ath Madrid,2024-09-22,N,1,1,ESP1,2024-25,5.0,3.4,1.8
+Villarreal,Barcelona,2024-09-22,E,1,5,ESP1,2024-25,3.9,3.9,1.85
+St Pauli,RB Leipzig,2024-09-22,N,0,0,GER1,2024-25,5.75,3.9,1.62
+Stuttgart,Dortmund,2024-09-22,D,5,1,GER1,2024-25,2.3,3.75,2.9
+Man City,Arsenal,2024-09-22,N,2,2,ENG1,2024-25,1.8,3.6,4.5
+Brighton,Nott'm Forest,2024-09-22,N,2,2,ENG1,2024-25,1.75,3.75,4.75
+Leverkusen,Wolfsburg,2024-09-22,D,4,3,GER1,2024-25,1.3,5.75,8.0
+Fiorentina,Lazio,2024-09-22,D,2,1,ITA1,2024-25,2.25,3.4,3.2
+Monza,Bologna,2024-09-22,E,1,2,ITA1,2024-25,3.3,3.1,2.4
+Monaco,Le Havre,2024-09-22,D,3,1,FRA1,2024-25,1.36,4.75,8.5
+Angers,Nantes,2024-09-22,N,1,1,FRA1,2024-25,3.2,3.3,2.3
+Brest,Toulouse,2024-09-22,D,2,0,FRA1,2024-25,2.15,3.5,3.4
+Montpellier,Auxerre,2024-09-22,D,3,2,FRA1,2024-25,2.3,3.3,3.2
+Lyon,Marseille,2024-09-22,E,2,3,FRA1,2024-25,2.9,3.8,2.2
+Ath Bilbao,Celta,2024-09-22,D,3,1,ESP1,2024-25,1.7,3.7,5.25
+Roma,Udinese,2024-09-22,D,3,0,ITA1,2024-25,1.62,4.2,5.25
+Getafe,Leganes,2024-09-22,N,1,1,ESP1,2024-25,2.05,2.8,4.75
+Inter,Milan,2024-09-22,E,1,2,ITA1,2024-25,1.65,4.0,5.25
+Betis,Mallorca,2024-09-23,E,1,2,ESP1,2024-25,1.85,3.3,4.75
+Real Madrid,Alaves,2024-09-24,D,3,2,ESP1,2024-25,1.2,6.5,13.0
+Atalanta,Como,2024-09-24,E,2,3,ITA1,2024-25,1.44,4.5,7.0
+Sevilla,Valladolid,2024-09-24,D,2,1,ESP1,2024-25,1.65,3.8,5.5
+Valencia,Osasuna,2024-09-24,N,0,0,ESP1,2024-25,2.0,3.1,4.0
+Girona,Vallecano,2024-09-25,N,0,0,ESP1,2024-25,1.73,3.7,4.5
+Barcelona,Getafe,2024-09-25,D,1,0,ESP1,2024-25,1.25,6.25,10.0
+Las Palmas,Betis,2024-09-26,N,1,1,ESP1,2024-25,3.1,3.1,2.38
+Celta,Ath Madrid,2024-09-26,E,0,1,ESP1,2024-25,3.8,3.7,1.91
+Espanol,Villarreal,2024-09-26,E,1,2,ESP1,2024-25,3.25,3.5,2.15
+Milan,Lecce,2024-09-27,D,3,0,ITA1,2024-25,1.33,5.75,8.0
+Paris SG,Rennes,2024-09-27,D,3,1,FRA1,2024-25,1.38,5.25,7.5
+Auxerre,Brest,2024-09-27,D,3,0,FRA1,2024-25,2.75,3.4,2.55
+Valladolid,Mallorca,2024-09-27,E,1,2,ESP1,2024-25,3.0,2.9,2.63
+Dortmund,Bochum,2024-09-27,D,4,2,GER1,2024-25,1.25,7.0,9.0
+Freiburg,St Pauli,2024-09-28,E,0,3,GER1,2024-25,1.62,4.0,5.5
+Mainz,Heidenheim,2024-09-28,E,0,2,GER1,2024-25,1.83,3.75,4.2
+M'gladbach,Union Berlin,2024-09-28,D,1,0,GER1,2024-25,2.1,3.5,3.4
+RB Leipzig,Augsburg,2024-09-28,D,4,0,GER1,2024-25,1.4,5.25,6.5
+Bayern Munich,Leverkusen,2024-09-28,N,1,1,GER1,2024-25,1.73,4.33,4.2
+Osasuna,Barcelona,2024-09-28,D,4,2,ESP1,2024-25,7.0,4.5,1.45
+Sociedad,Valencia,2024-09-28,D,3,0,ESP1,2024-25,1.85,3.25,4.75
+Vallecano,Leganes,2024-09-28,N,1,1,ESP1,2024-25,1.9,3.0,5.0
+Getafe,Alaves,2024-09-28,D,2,0,ESP1,2024-25,2.55,2.88,3.1
+Bologna,Atalanta,2024-09-28,N,1,1,ITA1,2024-25,3.0,3.3,2.4
+Udinese,Inter,2024-09-28,E,2,3,ITA1,2024-25,7.0,4.33,1.48
+Wolfsburg,Stuttgart,2024-09-28,N,2,2,GER1,2024-25,3.2,3.9,2.05
+Genoa,Juventus,2024-09-28,E,0,3,ITA1,2024-25,5.5,3.5,1.7
+Le Havre,Lille,2024-09-28,E,0,3,FRA1,2024-25,4.75,3.7,1.75
+Monaco,Montpellier,2024-09-28,D,2,1,FRA1,2024-25,1.33,5.5,7.5
+Wolves,Liverpool,2024-09-28,E,1,2,ENG1,2024-25,8.0,5.75,1.33
+Nott'm Forest,Fulham,2024-09-28,E,0,1,ENG1,2024-25,2.38,3.3,3.0
+Everton,Crystal Palace,2024-09-28,D,2,1,ENG1,2024-25,2.7,3.3,2.63
+Lens,Nice,2024-09-28,N,0,0,FRA1,2024-25,2.05,3.4,3.75
+Brentford,West Ham,2024-09-28,N,1,1,ENG1,2024-25,2.2,3.5,3.2
+Chelsea,Brighton,2024-09-28,D,4,2,ENG1,2024-25,1.73,4.2,4.2
+Newcastle,Man City,2024-09-28,N,1,1,ENG1,2024-25,5.25,4.33,1.6
+Arsenal,Leicester,2024-09-28,D,4,2,ENG1,2024-25,1.17,8.0,15.0
+Man United,Tottenham,2024-09-29,E,0,3,ENG1,2024-25,2.35,3.75,2.75
+Holstein Kiel,Ein Frankfurt,2024-09-29,E,2,4,GER1,2024-25,4.2,4.2,1.73
+Celta,Girona,2024-09-29,N,1,1,ESP1,2024-25,2.1,3.6,3.25
+Ath Bilbao,Sevilla,2024-09-29,N,1,1,ESP1,2024-25,1.7,3.7,5.0
+Betis,Espanol,2024-09-29,D,1,0,ESP1,2024-25,1.65,3.4,5.75
+Ath Madrid,Real Madrid,2024-09-29,N,1,1,ESP1,2024-25,2.8,3.3,2.5
+Napoli,Monza,2024-09-29,D,2,0,ITA1,2024-25,1.36,5.0,8.5
+Ipswich,Aston Villa,2024-09-29,N,2,2,ENG1,2024-25,4.0,3.75,1.85
+Empoli,Fiorentina,2024-09-29,N,0,0,ITA1,2024-25,3.4,3.3,2.2
+Como,Verona,2024-09-29,D,3,2,ITA1,2024-25,2.1,3.4,3.6
+Torino,Lazio,2024-09-29,E,2,3,ITA1,2024-25,2.9,3.1,2.55
+Toulouse,Lyon,2024-09-29,E,1,2,FRA1,2024-25,2.45,3.4,2.88
+Angers,Reims,2024-09-29,E,1,3,FRA1,2024-25,3.6,3.2,2.2
+Nantes,St Etienne,2024-09-29,N,2,2,FRA1,2024-25,1.73,3.8,4.75
+Strasbourg,Marseille,2024-09-29,D,1,0,FRA1,2024-25,3.4,3.9,2.0
+Hoffenheim,Werder Bremen,2024-09-29,E,3,4,GER1,2024-25,2.38,3.8,2.7
+Roma,Venezia,2024-09-29,D,2,1,ITA1,2024-25,1.4,4.75,8.0
+Parma,Cagliari,2024-09-30,E,2,3,ITA1,2024-25,2.1,3.6,3.4
+Villarreal,Las Palmas,2024-09-30,D,3,1,ESP1,2024-25,1.45,4.33,6.5
+Bournemouth,Southampton,2024-09-30,D,3,1,ENG1,2024-25,1.65,4.1,5.0
+Leganes,Valencia,2024-10-04,N,0,0,ESP1,2024-25,2.9,2.88,2.8
+Napoli,Como,2024-10-04,D,3,1,ITA1,2024-25,1.45,4.33,7.0
+Verona,Venezia,2024-10-04,D,2,1,ITA1,2024-25,2.5,3.2,2.9
+Marseille,Angers,2024-10-04,N,1,1,FRA1,2024-25,1.25,6.0,12.0
+Augsburg,M'gladbach,2024-10-04,D,2,1,GER1,2024-25,2.38,3.7,2.7
+Rennes,Monaco,2024-10-05,E,1,2,FRA1,2024-25,2.7,3.5,2.55
+Inter,Torino,2024-10-05,D,3,2,ITA1,2024-25,1.3,5.0,11.0
+Udinese,Lecce,2024-10-05,D,1,0,ITA1,2024-25,2.2,3.3,3.3
+St Etienne,Auxerre,2024-10-05,D,3,1,FRA1,2024-25,2.7,3.4,2.6
+Espanol,Mallorca,2024-10-05,D,2,1,ESP1,2024-25,3.1,3.0,2.55
+Getafe,Osasuna,2024-10-05,N,1,1,ESP1,2024-25,2.2,2.9,3.9
+Las Palmas,Celta,2024-10-05,E,0,1,ESP1,2024-25,3.1,3.5,2.25
+Valladolid,Vallecano,2024-10-05,E,1,2,ESP1,2024-25,3.1,3.0,2.5
+Real Madrid,Villarreal,2024-10-05,D,2,0,ESP1,2024-25,1.27,6.25,8.5
+Atalanta,Genoa,2024-10-05,D,5,1,ITA1,2024-25,1.45,4.75,6.5
+Lille,Toulouse,2024-10-05,D,2,1,FRA1,2024-25,1.73,4.1,4.5
+Union Berlin,Dortmund,2024-10-05,D,2,1,GER1,2024-25,3.3,3.5,2.15
+Werder Bremen,Freiburg,2024-10-05,E,0,1,GER1,2024-25,2.6,3.5,2.6
+St Pauli,Mainz,2024-10-05,E,0,3,GER1,2024-25,2.4,3.3,2.9
+Bochum,Wolfsburg,2024-10-05,E,1,3,GER1,2024-25,3.0,3.7,2.2
+Everton,Newcastle,2024-10-05,N,0,0,ENG1,2024-25,3.2,3.6,2.2
+West Ham,Ipswich,2024-10-05,D,4,1,ENG1,2024-25,1.8,3.8,4.33
+Leverkusen,Holstein Kiel,2024-10-05,N,2,2,GER1,2024-25,1.09,11.0,21.0
+Man City,Fulham,2024-10-05,D,3,2,ENG1,2024-25,1.25,7.0,9.5
+Leicester,Bournemouth,2024-10-05,D,1,0,ENG1,2024-25,3.1,3.75,2.15
+Brentford,Wolves,2024-10-05,D,5,3,ENG1,2024-25,2.05,3.6,3.4
+Arsenal,Southampton,2024-10-05,D,3,1,ENG1,2024-25,1.14,9.0,17.0
+Crystal Palace,Liverpool,2024-10-05,E,0,1,ENG1,2024-25,6.0,4.5,1.5
+Monza,Roma,2024-10-06,N,1,1,ITA1,2024-25,4.2,3.4,1.91
+Fiorentina,Milan,2024-10-06,D,2,1,ITA1,2024-25,3.1,3.6,2.2
+Bologna,Parma,2024-10-06,N,0,0,ITA1,2024-25,1.8,3.7,4.33
+Juventus,Cagliari,2024-10-06,N,1,1,ITA1,2024-25,1.38,5.0,8.0
+Lyon,Nantes,2024-10-06,D,2,0,FRA1,2024-25,1.75,3.6,4.75
+Brest,Le Havre,2024-10-06,D,2,0,FRA1,2024-25,1.8,3.6,4.5
+Strasbourg,Lens,2024-10-06,N,2,2,FRA1,2024-25,3.0,3.3,2.4
+Nice,Paris SG,2024-10-06,N,1,1,FRA1,2024-25,4.75,4.0,1.7
+Lazio,Empoli,2024-10-06,D,2,1,ITA1,2024-25,1.57,4.0,6.0
+Brighton,Tottenham,2024-10-06,D,3,2,ENG1,2024-25,2.9,4.0,2.2
+Reims,Montpellier,2024-10-06,D,4,2,FRA1,2024-25,1.8,3.8,4.33
+Aston Villa,Man United,2024-10-06,N,0,0,ENG1,2024-25,2.2,3.75,3.0
+Heidenheim,RB Leipzig,2024-10-06,E,0,1,GER1,2024-25,4.5,4.33,1.67
+Ein Frankfurt,Bayern Munich,2024-10-06,N,3,3,GER1,2024-25,5.5,4.5,1.53
+Stuttgart,Hoffenheim,2024-10-06,N,1,1,GER1,2024-25,1.3,6.0,8.0
+Girona,Ath Bilbao,2024-10-06,D,2,1,ESP1,2024-25,2.35,3.3,3.1
+Alaves,Barcelona,2024-10-06,E,0,3,ESP1,2024-25,5.25,4.5,1.57
+Sevilla,Betis,2024-10-06,D,1,0,ESP1,2024-25,2.45,3.2,3.0
+Sociedad,Ath Madrid,2024-10-06,N,1,1,ESP1,2024-25,3.3,3.2,2.3
+Chelsea,Nott'm Forest,2024-10-06,N,1,1,ENG1,2024-25,1.48,4.5,6.5
+Monaco,Lille,2024-10-18,N,0,0,FRA1,2024-25,1.91,3.6,3.8
+Dortmund,St Pauli,2024-10-18,D,2,1,GER1,2024-25,1.3,5.25,9.5
+Alaves,Valladolid,2024-10-18,E,2,3,ESP1,2024-25,1.62,3.9,5.75
+Ipswich,Everton,2024-10-19,E,0,2,ENG1,2024-25,2.38,3.3,3.0
+Tottenham,West Ham,2024-10-19,D,4,1,ENG1,2024-25,1.5,5.0,5.25
+Fulham,Aston Villa,2024-10-19,E,1,3,ENG1,2024-25,2.45,3.5,2.8
+Man United,Brentford,2024-10-19,D,2,1,ENG1,2024-25,1.7,4.2,4.5
+M'gladbach,Heidenheim,2024-10-19,D,3,2,GER1,2024-25,1.85,3.7,4.1
+Southampton,Leicester,2024-10-19,E,2,3,ENG1,2024-25,2.3,3.5,3.0
+Bournemouth,Arsenal,2024-10-19,D,2,0,ENG1,2024-25,5.0,3.9,1.65
+Bayern Munich,Stuttgart,2024-10-19,D,4,0,GER1,2024-25,1.36,5.25,7.5
+Brest,Rennes,2024-10-19,N,1,1,FRA1,2024-25,2.9,3.25,2.5
+St Etienne,Lens,2024-10-19,E,0,2,FRA1,2024-25,5.25,3.75,1.67
+Paris SG,Strasbourg,2024-10-19,D,4,2,FRA1,2024-25,1.27,5.75,10.0
+Freiburg,Augsburg,2024-10-19,D,3,1,GER1,2024-25,1.73,3.75,4.75
+Hoffenheim,Bochum,2024-10-19,D,3,1,GER1,2024-25,1.7,4.5,4.2
+Leverkusen,Ein Frankfurt,2024-10-19,D,2,1,GER1,2024-25,1.44,4.75,6.5
+Mainz,RB Leipzig,2024-10-19,E,0,2,GER1,2024-25,3.9,3.8,1.85
+Osasuna,Betis,2024-10-19,E,1,2,ESP1,2024-25,2.5,3.4,2.7
+Girona,Sociedad,2024-10-19,E,0,1,ESP1,2024-25,2.4,3.4,2.88
+Celta,Real Madrid,2024-10-19,E,1,2,ESP1,2024-25,4.75,4.5,1.6
+Newcastle,Brighton,2024-10-19,E,0,1,ENG1,2024-25,1.95,3.7,3.6
+Ath Bilbao,Espanol,2024-10-19,D,4,1,ESP1,2024-25,1.45,4.2,7.5
+Juventus,Lazio,2024-10-19,D,1,0,ITA1,2024-25,2.05,3.3,3.8
+Genoa,Bologna,2024-10-19,N,2,2,ITA1,2024-25,3.75,3.1,2.15
+Milan,Udinese,2024-10-19,D,1,0,ITA1,2024-25,1.38,4.75,8.5
+Como,Parma,2024-10-19,N,1,1,ITA1,2024-25,1.95,3.6,3.8
+Wolves,Man City,2024-10-20,E,1,2,ENG1,2024-25,8.0,6.0,1.33
+Liverpool,Chelsea,2024-10-20,D,2,1,ENG1,2024-25,1.62,4.1,5.0
+Holstein Kiel,Union Berlin,2024-10-20,E,0,2,GER1,2024-25,3.5,3.3,2.15
+Wolfsburg,Werder Bremen,2024-10-20,E,2,4,GER1,2024-25,2.1,3.6,3.3
+Barcelona,Sevilla,2024-10-20,D,5,1,ESP1,2024-25,1.3,5.75,8.0
+Ath Madrid,Leganes,2024-10-20,D,3,1,ESP1,2024-25,1.33,4.75,10.0
+Mallorca,Vallecano,2024-10-20,D,1,0,ESP1,2024-25,2.05,3.1,4.0
+Montpellier,Marseille,2024-10-20,E,0,5,FRA1,2024-25,4.33,4.0,1.73
+Toulouse,Angers,2024-10-20,N,1,1,FRA1,2024-25,1.57,3.75,6.5
+Villarreal,Getafe,2024-10-20,N,1,1,ESP1,2024-25,1.67,3.8,5.0
+Auxerre,Reims,2024-10-20,D,2,1,FRA1,2024-25,2.63,3.4,2.6
+Le Havre,Lyon,2024-10-20,E,0,4,FRA1,2024-25,3.75,3.5,2.0
+Lecce,Fiorentina,2024-10-20,E,0,6,ITA1,2024-25,3.2,3.3,2.3
+Roma,Inter,2024-10-20,E,0,1,ITA1,2024-25,4.2,3.7,1.85
+Nantes,Nice,2024-10-20,N,1,1,FRA1,2024-25,3.25,3.1,2.38
+Venezia,Atalanta,2024-10-20,E,0,2,ITA1,2024-25,5.5,4.0,1.62
+Empoli,Napoli,2024-10-20,E,0,1,ITA1,2024-25,6.0,3.5,1.67
+Cagliari,Torino,2024-10-20,D,3,2,ITA1,2024-25,2.8,3.1,2.7
+Nott'm Forest,Crystal Palace,2024-10-21,D,1,0,ENG1,2024-25,2.3,3.5,3.0
+Verona,Monza,2024-10-21,E,0,3,ITA1,2024-25,2.3,3.0,3.5
+Valencia,Las Palmas,2024-10-21,E,2,3,ESP1,2024-25,1.62,3.8,5.5
+Mainz,M'gladbach,2024-10-25,N,1,1,GER1,2024-25,2.3,3.75,2.8
+Leicester,Nott'm Forest,2024-10-25,E,1,3,ENG1,2024-25,3.0,3.3,2.4
+Torino,Como,2024-10-25,D,1,0,ITA1,2024-25,2.63,3.0,2.9
+Udinese,Cagliari,2024-10-25,D,2,0,ITA1,2024-25,2.2,3.3,3.3
+Rennes,Le Havre,2024-10-25,D,1,0,FRA1,2024-25,1.45,4.0,7.5
+Espanol,Sevilla,2024-10-25,E,0,2,ESP1,2024-25,3.0,3.25,2.4
+Valladolid,Villarreal,2024-10-26,E,1,2,ESP1,2024-25,3.5,3.75,2.0
+Vallecano,Alaves,2024-10-26,D,1,0,ESP1,2024-25,2.25,3.1,3.5
+Las Palmas,Girona,2024-10-26,D,1,0,ESP1,2024-25,2.88,3.4,2.45
+Real Madrid,Barcelona,2024-10-26,E,0,4,ESP1,2024-25,2.0,4.1,3.25
+Atalanta,Verona,2024-10-26,D,6,1,ITA1,2024-25,1.38,4.75,8.0
+Napoli,Lecce,2024-10-26,D,1,0,ITA1,2024-25,1.25,6.0,12.0
+RB Leipzig,Freiburg,2024-10-26,D,3,1,GER1,2024-25,1.73,4.1,4.5
+Everton,Fulham,2024-10-26,N,1,1,ENG1,2024-25,2.75,3.25,2.63
+Man City,Southampton,2024-10-26,D,1,0,ENG1,2024-25,1.11,10.0,17.0
+Brighton,Wolves,2024-10-26,N,2,2,ENG1,2024-25,1.62,4.5,4.5
+Brentford,Ipswich,2024-10-26,D,4,3,ENG1,2024-25,1.65,4.33,4.75
+Aston Villa,Bournemouth,2024-10-26,N,1,1,ENG1,2024-25,1.85,3.9,3.8
+Stuttgart,Holstein Kiel,2024-10-26,D,2,1,GER1,2024-25,1.22,7.5,9.5
+Werder Bremen,Leverkusen,2024-10-26,N,2,2,GER1,2024-25,5.25,5.0,1.5
+St Pauli,Wolfsburg,2024-10-26,N,0,0,GER1,2024-25,2.55,3.5,2.63
+Augsburg,Dortmund,2024-10-26,D,2,1,GER1,2024-25,3.6,4.0,1.9
+Angers,St Etienne,2024-10-26,D,4,2,FRA1,2024-25,2.45,3.3,2.9
+Reims,Brest,2024-10-26,E,1,2,FRA1,2024-25,2.15,3.5,3.25
+Lens,Lille,2024-10-26,E,0,2,FRA1,2024-25,2.3,3.4,3.1
+Chelsea,Newcastle,2024-10-27,D,2,1,ENG1,2024-25,1.73,4.33,4.2
+Lyon,Auxerre,2024-10-27,N,2,2,FRA1,2024-25,1.48,5.0,5.5
+Strasbourg,Nantes,2024-10-27,D,3,1,FRA1,2024-25,1.85,3.6,4.2
+Marseille,Paris SG,2024-10-27,E,0,3,FRA1,2024-25,3.9,3.7,1.9
+Crystal Palace,Tottenham,2024-10-27,D,1,0,ENG1,2024-25,3.9,4.0,1.83
+West Ham,Man United,2024-10-27,D,2,1,ENG1,2024-25,2.88,3.75,2.3
+Arsenal,Liverpool,2024-10-27,N,2,2,ENG1,2024-25,2.5,3.25,2.9
+Parma,Empoli,2024-10-27,N,1,1,ITA1,2024-25,2.15,3.3,3.5
+Monza,Venezia,2024-10-27,N,2,2,ITA1,2024-25,2.15,3.25,3.6
+Montpellier,Toulouse,2024-10-27,E,0,3,FRA1,2024-25,3.1,3.6,2.2
+Inter,Juventus,2024-10-27,N,4,4,ITA1,2024-25,1.72,3.5,5.0
+Fiorentina,Roma,2024-10-27,D,5,1,ITA1,2024-25,2.55,3.4,2.75
+Sociedad,Osasuna,2024-10-27,E,0,2,ESP1,2024-25,1.75,3.6,5.0
+Betis,Ath Madrid,2024-10-27,D,1,0,ESP1,2024-25,3.1,3.4,2.3
+Getafe,Valencia,2024-10-27,N,1,1,ESP1,2024-25,2.1,3.1,3.8
+Lazio,Genoa,2024-10-27,D,3,0,ITA1,2024-25,1.53,4.2,6.25
+Nice,Monaco,2024-10-27,D,2,1,FRA1,2024-25,3.2,3.5,2.2
+Leganes,Celta,2024-10-27,D,3,0,ESP1,2024-25,3.25,3.25,2.3
+Heidenheim,Hoffenheim,2024-10-27,N,0,0,GER1,2024-25,2.25,3.5,3.1
+Bochum,Bayern Munich,2024-10-27,E,0,5,GER1,2024-25,12.0,9.5,1.17
+Union Berlin,Ein Frankfurt,2024-10-27,N,1,1,GER1,2024-25,2.55,3.3,2.75
+Mallorca,Ath Bilbao,2024-10-28,N,0,0,ESP1,2024-25,2.9,3.1,2.55
+Cagliari,Bologna,2024-10-29,E,0,2,ITA1,2024-25,3.0,3.25,2.35
+Milan,Napoli,2024-10-29,E,0,2,ITA1,2024-25,2.45,3.4,2.8
+Lecce,Verona,2024-10-29,D,1,0,ITA1,2024-25,2.25,3.25,3.25
+Juventus,Parma,2024-10-30,N,2,2,ITA1,2024-25,1.4,4.75,8.0
+Atalanta,Monza,2024-10-30,D,2,0,ITA1,2024-25,1.3,5.0,10.0
+Venezia,Udinese,2024-10-30,D,3,2,ITA1,2024-25,2.7,3.25,2.65
+Empoli,Inter,2024-10-30,E,0,3,ITA1,2024-25,7.5,4.33,1.44
+Roma,Torino,2024-10-31,D,1,0,ITA1,2024-25,1.7,3.8,5.0
+Como,Lazio,2024-10-31,E,1,5,ITA1,2024-25,2.88,3.3,2.45
+Genoa,Fiorentina,2024-10-31,E,0,1,ITA1,2024-25,4.2,3.9,1.8
+Alaves,Mallorca,2024-11-01,D,1,0,ESP1,2024-25,2.25,3.0,3.4
+Leverkusen,Stuttgart,2024-11-01,N,0,0,GER1,2024-25,1.55,4.75,5.25
+Monaco,Angers,2024-11-01,E,0,1,FRA1,2024-25,1.22,6.5,12.0
+Lille,Lyon,2024-11-01,N,1,1,FRA1,2024-25,2.15,3.75,3.1
+Monza,Milan,2024-11-02,E,0,1,ITA1,2024-25,5.0,3.6,1.7
+Bologna,Lecce,2024-11-02,D,1,0,ITA1,2024-25,1.62,3.5,6.5
+Udinese,Juventus,2024-11-02,E,0,2,ITA1,2024-25,4.2,3.2,1.95
+Ein Frankfurt,Bochum,2024-11-02,D,7,2,GER1,2024-25,1.33,5.75,7.5
+Bayern Munich,Union Berlin,2024-11-02,D,3,0,GER1,2024-25,1.18,7.5,13.0
+Holstein Kiel,Heidenheim,2024-11-02,D,1,0,GER1,2024-25,2.7,3.5,2.45
+Girona,Leganes,2024-11-02,D,4,3,ESP1,2024-25,1.7,3.5,5.5
+Wolfsburg,Augsburg,2024-11-02,N,1,1,GER1,2024-25,2.0,3.75,3.5
+Dortmund,RB Leipzig,2024-11-02,D,2,1,GER1,2024-25,2.2,3.8,3.0
+Bournemouth,Man City,2024-11-02,D,2,1,ENG1,2024-25,5.5,4.2,1.57
+Newcastle,Arsenal,2024-11-02,D,1,0,ENG1,2024-25,3.75,3.75,1.95
+Ipswich,Leicester,2024-11-02,N,1,1,ENG1,2024-25,2.25,3.5,3.1
+Liverpool,Brighton,2024-11-02,D,2,1,ENG1,2024-25,1.4,5.0,7.5
+Nott'm Forest,West Ham,2024-11-02,D,3,0,ENG1,2024-25,2.15,3.5,3.4
+Southampton,Everton,2024-11-02,D,1,0,ENG1,2024-25,2.63,3.4,2.63
+Wolves,Crystal Palace,2024-11-02,N,2,2,ENG1,2024-25,2.5,3.4,2.88
+St Etienne,Strasbourg,2024-11-02,D,2,0,FRA1,2024-25,3.8,3.7,1.91
+Brest,Nice,2024-11-02,E,0,1,FRA1,2024-25,2.63,3.25,2.75
+Paris SG,Lens,2024-11-02,D,1,0,FRA1,2024-25,1.42,5.0,6.25
+Hoffenheim,St Pauli,2024-11-02,E,0,2,GER1,2024-25,1.83,3.8,4.0
+Osasuna,Valladolid,2024-11-02,D,1,0,ESP1,2024-25,1.6,3.7,6.25
+Man United,Chelsea,2024-11-03,N,1,1,ENG1,2024-25,2.6,3.5,2.6
+Ath Madrid,Las Palmas,2024-11-03,D,2,0,ESP1,2024-25,1.27,6.0,9.5
+Barcelona,Espanol,2024-11-03,D,3,1,ESP1,2024-25,1.13,9.0,19.0
+Ath Bilbao,Betis,2024-11-03,N,1,1,ESP1,2024-25,1.91,3.5,4.0
+Napoli,Atalanta,2024-11-03,E,0,3,ITA1,2024-25,2.05,3.4,3.7
+Torino,Fiorentina,2024-11-03,E,0,1,ITA1,2024-25,3.2,3.3,2.25
+Verona,Roma,2024-11-03,D,3,2,ITA1,2024-25,5.0,3.5,1.8
+Tottenham,Aston Villa,2024-11-03,D,4,1,ENG1,2024-25,1.91,4.0,3.6
+Sevilla,Sociedad,2024-11-03,E,0,2,ESP1,2024-25,2.9,3.0,2.63
+Inter,Venezia,2024-11-03,D,1,0,ITA1,2024-25,1.17,7.0,15.0
+Auxerre,Rennes,2024-11-03,D,4,0,FRA1,2024-25,3.5,3.6,2.05
+M'gladbach,Werder Bremen,2024-11-03,D,4,1,GER1,2024-25,2.1,3.8,3.2
+Freiburg,Mainz,2024-11-03,N,0,0,GER1,2024-25,1.7,3.9,4.75
+Toulouse,Reims,2024-11-03,D,1,0,FRA1,2024-25,2.0,3.5,3.75
+Nantes,Marseille,2024-11-03,E,1,2,FRA1,2024-25,3.7,3.5,2.05
+Le Havre,Montpellier,2024-11-03,D,1,0,FRA1,2024-25,2.2,3.5,3.2
+Parma,Genoa,2024-11-04,E,0,1,ITA1,2024-25,1.85,3.4,4.33
+Lazio,Cagliari,2024-11-04,D,2,1,ITA1,2024-25,1.5,3.75,7.5
+Empoli,Como,2024-11-04,D,1,0,ITA1,2024-25,2.7,3.1,2.63
+Celta,Getafe,2024-11-04,D,1,0,ESP1,2024-25,1.95,3.2,4.5
+Fulham,Brentford,2024-11-04,D,2,1,ENG1,2024-25,2.0,3.7,3.5
+Genoa,Como,2024-11-07,N,1,1,ITA1,2024-25,2.88,3.3,2.45
+Union Berlin,Freiburg,2024-11-08,N,0,0,GER1,2024-25,2.45,3.25,2.9
+Vallecano,Las Palmas,2024-11-08,E,1,3,ESP1,2024-25,1.83,3.4,4.5
+Lecce,Empoli,2024-11-08,N,1,1,ITA1,2024-25,2.4,3.0,3.3
+Marseille,Auxerre,2024-11-08,E,1,3,FRA1,2024-25,1.4,5.0,7.5
+Venezia,Parma,2024-11-09,E,1,2,ITA1,2024-25,2.55,3.4,2.7
+Liverpool,Aston Villa,2024-11-09,D,2,0,ENG1,2024-25,1.42,5.25,6.5
+Brighton,Man City,2024-11-09,D,2,1,ENG1,2024-25,4.1,4.2,1.73
+Wolves,Southampton,2024-11-09,D,2,0,ENG1,2024-25,1.91,3.75,3.75
+RB Leipzig,M'gladbach,2024-11-09,N,0,0,GER1,2024-25,1.57,4.33,5.25
+Crystal Palace,Fulham,2024-11-09,E,0,2,ENG1,2024-25,2.7,3.5,2.55
+Brentford,Bournemouth,2024-11-09,D,3,2,ENG1,2024-25,2.5,3.5,2.7
+Werder Bremen,Holstein Kiel,2024-11-09,D,2,1,GER1,2024-25,1.62,4.33,4.75
+Cagliari,Milan,2024-11-09,N,3,3,ITA1,2024-25,5.5,4.1,1.6
+Mainz,Dortmund,2024-11-09,D,3,1,GER1,2024-25,3.5,3.6,2.0
+Bochum,Leverkusen,2024-11-09,N,1,1,GER1,2024-25,9.5,6.5,1.27
+West Ham,Everton,2024-11-09,N,0,0,ENG1,2024-25,2.15,3.4,3.4
+St Pauli,Bayern Munich,2024-11-09,E,0,1,GER1,2024-25,9.0,7.0,1.25
+Juventus,Torino,2024-11-09,D,2,0,ITA1,2024-25,1.57,3.8,6.5
+Villarreal,Alaves,2024-11-09,D,3,0,ESP1,2024-25,1.62,4.0,5.5
+Strasbourg,Monaco,2024-11-09,E,1,3,FRA1,2024-25,3.4,3.7,2.0
+Lens,Nantes,2024-11-09,D,3,2,FRA1,2024-25,1.6,3.9,5.75
+Angers,Paris SG,2024-11-09,E,2,4,FRA1,2024-25,12.0,6.25,1.22
+Leganes,Sevilla,2024-11-09,D,1,0,ESP1,2024-25,2.88,3.2,2.55
+Real Madrid,Osasuna,2024-11-09,D,4,0,ESP1,2024-25,1.2,7.0,13.0
+Nott'm Forest,Newcastle,2024-11-10,E,1,3,ENG1,2024-25,2.7,3.3,2.7
+Man United,Leicester,2024-11-10,D,3,0,ENG1,2024-25,1.38,5.5,6.5
+Augsburg,Hoffenheim,2024-11-10,N,0,0,GER1,2024-25,2.05,3.75,3.25
+Sociedad,Barcelona,2024-11-10,D,1,0,ESP1,2024-25,4.75,4.1,1.65
+Valladolid,Ath Bilbao,2024-11-10,N,1,1,ESP1,2024-25,4.5,3.4,1.85
+Getafe,Girona,2024-11-10,E,0,1,ESP1,2024-25,2.45,3.2,3.0
+Montpellier,Brest,2024-11-10,D,3,1,FRA1,2024-25,3.25,3.5,2.2
+Betis,Celta,2024-11-10,N,2,2,ESP1,2024-25,1.95,3.4,4.0
+Tottenham,Ipswich,2024-11-10,E,1,2,ENG1,2024-25,1.25,6.5,9.0
+Mallorca,Ath Madrid,2024-11-10,E,0,1,ESP1,2024-25,3.6,3.1,2.2
+Heidenheim,Wolfsburg,2024-11-10,E,1,3,GER1,2024-25,2.75,3.4,2.45
+Nice,Lille,2024-11-10,N,2,2,FRA1,2024-25,2.55,3.2,2.9
+Rennes,Toulouse,2024-11-10,E,0,2,FRA1,2024-25,2.15,3.4,3.4
+Le Havre,Reims,2024-11-10,E,0,3,FRA1,2024-25,3.3,3.2,2.3
+Stuttgart,Ein Frankfurt,2024-11-10,E,2,3,GER1,2024-25,1.9,4.0,3.7
+Monza,Lazio,2024-11-10,E,0,1,ITA1,2024-25,4.1,3.8,1.83
+Roma,Bologna,2024-11-10,E,2,3,ITA1,2024-25,2.05,3.4,3.6
+Inter,Napoli,2024-11-10,N,1,1,ITA1,2024-25,1.85,3.7,4.1
+Fiorentina,Verona,2024-11-10,D,3,1,ITA1,2024-25,1.44,4.5,7.0
+Lyon,St Etienne,2024-11-10,D,1,0,FRA1,2024-25,1.33,5.5,8.0
+Atalanta,Udinese,2024-11-10,D,2,1,ITA1,2024-25,1.38,5.0,7.5
+Chelsea,Arsenal,2024-11-10,N,1,1,ENG1,2024-25,2.7,3.4,2.55
+Getafe,Valladolid,2024-11-22,D,2,0,ESP1,2024-25,1.65,3.4,6.5
+Monaco,Brest,2024-11-22,D,3,2,FRA1,2024-25,1.5,4.33,6.5
+Bayern Munich,Augsburg,2024-11-22,D,3,0,GER1,2024-25,1.13,10.0,15.0
+Paris SG,Toulouse,2024-11-22,D,3,0,FRA1,2024-25,1.36,5.5,7.0
+Valencia,Betis,2024-11-23,D,4,2,ESP1,2024-25,3.0,3.0,2.6
+Ath Madrid,Alaves,2024-11-23,D,2,1,ESP1,2024-25,1.36,4.75,9.0
+Girona,Espanol,2024-11-23,D,4,1,ESP1,2024-25,1.67,3.9,5.25
+Hoffenheim,RB Leipzig,2024-11-23,D,4,3,GER1,2024-25,3.4,3.5,2.1
+Arsenal,Nott'm Forest,2024-11-23,D,3,0,ENG1,2024-25,1.38,4.75,9.0
+Leverkusen,Heidenheim,2024-11-23,D,5,2,GER1,2024-25,1.2,6.5,15.0
+Reims,Lyon,2024-11-23,N,1,1,FRA1,2024-25,2.75,3.75,2.35
+Stuttgart,Bochum,2024-11-23,D,2,0,GER1,2024-25,1.29,6.0,9.0
+Wolfsburg,Union Berlin,2024-11-23,D,1,0,GER1,2024-25,2.3,3.3,3.2
+Verona,Inter,2024-11-23,E,0,5,ITA1,2024-25,7.0,5.25,1.38
+Celta,Barcelona,2024-11-23,N,2,2,ESP1,2024-25,4.75,4.33,1.65
+Las Palmas,Mallorca,2024-11-23,E,2,3,ESP1,2024-25,2.8,3.0,2.7
+Ein Frankfurt,Werder Bremen,2024-11-23,D,1,0,GER1,2024-25,1.7,4.1,4.5
+Leicester,Chelsea,2024-11-23,E,1,2,ENG1,2024-25,6.5,4.75,1.44
+Man City,Tottenham,2024-11-23,E,0,4,ENG1,2024-25,1.48,4.75,6.0
+St Etienne,Montpellier,2024-11-23,D,1,0,FRA1,2024-25,2.3,3.6,2.9
+Milan,Juventus,2024-11-23,N,0,0,ITA1,2024-25,2.15,3.3,3.5
+Parma,Atalanta,2024-11-23,E,1,3,ITA1,2024-25,5.0,4.2,1.62
+Dortmund,Freiburg,2024-11-23,D,4,0,GER1,2024-25,1.67,4.2,4.5
+Fulham,Wolves,2024-11-23,E,1,4,ENG1,2024-25,1.62,4.0,5.25
+Everton,Brentford,2024-11-23,N,0,0,ENG1,2024-25,2.45,3.4,2.88
+Bournemouth,Brighton,2024-11-23,E,1,2,ENG1,2024-25,2.4,3.6,2.8
+Aston Villa,Crystal Palace,2024-11-23,N,2,2,ENG1,2024-25,1.62,4.0,5.5
+Lens,Marseille,2024-11-23,E,1,3,FRA1,2024-25,2.25,3.5,3.1
+Holstein Kiel,Mainz,2024-11-24,E,0,3,GER1,2024-25,3.1,3.4,2.3
+M'gladbach,St Pauli,2024-11-24,D,2,0,GER1,2024-25,1.8,3.8,4.2
+Lille,Rennes,2024-11-24,D,1,0,FRA1,2024-25,1.91,3.6,3.9
+Ipswich,Man United,2024-11-24,N,1,1,ENG1,2024-25,5.25,4.0,1.62
+Auxerre,Angers,2024-11-24,D,1,0,FRA1,2024-25,1.8,3.7,4.33
+Nantes,Le Havre,2024-11-24,E,0,2,FRA1,2024-25,1.85,3.4,4.5
+Nice,Strasbourg,2024-11-24,D,2,1,FRA1,2024-25,1.75,3.6,4.75
+Lazio,Bologna,2024-11-24,D,3,0,ITA1,2024-25,1.9,3.5,4.2
+Napoli,Roma,2024-11-24,D,1,0,ITA1,2024-25,1.73,3.6,5.0
+Torino,Monza,2024-11-24,N,1,1,ITA1,2024-25,2.0,3.0,4.33
+Como,Fiorentina,2024-11-24,E,0,2,ITA1,2024-25,3.3,3.1,2.3
+Southampton,Liverpool,2024-11-24,E,2,3,ENG1,2024-25,11.0,5.75,1.27
+Osasuna,Villarreal,2024-11-24,N,2,2,ESP1,2024-25,2.55,3.4,2.75
+Sevilla,Vallecano,2024-11-24,D,1,0,ESP1,2024-25,2.3,3.2,3.3
+Leganes,Real Madrid,2024-11-24,E,0,3,ESP1,2024-25,7.5,4.5,1.42
+Ath Bilbao,Sociedad,2024-11-24,D,1,0,ESP1,2024-25,2.25,3.0,3.6
+Genoa,Cagliari,2024-11-24,N,2,2,ITA1,2024-25,2.63,3.1,2.9
+Newcastle,West Ham,2024-11-25,E,0,2,ENG1,2024-25,1.5,4.5,6.0
+Empoli,Udinese,2024-11-25,N,1,1,ITA1,2024-25,2.8,2.9,2.8
+Venezia,Lecce,2024-11-25,E,0,1,ITA1,2024-25,2.3,3.25,3.2
+Cagliari,Verona,2024-11-29,D,1,0,ITA1,2024-25,1.91,3.4,4.1
+Brighton,Southampton,2024-11-29,N,1,1,ENG1,2024-25,1.38,5.0,7.5
+Mallorca,Valencia,2024-11-29,D,2,1,ESP1,2024-25,2.0,3.0,4.5
+Reims,Lens,2024-11-29,E,0,2,FRA1,2024-25,3.1,3.3,2.3
+St Pauli,Holstein Kiel,2024-11-29,D,3,1,GER1,2024-25,1.67,3.75,5.25
+Brentford,Leicester,2024-11-30,D,4,1,ENG1,2024-25,1.65,4.2,4.75
+Rennes,St Etienne,2024-11-30,D,5,0,FRA1,2024-25,1.48,4.75,6.0
+Brest,Strasbourg,2024-11-30,D,3,1,FRA1,2024-25,2.2,3.4,3.3
+Paris SG,Nantes,2024-11-30,N,1,1,FRA1,2024-25,1.22,7.0,11.0
+Bologna,Venezia,2024-11-30,D,3,0,ITA1,2024-25,1.65,3.9,5.25
+Milan,Empoli,2024-11-30,D,3,0,ITA1,2024-25,1.36,4.75,9.0
+Como,Monza,2024-11-30,N,1,1,ITA1,2024-25,2.0,3.25,3.9
+Wolves,Bournemouth,2024-11-30,E,2,4,ENG1,2024-25,2.8,3.6,2.4
+West Ham,Arsenal,2024-11-30,E,2,5,ENG1,2024-25,7.0,4.5,1.45
+Dortmund,Bayern Munich,2024-11-30,N,1,1,GER1,2024-25,4.75,4.1,1.67
+Werder Bremen,Stuttgart,2024-11-30,N,2,2,GER1,2024-25,3.0,3.75,2.2
+Union Berlin,Leverkusen,2024-11-30,E,1,2,GER1,2024-25,4.75,3.7,1.75
+RB Leipzig,Wolfsburg,2024-11-30,E,1,5,GER1,2024-25,1.7,4.0,4.75
+Freiburg,M'gladbach,2024-11-30,D,3,1,GER1,2024-25,1.95,3.8,3.6
+Augsburg,Bochum,2024-11-30,D,1,0,GER1,2024-25,1.73,4.0,4.5
+Nott'm Forest,Ipswich,2024-11-30,D,1,0,ENG1,2024-25,1.7,3.8,4.75
+Barcelona,Las Palmas,2024-11-30,E,1,2,ESP1,2024-25,1.17,8.5,13.0
+Espanol,Celta,2024-11-30,D,3,1,ESP1,2024-25,3.3,3.4,2.2
+Valladolid,Ath Madrid,2024-11-30,E,0,5,ESP1,2024-25,6.0,4.2,1.53
+Crystal Palace,Newcastle,2024-11-30,N,1,1,ENG1,2024-25,2.9,3.6,2.3
+Alaves,Leganes,2024-11-30,N,1,1,ESP1,2024-25,1.8,3.4,5.0
+Udinese,Genoa,2024-12-01,E,0,2,ITA1,2024-25,2.0,3.3,4.0
+Parma,Lazio,2024-12-01,D,3,1,ITA1,2024-25,4.2,3.8,1.8
+Torino,Napoli,2024-12-01,E,0,1,ITA1,2024-25,5.0,3.4,1.8
+Lecce,Juventus,2024-12-01,N,1,1,ITA1,2024-25,5.25,3.6,1.7
+Chelsea,Aston Villa,2024-12-01,D,3,0,ENG1,2024-25,1.7,4.1,4.5
+Heidenheim,Ein Frankfurt,2024-12-01,E,0,4,GER1,2024-25,3.7,3.7,1.95
+Montpellier,Lille,2024-12-01,N,2,2,FRA1,2024-25,4.5,3.6,1.8
+Le Havre,Angers,2024-12-01,E,0,1,FRA1,2024-25,2.3,3.2,3.3
+Lyon,Nice,2024-12-01,D,4,1,FRA1,2024-25,1.91,3.8,3.7
+Toulouse,Auxerre,2024-12-01,D,2,0,FRA1,2024-25,1.7,3.6,5.25
+Marseille,Monaco,2024-12-01,D,2,1,FRA1,2024-25,2.63,3.4,2.63
+Mainz,Hoffenheim,2024-12-01,D,2,0,GER1,2024-25,2.1,3.4,3.5
+Liverpool,Man City,2024-12-01,D,2,0,ENG1,2024-25,2.1,3.6,3.3
+Man United,Everton,2024-12-01,D,4,0,ENG1,2024-25,1.53,4.2,6.0
+Tottenham,Fulham,2024-12-01,N,1,1,ENG1,2024-25,1.7,4.5,4.1
+Villarreal,Girona,2024-12-01,N,2,2,ESP1,2024-25,1.83,3.7,4.2
+Real Madrid,Getafe,2024-12-01,D,2,0,ESP1,2024-25,1.36,4.5,10.0
+Vallecano,Ath Bilbao,2024-12-01,E,1,2,ESP1,2024-25,2.8,3.1,2.7
+Sociedad,Betis,2024-12-01,D,2,0,ESP1,2024-25,1.8,3.6,4.5
+Roma,Atalanta,2024-12-02,E,0,2,ITA1,2024-25,3.2,3.5,2.2
+Sevilla,Osasuna,2024-12-02,N,1,1,ESP1,2024-25,2.1,3.4,3.5
+Leicester,West Ham,2024-12-03,D,3,1,ENG1,2024-25,2.9,3.4,2.38
+Ipswich,Crystal Palace,2024-12-03,E,0,1,ENG1,2024-25,3.0,3.4,2.35
+Mallorca,Barcelona,2024-12-03,E,1,5,ESP1,2024-25,5.75,4.33,1.53
+Everton,Wolves,2024-12-04,D,4,0,ENG1,2024-25,2.1,3.4,3.5
+Man City,Nott'm Forest,2024-12-04,D,3,0,ENG1,2024-25,1.36,4.75,9.0
+Southampton,Chelsea,2024-12-04,E,1,5,ENG1,2024-25,8.5,5.25,1.33
+Arsenal,Man United,2024-12-04,D,2,0,ENG1,2024-25,1.44,4.5,7.0
+Aston Villa,Brentford,2024-12-04,D,3,1,ENG1,2024-25,1.8,3.75,4.33
+Newcastle,Liverpool,2024-12-04,N,3,3,ENG1,2024-25,4.2,4.0,1.75
+Ath Bilbao,Real Madrid,2024-12-04,D,2,1,ESP1,2024-25,3.2,3.3,2.25
+Fulham,Brighton,2024-12-05,D,3,1,ENG1,2024-25,2.35,3.6,2.88
+Bournemouth,Tottenham,2024-12-05,D,1,0,ENG1,2024-25,2.63,3.75,2.45
+Atalanta,Milan,2024-12-06,D,2,1,ITA1,2024-25,2.15,3.4,3.3
+Inter,Parma,2024-12-06,D,3,1,ITA1,2024-25,1.18,7.0,15.0
+Stuttgart,Union Berlin,2024-12-06,D,3,2,GER1,2024-25,1.8,3.6,4.5
+Lille,Brest,2024-12-06,D,3,1,FRA1,2024-25,1.65,3.6,6.0
+Celta,Mallorca,2024-12-06,D,2,0,ESP1,2024-25,1.85,3.4,4.5
+Auxerre,Paris SG,2024-12-06,N,0,0,FRA1,2024-25,9.0,5.75,1.3
+Brentford,Newcastle,2024-12-07,D,4,2,ENG1,2024-25,2.88,3.75,2.3
+Roma,Lecce,2024-12-07,D,4,1,ITA1,2024-25,1.57,4.0,6.25
+Juventus,Bologna,2024-12-07,N,2,2,ITA1,2024-25,1.7,3.6,5.25
+Genoa,Torino,2024-12-07,N,0,0,ITA1,2024-25,2.5,3.1,3.0
+Betis,Barcelona,2024-12-07,N,2,2,ESP1,2024-25,5.0,4.5,1.57
+Valencia,Vallecano,2024-12-07,E,0,1,ESP1,2024-25,2.25,2.9,3.75
+Girona,Real Madrid,2024-12-07,E,0,3,ESP1,2024-25,4.5,3.9,1.73
+Bayern Munich,Heidenheim,2024-12-07,D,4,2,GER1,2024-25,1.1,11.0,19.0
+Bochum,Werder Bremen,2024-12-07,E,0,1,GER1,2024-25,3.2,3.5,2.2
+Aston Villa,Southampton,2024-12-07,D,1,0,ENG1,2024-25,1.36,5.5,7.0
+Holstein Kiel,RB Leipzig,2024-12-07,E,0,2,GER1,2024-25,5.75,4.2,1.57
+Leverkusen,St Pauli,2024-12-07,D,2,1,GER1,2024-25,1.25,6.5,10.0
+Ein Frankfurt,Augsburg,2024-12-07,N,2,2,GER1,2024-25,1.53,4.1,6.25
+M'gladbach,Dortmund,2024-12-07,N,1,1,GER1,2024-25,3.2,3.75,2.1
+Monaco,Toulouse,2024-12-07,D,2,0,FRA1,2024-25,1.7,3.8,5.0
+Nice,Le Havre,2024-12-07,D,2,1,FRA1,2024-25,1.6,3.75,6.0
+Angers,Lyon,2024-12-07,E,0,3,FRA1,2024-25,5.0,4.0,1.67
+Man United,Nott'm Forest,2024-12-07,E,2,3,ENG1,2024-25,1.65,3.9,5.25
+Crystal Palace,Man City,2024-12-07,N,2,2,ENG1,2024-25,5.5,4.2,1.57
+Las Palmas,Valladolid,2024-12-07,D,2,1,ESP1,2024-25,1.8,3.6,4.5
+Lens,Montpellier,2024-12-08,D,2,0,FRA1,2024-25,1.36,5.25,7.5
+Nantes,Rennes,2024-12-08,D,1,0,FRA1,2024-25,3.0,3.25,2.4
+Strasbourg,Reims,2024-12-08,N,0,0,FRA1,2024-25,2.38,3.3,3.0
+St Etienne,Marseille,2024-12-08,E,0,2,FRA1,2024-25,5.25,3.9,1.65
+Fiorentina,Cagliari,2024-12-08,D,1,0,ITA1,2024-25,1.5,4.5,6.0
+Verona,Empoli,2024-12-08,E,1,4,ITA1,2024-25,2.63,2.75,3.25
+Venezia,Como,2024-12-08,N,2,2,ITA1,2024-25,2.75,3.3,2.6
+Napoli,Lazio,2024-12-08,E,0,1,ITA1,2024-25,1.9,3.4,4.33
+Hoffenheim,Freiburg,2024-12-08,N,1,1,GER1,2024-25,2.7,3.4,2.55
+Wolfsburg,Mainz,2024-12-08,D,4,3,GER1,2024-25,2.15,3.3,3.5
+Fulham,Arsenal,2024-12-08,N,1,1,ENG1,2024-25,5.0,4.33,1.6
+Ipswich,Bournemouth,2024-12-08,E,1,2,ENG1,2024-25,3.5,3.75,2.0
+Leicester,Brighton,2024-12-08,N,2,2,ENG1,2024-25,4.5,3.8,1.73
+Tottenham,Chelsea,2024-12-08,E,3,4,ENG1,2024-25,3.4,3.9,2.0
+Leganes,Sociedad,2024-12-08,E,0,3,ESP1,2024-25,4.75,3.1,1.91
+Ath Bilbao,Villarreal,2024-12-08,D,2,0,ESP1,2024-25,1.95,3.6,3.8
+Osasuna,Alaves,2024-12-08,N,2,2,ESP1,2024-25,2.05,3.3,3.75
+Ath Madrid,Sevilla,2024-12-08,D,4,3,ESP1,2024-25,1.38,4.75,8.5
+Getafe,Espanol,2024-12-09,D,1,0,ESP1,2024-25,1.8,3.1,5.75
+West Ham,Wolves,2024-12-09,D,2,1,ENG1,2024-25,1.9,3.9,3.75
+Monza,Udinese,2024-12-09,E,1,2,ITA1,2024-25,2.7,3.0,2.88
+Toulouse,St Etienne,2024-12-13,D,2,1,FRA1,2024-25,1.36,5.0,8.5
+Valladolid,Valencia,2024-12-13,D,1,0,ESP1,2024-25,3.1,3.1,2.38
+Empoli,Torino,2024-12-13,E,0,1,ITA1,2024-25,2.7,2.88,3.0
+Freiburg,Wolfsburg,2024-12-13,D,3,2,GER1,2024-25,2.2,3.3,3.3
+Udinese,Napoli,2024-12-14,E,1,3,ITA1,2024-25,5.25,3.5,1.73
+Mainz,Bayern Munich,2024-12-14,D,2,1,GER1,2024-25,6.5,4.5,1.48
+M'gladbach,Holstein Kiel,2024-12-14,D,4,1,GER1,2024-25,1.44,4.75,6.5
+Union Berlin,Bochum,2024-12-14,E,0,2,GER1,2024-25,1.6,3.8,6.0
+St Pauli,Werder Bremen,2024-12-14,E,0,2,GER1,2024-25,2.63,3.4,2.63
+Arsenal,Everton,2024-12-14,N,0,0,ENG1,2024-25,1.22,6.5,12.0
+Liverpool,Fulham,2024-12-14,N,2,2,ENG1,2024-25,1.33,5.5,8.0
+Newcastle,Leicester,2024-12-14,D,4,0,ENG1,2024-25,1.3,6.0,8.5
+Wolves,Ipswich,2024-12-14,E,1,2,ENG1,2024-25,1.9,3.8,3.8
+Nott'm Forest,Aston Villa,2024-12-14,D,2,1,ENG1,2024-25,2.63,3.3,2.7
+Reims,Monaco,2024-12-14,N,0,0,FRA1,2024-25,3.7,3.6,2.0
+Augsburg,Leverkusen,2024-12-14,E,0,2,GER1,2024-25,5.75,4.0,1.57
+Juventus,Venezia,2024-12-14,N,2,2,ITA1,2024-25,1.3,5.25,9.0
+Auxerre,Lens,2024-12-14,N,2,2,FRA1,2024-25,3.8,3.6,1.95
+Espanol,Osasuna,2024-12-14,N,0,0,ESP1,2024-25,2.75,3.2,2.6
+Cagliari,Atalanta,2024-12-14,E,0,1,ITA1,2024-25,5.5,4.33,1.55
+Vallecano,Real Madrid,2024-12-14,N,3,3,ESP1,2024-25,6.0,3.8,1.57
+Sevilla,Celta,2024-12-14,D,1,0,ESP1,2024-25,2.2,3.25,3.3
+Marseille,Lille,2024-12-14,N,1,1,FRA1,2024-25,2.15,3.5,3.3
+Mallorca,Girona,2024-12-14,D,2,1,ESP1,2024-25,2.3,3.1,3.25
+Ath Madrid,Getafe,2024-12-15,D,1,0,ESP1,2024-25,1.4,4.33,9.0
+Heidenheim,Stuttgart,2024-12-15,E,1,3,GER1,2024-25,4.0,4.0,1.8
+Dortmund,Hoffenheim,2024-12-15,N,1,1,GER1,2024-25,1.44,5.0,6.0
+Rennes,Angers,2024-12-15,D,2,0,FRA1,2024-25,1.62,4.0,5.5
+Alaves,Ath Bilbao,2024-12-15,N,1,1,ESP1,2024-25,3.6,3.1,2.15
+Sociedad,Las Palmas,2024-12-15,N,0,0,ESP1,2024-25,1.4,4.33,8.0
+Villarreal,Betis,2024-12-15,E,1,2,ESP1,2024-25,1.75,3.8,4.33
+Barcelona,Leganes,2024-12-15,E,0,1,ESP1,2024-25,1.13,8.0,19.0
+Brest,Nantes,2024-12-15,D,4,1,FRA1,2024-25,2.05,3.4,3.6
+RB Leipzig,Ein Frankfurt,2024-12-15,D,2,1,GER1,2024-25,2.05,4.0,3.2
+Paris SG,Lyon,2024-12-15,D,3,1,FRA1,2024-25,1.4,6.0,5.75
+Le Havre,Strasbourg,2024-12-15,E,0,3,FRA1,2024-25,3.1,3.2,2.4
+Bologna,Fiorentina,2024-12-15,D,1,0,ITA1,2024-25,2.7,3.1,2.75
+Man City,Man United,2024-12-15,E,1,2,ENG1,2024-25,1.57,4.5,5.0
+Brighton,Crystal Palace,2024-12-15,E,1,3,ENG1,2024-25,1.85,3.8,3.9
+Milan,Genoa,2024-12-15,N,0,0,ITA1,2024-25,1.33,5.25,8.0
+Como,Roma,2024-12-15,D,2,0,ITA1,2024-25,3.25,3.4,2.2
+Parma,Verona,2024-12-15,E,2,3,ITA1,2024-25,1.85,3.75,4.0
+Lecce,Monza,2024-12-15,D,2,1,ITA1,2024-25,2.45,3.0,3.2
+Montpellier,Nice,2024-12-15,N,2,2,FRA1,2024-25,2.9,3.6,2.3
+Chelsea,Brentford,2024-12-15,D,2,1,ENG1,2024-25,1.33,6.0,7.5
+Southampton,Tottenham,2024-12-15,E,0,5,ENG1,2024-25,4.33,4.5,1.67
+Bournemouth,West Ham,2024-12-16,N,1,1,ENG1,2024-25,1.7,4.0,4.75
+Lazio,Inter,2024-12-16,E,0,6,ITA1,2024-25,3.6,3.4,2.1
+Villarreal,Vallecano,2024-12-18,N,1,1,ESP1,2024-25,1.8,3.6,4.5
+Espanol,Valencia,2024-12-18,N,1,1,ESP1,2024-25,2.6,3.0,3.0
+Monaco,Paris SG,2024-12-18,E,2,4,FRA1,2024-25,4.0,3.8,1.85
+Girona,Valladolid,2024-12-20,D,3,0,ESP1,2024-25,1.38,5.0,8.0
+Bayern Munich,RB Leipzig,2024-12-20,D,5,1,GER1,2024-25,1.2,7.5,11.0
+Verona,Milan,2024-12-20,E,0,1,ITA1,2024-25,5.5,4.1,1.57
+Werder Bremen,Union Berlin,2024-12-21,D,4,1,GER1,2024-25,2.05,3.3,3.75
+Ipswich,Newcastle,2024-12-21,E,0,4,ENG1,2024-25,4.75,3.75,1.73
+Stuttgart,St Pauli,2024-12-21,E,0,1,GER1,2024-25,1.45,4.75,6.5
+Holstein Kiel,Augsburg,2024-12-21,D,5,1,GER1,2024-25,3.0,3.4,2.35
+Hoffenheim,M'gladbach,2024-12-21,E,1,2,GER1,2024-25,2.3,3.6,2.9
+Ein Frankfurt,Mainz,2024-12-21,E,1,3,GER1,2024-25,1.83,4.0,3.9
+Torino,Bologna,2024-12-21,E,0,2,ITA1,2024-25,3.3,2.9,2.45
+Genoa,Napoli,2024-12-21,E,1,2,ITA1,2024-25,5.25,3.6,1.7
+Lecce,Lazio,2024-12-21,E,1,2,ITA1,2024-25,5.0,3.6,1.73
+Leverkusen,Freiburg,2024-12-21,D,5,1,GER1,2024-25,1.38,5.0,7.5
+Brentford,Nott'm Forest,2024-12-21,E,0,2,ENG1,2024-25,2.3,3.6,2.9
+Getafe,Mallorca,2024-12-21,E,0,1,ESP1,2024-25,2.3,2.75,3.9
+Osasuna,Ath Bilbao,2024-12-21,E,1,2,ESP1,2024-25,3.9,3.1,2.1
+Celta,Sociedad,2024-12-21,D,2,0,ESP1,2024-25,2.9,3.1,2.6
+Aston Villa,Man City,2024-12-21,D,2,1,ENG1,2024-25,3.25,3.7,2.1
+West Ham,Brighton,2024-12-21,N,1,1,ENG1,2024-25,2.88,3.7,2.35
+Crystal Palace,Arsenal,2024-12-21,E,1,5,ENG1,2024-25,6.25,4.2,1.55
+Barcelona,Ath Madrid,2024-12-21,E,1,2,ESP1,2024-25,1.9,3.8,3.9
+Real Madrid,Sevilla,2024-12-22,D,4,2,ESP1,2024-25,1.33,5.5,9.0
+Monza,Juventus,2024-12-22,E,1,2,ITA1,2024-25,6.25,3.5,1.65
+Atalanta,Empoli,2024-12-22,D,3,2,ITA1,2024-25,1.29,5.5,11.0
+Venezia,Cagliari,2024-12-22,D,2,1,ITA1,2024-25,2.5,3.3,2.88
+Roma,Parma,2024-12-22,D,5,0,ITA1,2024-25,1.53,4.2,6.25
+Everton,Chelsea,2024-12-22,N,0,0,ENG1,2024-25,5.0,4.2,1.62
+Leicester,Wolves,2024-12-22,E,0,3,ENG1,2024-25,2.55,3.4,2.7
+Man United,Bournemouth,2024-12-22,E,0,3,ENG1,2024-25,1.8,3.8,4.2
+Tottenham,Liverpool,2024-12-22,E,3,6,ENG1,2024-25,4.5,4.0,1.73
+Bochum,Heidenheim,2024-12-22,D,2,0,GER1,2024-25,2.3,3.5,3.0
+Wolfsburg,Dortmund,2024-12-22,E,1,3,GER1,2024-25,3.1,3.6,2.2
+Leganes,Villarreal,2024-12-22,E,2,5,ESP1,2024-25,4.2,3.4,1.91
+Las Palmas,Espanol,2024-12-22,D,1,0,ESP1,2024-25,1.85,3.6,4.33
+Fulham,Southampton,2024-12-22,N,0,0,ENG1,2024-25,1.42,4.75,7.0
+Valencia,Alaves,2024-12-22,N,2,2,ESP1,2024-25,2.25,3.1,3.5
+Betis,Vallecano,2024-12-22,N,1,1,ESP1,2024-25,1.8,3.5,4.75
+Inter,Como,2024-12-23,D,2,0,ITA1,2024-25,1.2,6.5,15.0
+Fiorentina,Udinese,2024-12-23,E,1,2,ITA1,2024-25,1.6,3.8,6.0
+Man City,Everton,2024-12-26,N,1,1,ENG1,2024-25,1.33,5.5,7.5
+Bournemouth,Crystal Palace,2024-12-26,N,0,0,ENG1,2024-25,1.9,3.8,3.8
+Chelsea,Fulham,2024-12-26,E,1,2,ENG1,2024-25,1.48,4.75,6.0
+Newcastle,Aston Villa,2024-12-26,D,3,0,ENG1,2024-25,1.91,3.8,3.75
+Nott'm Forest,Tottenham,2024-12-26,D,1,0,ENG1,2024-25,2.3,3.75,2.88
+Southampton,West Ham,2024-12-26,E,0,1,ENG1,2024-25,3.25,3.5,2.2
+Wolves,Man United,2024-12-26,D,2,0,ENG1,2024-25,3.9,3.7,1.91
+Liverpool,Leicester,2024-12-26,D,3,1,ENG1,2024-25,1.08,12.0,23.0
+Arsenal,Ipswich,2024-12-27,D,1,0,ENG1,2024-25,1.14,9.0,15.0
+Brighton,Brentford,2024-12-27,N,0,0,ENG1,2024-25,1.62,4.33,4.75
+Empoli,Genoa,2024-12-28,E,1,2,ITA1,2024-25,2.55,2.9,3.1
+Parma,Monza,2024-12-28,D,2,1,ITA1,2024-25,2.3,3.5,3.0
+Cagliari,Inter,2024-12-28,E,0,3,ITA1,2024-25,6.5,4.75,1.44
+Lazio,Atalanta,2024-12-28,N,1,1,ITA1,2024-25,3.0,3.3,2.4
+Udinese,Torino,2024-12-29,N,2,2,ITA1,2024-25,2.25,3.1,3.5
+Leicester,Man City,2024-12-29,E,0,2,ENG1,2024-25,7.5,5.5,1.36
+Crystal Palace,Southampton,2024-12-29,D,2,1,ENG1,2024-25,1.57,3.9,5.5
+Napoli,Venezia,2024-12-29,D,1,0,ITA1,2024-25,1.27,5.5,11.0
+Milan,Roma,2024-12-29,N,1,1,ITA1,2024-25,2.25,3.4,3.2
+West Ham,Liverpool,2024-12-29,E,0,5,ENG1,2024-25,7.0,5.0,1.4
+Tottenham,Wolves,2024-12-29,N,2,2,ENG1,2024-25,1.6,5.0,4.2
+Fulham,Bournemouth,2024-12-29,N,2,2,ENG1,2024-25,2.3,3.6,2.88
+Juventus,Fiorentina,2024-12-29,N,2,2,ITA1,2024-25,1.95,3.3,4.2
+Everton,Nott'm Forest,2024-12-29,E,0,2,ENG1,2024-25,2.6,3.2,2.8
+Como,Lecce,2024-12-30,D,2,0,ITA1,2024-25,1.7,3.7,5.0
+Bologna,Verona,2024-12-30,E,2,3,ITA1,2024-25,1.5,4.1,7.0
+Man United,Newcastle,2024-12-30,E,0,2,ENG1,2024-25,2.75,3.5,2.55
+Ipswich,Chelsea,2024-12-30,D,2,0,ENG1,2024-25,6.5,4.75,1.42
+Aston Villa,Brighton,2024-12-30,N,2,2,ENG1,2024-25,1.9,3.8,3.6
+Brentford,Arsenal,2025-01-01,E,1,3,ENG1,2024-25,6.5,4.75,1.44
+Nice,Rennes,2025-01-03,D,3,2,FRA1,2024-25,2.2,3.3,3.4
+Valencia,Real Madrid,2025-01-03,E,1,2,ESP1,2024-25,7.0,4.5,1.42
+Lille,Nantes,2025-01-04,N,1,1,FRA1,2024-25,1.5,4.33,6.25
+Lyon,Montpellier,2025-01-04,D,1,0,FRA1,2024-25,1.33,5.5,8.0
+Bournemouth,Everton,2025-01-04,D,1,0,ENG1,2024-25,1.73,3.75,4.75
+Crystal Palace,Chelsea,2025-01-04,N,1,1,ENG1,2024-25,3.8,3.75,1.91
+Man City,West Ham,2025-01-04,D,4,1,ENG1,2024-25,1.3,6.25,7.5
+Southampton,Brentford,2025-01-04,E,0,5,ENG1,2024-25,3.0,3.4,2.4
+Aston Villa,Leicester,2025-01-04,D,2,1,ENG1,2024-25,1.33,5.5,8.5
+Tottenham,Newcastle,2025-01-04,E,1,2,ENG1,2024-25,2.88,3.8,2.25
+Brighton,Arsenal,2025-01-04,N,1,1,ENG1,2024-25,4.33,3.75,1.8
+Venezia,Empoli,2025-01-04,N,1,1,ITA1,2024-25,2.3,3.1,3.4
+Fiorentina,Napoli,2025-01-04,E,0,3,ITA1,2024-25,2.88,3.25,2.55
+Verona,Udinese,2025-01-04,N,0,0,ITA1,2024-25,3.0,3.0,2.55
+St Etienne,Reims,2025-01-04,D,3,1,FRA1,2024-25,3.6,3.3,2.1
+Marseille,Le Havre,2025-01-05,D,5,1,FRA1,2024-25,1.3,6.0,8.0
+Strasbourg,Auxerre,2025-01-05,D,3,1,FRA1,2024-25,1.85,3.6,4.2
+Angers,Brest,2025-01-05,D,2,0,FRA1,2024-25,3.2,3.3,2.3
+Fulham,Ipswich,2025-01-05,N,2,2,ENG1,2024-25,1.55,4.2,5.75
+Liverpool,Man United,2025-01-05,N,2,2,ENG1,2024-25,1.29,6.25,8.0
+Monza,Cagliari,2025-01-05,E,1,2,ITA1,2024-25,2.4,3.25,3.0
+Lecce,Genoa,2025-01-05,N,0,0,ITA1,2024-25,2.63,3.0,2.9
+Torino,Parma,2025-01-05,N,0,0,ITA1,2024-25,1.85,3.4,4.5
+Roma,Lazio,2025-01-05,D,2,0,ITA1,2024-25,2.55,3.1,3.0
+Lens,Toulouse,2025-01-05,E,0,1,FRA1,2024-25,1.91,3.4,4.33
+Wolves,Nott'm Forest,2025-01-06,E,0,3,ENG1,2024-25,3.3,3.2,2.3
+Dortmund,Leverkusen,2025-01-10,E,2,3,GER1,2024-25,2.7,3.6,2.45
+Vallecano,Celta,2025-01-10,D,2,1,ESP1,2024-25,2.75,3.1,2.7
+Nantes,Monaco,2025-01-10,N,2,2,FRA1,2024-25,5.0,3.75,1.73
+Auxerre,Lille,2025-01-10,N,0,0,FRA1,2024-25,4.6,3.8,1.75
+Lazio,Como,2025-01-10,N,1,1,ITA1,2024-25,1.9,3.4,4.2
+Udinese,Atalanta,2025-01-11,N,0,0,ITA1,2024-25,5.25,3.8,1.65
+Heidenheim,Union Berlin,2025-01-11,D,2,0,GER1,2024-25,3.1,3.3,2.3
+Hoffenheim,Wolfsburg,2025-01-11,E,0,1,GER1,2024-25,2.35,3.6,2.88
+Mainz,Bochum,2025-01-11,D,2,0,GER1,2024-25,1.53,4.33,5.75
+St Pauli,Ein Frankfurt,2025-01-11,E,0,1,GER1,2024-25,3.7,3.5,2.05
+M'gladbach,Bayern Munich,2025-01-11,E,0,1,GER1,2024-25,7.0,5.0,1.4
+Valladolid,Betis,2025-01-11,D,1,0,ESP1,2024-25,4.5,3.5,1.83
+Milan,Cagliari,2025-01-11,N,1,1,ITA1,2024-25,1.33,5.0,9.5
+Torino,Juventus,2025-01-11,N,1,1,ITA1,2024-25,5.0,3.2,1.8
+Empoli,Lecce,2025-01-11,E,1,3,ITA1,2024-25,2.0,3.1,4.33
+Freiburg,Holstein Kiel,2025-01-11,D,3,2,GER1,2024-25,1.4,4.75,7.5
+Alaves,Girona,2025-01-11,E,0,1,ESP1,2024-25,2.75,3.1,2.75
+Sevilla,Valencia,2025-01-11,N,1,1,ESP1,2024-25,2.0,3.3,4.0
+Rennes,Marseille,2025-01-11,E,1,2,FRA1,2024-25,3.0,3.25,2.4
+Reims,Nice,2025-01-11,E,2,4,FRA1,2024-25,2.6,3.5,2.6
+Brest,Lyon,2025-01-11,D,2,1,FRA1,2024-25,3.1,3.5,2.25
+Espanol,Leganes,2025-01-11,N,1,1,ESP1,2024-25,2.1,3.0,4.0
+Le Havre,Lens,2025-01-12,E,1,2,FRA1,2024-25,5.5,3.8,1.62
+Paris SG,St Etienne,2025-01-12,D,2,1,FRA1,2024-25,1.09,9.5,23.0
+RB Leipzig,Werder Bremen,2025-01-12,D,4,2,GER1,2024-25,1.75,4.0,4.2
+Augsburg,Stuttgart,2025-01-12,E,0,1,GER1,2024-25,3.6,3.6,2.0
+Napoli,Verona,2025-01-12,D,2,0,ITA1,2024-25,1.25,5.5,13.0
+Venezia,Inter,2025-01-12,E,0,1,ITA1,2024-25,11.0,5.25,1.29
+Genoa,Parma,2025-01-12,D,1,0,ITA1,2024-25,1.91,3.5,4.0
+Ath Madrid,Osasuna,2025-01-12,D,1,0,ESP1,2024-25,1.33,5.0,10.0
+Toulouse,Strasbourg,2025-01-12,E,1,2,FRA1,2024-25,1.75,3.8,4.5
+Las Palmas,Getafe,2025-01-12,E,1,2,ESP1,2024-25,2.45,2.9,3.3
+Bologna,Roma,2025-01-12,N,2,2,ITA1,2024-25,2.8,3.2,2.6
+Montpellier,Angers,2025-01-12,E,1,3,FRA1,2024-25,2.1,3.5,3.4
+Sociedad,Villarreal,2025-01-13,D,1,0,ESP1,2024-25,2.0,3.3,4.0
+Monza,Fiorentina,2025-01-13,D,2,1,ITA1,2024-25,4.2,3.5,1.85
+Brentford,Man City,2025-01-14,N,2,2,ENG1,2024-25,4.75,4.2,1.62
+Leverkusen,Mainz,2025-01-14,D,1,0,GER1,2024-25,1.36,5.25,7.5
+Wolfsburg,M'gladbach,2025-01-14,D,5,1,GER1,2024-25,1.91,3.8,3.75
+Ein Frankfurt,Freiburg,2025-01-14,D,4,1,GER1,2024-25,1.7,4.2,4.33
+Nott'm Forest,Liverpool,2025-01-14,N,1,1,ENG1,2024-25,5.25,4.1,1.62
+Holstein Kiel,Dortmund,2025-01-14,D,4,2,GER1,2024-25,5.25,4.5,1.55
+Chelsea,Bournemouth,2025-01-14,N,2,2,ENG1,2024-25,1.48,4.75,6.0
+Atalanta,Juventus,2025-01-14,N,1,1,ITA1,2024-25,2.1,3.25,3.7
+Como,Milan,2025-01-14,E,1,2,ITA1,2024-25,4.2,3.5,1.9
+West Ham,Fulham,2025-01-14,D,3,2,ENG1,2024-25,3.0,3.4,2.38
+Everton,Aston Villa,2025-01-15,E,0,1,ENG1,2024-25,3.25,3.2,2.3
+Arsenal,Tottenham,2025-01-15,D,2,1,ENG1,2024-25,1.4,5.25,7.0
+Union Berlin,Augsburg,2025-01-15,E,0,2,GER1,2024-25,1.83,3.5,4.5
+Stuttgart,RB Leipzig,2025-01-15,D,2,1,GER1,2024-25,1.95,3.9,3.4
+Bayern Munich,Hoffenheim,2025-01-15,D,5,0,GER1,2024-25,1.13,9.0,17.0
+Newcastle,Wolves,2025-01-15,D,3,0,ENG1,2024-25,1.36,5.5,8.0
+Werder Bremen,Heidenheim,2025-01-15,N,3,3,GER1,2024-25,1.6,4.2,4.75
+Bochum,St Pauli,2025-01-15,D,1,0,GER1,2024-25,2.6,3.25,2.75
+Inter,Bologna,2025-01-15,N,2,2,ITA1,2024-25,1.48,4.2,7.0
+Leicester,Crystal Palace,2025-01-15,E,0,2,ENG1,2024-25,3.9,3.6,1.91
+Ipswich,Brighton,2025-01-16,E,0,2,ENG1,2024-25,3.9,3.7,1.91
+Man United,Southampton,2025-01-16,D,3,1,ENG1,2024-25,1.29,6.0,9.5
+Roma,Genoa,2025-01-17,D,3,1,ITA1,2024-25,1.5,4.1,6.5
+Montpellier,Monaco,2025-01-17,D,2,1,FRA1,2024-25,5.25,4.5,1.55
+Lille,Nice,2025-01-17,D,2,1,FRA1,2024-25,2.1,3.4,3.6
+Espanol,Valladolid,2025-01-17,D,2,1,ESP1,2024-25,1.75,3.4,5.25
+Ein Frankfurt,Dortmund,2025-01-17,D,2,0,GER1,2024-25,2.55,3.6,2.63
+Holstein Kiel,Hoffenheim,2025-01-18,E,1,3,GER1,2024-25,3.0,3.4,2.35
+Arsenal,Aston Villa,2025-01-18,N,2,2,ENG1,2024-25,1.5,4.1,7.0
+West Ham,Crystal Palace,2025-01-18,E,0,2,ENG1,2024-25,2.6,3.5,2.63
+Bologna,Monza,2025-01-18,D,3,1,ITA1,2024-25,1.6,3.75,6.0
+Brentford,Liverpool,2025-01-18,E,0,2,ENG1,2024-25,6.5,5.0,1.42
+Newcastle,Bournemouth,2025-01-18,E,1,4,ENG1,2024-25,1.62,4.2,5.0
+Leverkusen,M'gladbach,2025-01-18,D,3,1,GER1,2024-25,1.27,5.75,11.0
+Leicester,Fulham,2025-01-18,E,0,2,ENG1,2024-25,4.33,3.7,1.8
+Juventus,Milan,2025-01-18,D,2,0,ITA1,2024-25,2.15,3.3,3.4
+Stuttgart,Freiburg,2025-01-18,D,4,0,GER1,2024-25,1.65,4.5,4.5
+Heidenheim,St Pauli,2025-01-18,E,0,2,GER1,2024-25,2.38,3.5,2.8
+Leganes,Ath Madrid,2025-01-18,D,1,0,ESP1,2024-25,7.0,4.0,1.5
+Betis,Alaves,2025-01-18,E,1,3,ESP1,2024-25,1.75,3.6,4.75
+Getafe,Barcelona,2025-01-18,N,1,1,ESP1,2024-25,6.5,4.2,1.5
+Lens,Paris SG,2025-01-18,E,1,2,FRA1,2024-25,4.5,3.9,1.73
+Rennes,Brest,2025-01-18,E,1,2,FRA1,2024-25,2.0,3.4,3.9
+Girona,Sevilla,2025-01-18,E,1,2,ESP1,2024-25,1.91,3.5,4.0
+Lyon,Toulouse,2025-01-18,N,0,0,FRA1,2024-25,1.85,3.9,4.0
+Atalanta,Napoli,2025-01-18,E,2,3,ITA1,2024-25,2.25,3.25,3.25
+Bayern Munich,Wolfsburg,2025-01-18,D,3,2,GER1,2024-25,1.17,7.5,15.0
+Bochum,RB Leipzig,2025-01-18,N,3,3,GER1,2024-25,3.7,3.6,2.0
+Fiorentina,Torino,2025-01-19,N,1,1,ITA1,2024-25,1.73,3.4,5.5
+Osasuna,Vallecano,2025-01-19,N,1,1,ESP1,2024-25,2.15,3.0,3.8
+Verona,Lazio,2025-01-19,E,0,3,ITA1,2024-25,5.0,3.5,1.75
+Cagliari,Lecce,2025-01-19,D,4,1,ITA1,2024-25,1.95,3.3,4.1
+Parma,Venezia,2025-01-19,N,1,1,ITA1,2024-25,2.15,3.7,3.1
+Valencia,Sociedad,2025-01-19,D,1,0,ESP1,2024-25,3.1,3.0,2.55
+Inter,Empoli,2025-01-19,D,3,1,ITA1,2024-25,1.25,5.75,13.0
+Ipswich,Man City,2025-01-19,E,0,6,ENG1,2024-25,7.5,5.25,1.36
+Real Madrid,Las Palmas,2025-01-19,D,4,1,ESP1,2024-25,1.14,7.5,17.0
+Angers,Auxerre,2025-01-19,D,2,0,FRA1,2024-25,2.4,3.2,3.0
+Everton,Tottenham,2025-01-19,D,3,2,ENG1,2024-25,2.8,3.5,2.45
+Werder Bremen,Augsburg,2025-01-19,E,0,2,GER1,2024-25,1.85,3.8,4.0
+Union Berlin,Mainz,2025-01-19,D,2,1,GER1,2024-25,2.55,3.2,2.88
+Celta,Ath Bilbao,2025-01-19,E,1,2,ESP1,2024-25,2.8,3.2,2.6
+Reims,Le Havre,2025-01-19,N,1,1,FRA1,2024-25,1.62,4.0,5.25
+Marseille,Strasbourg,2025-01-19,N,1,1,FRA1,2024-25,1.57,4.33,5.25
+Man United,Brighton,2025-01-19,E,1,3,ENG1,2024-25,2.1,3.6,3.3
+Nott'm Forest,Southampton,2025-01-19,D,3,2,ENG1,2024-25,1.38,4.75,8.0
+St Etienne,Nantes,2025-01-19,N,1,1,FRA1,2024-25,2.45,3.25,2.9
+Como,Udinese,2025-01-20,D,4,1,ITA1,2024-25,2.15,3.4,3.4
+Chelsea,Wolves,2025-01-20,D,3,1,ENG1,2024-25,1.36,5.75,6.5
+Villarreal,Mallorca,2025-01-20,D,4,0,ESP1,2024-25,1.73,3.5,5.25
+Las Palmas,Osasuna,2025-01-24,N,1,1,ESP1,2024-25,2.5,3.1,3.0
+Torino,Cagliari,2025-01-24,D,2,0,ITA1,2024-25,2.2,3.2,3.6
+Wolfsburg,Holstein Kiel,2025-01-24,N,2,2,GER1,2024-25,1.42,5.0,7.0
+Auxerre,St Etienne,2025-01-24,N,1,1,FRA1,2024-25,1.91,3.7,3.8
+Valladolid,Real Madrid,2025-01-25,E,0,3,ESP1,2024-25,10.0,6.0,1.27
+Paris SG,Reims,2025-01-25,N,1,1,FRA1,2024-25,1.27,6.5,9.0
+Ath Madrid,Villarreal,2025-01-25,N,1,1,ESP1,2024-25,1.7,4.0,4.75
+Man City,Chelsea,2025-01-25,D,3,1,ENG1,2024-25,2.05,4.0,3.3
+Wolves,Arsenal,2025-01-25,E,0,1,ENG1,2024-25,7.0,4.5,1.45
+Southampton,Newcastle,2025-01-25,E,1,3,ENG1,2024-25,6.5,5.25,1.42
+Strasbourg,Lille,2025-01-25,D,2,1,FRA1,2024-25,2.75,3.4,2.55
+Monaco,Rennes,2025-01-25,D,3,2,FRA1,2024-25,1.7,3.9,4.75
+Augsburg,Heidenheim,2025-01-25,D,2,1,GER1,2024-25,1.82,3.6,4.0
+Dortmund,Werder Bremen,2025-01-25,N,2,2,GER1,2024-25,1.62,4.33,4.75
+Sevilla,Espanol,2025-01-25,N,1,1,ESP1,2024-25,1.7,3.8,4.75
+Freiburg,Bayern Munich,2025-01-25,E,1,2,GER1,2024-25,7.5,5.75,1.33
+RB Leipzig,Leverkusen,2025-01-25,N,2,2,GER1,2024-25,3.7,3.9,1.9
+M'gladbach,Bochum,2025-01-25,D,3,0,GER1,2024-25,1.73,4.0,4.5
+Empoli,Bologna,2025-01-25,N,1,1,ITA1,2024-25,3.8,3.3,2.0
+Liverpool,Ipswich,2025-01-25,D,4,1,ENG1,2024-25,1.08,12.0,15.0
+Brighton,Everton,2025-01-25,E,0,1,ENG1,2024-25,1.67,3.75,5.5
+Bournemouth,Nott'm Forest,2025-01-25,D,5,0,ENG1,2024-25,2.05,3.7,3.4
+Como,Atalanta,2025-01-25,E,1,2,ITA1,2024-25,4.2,3.6,1.85
+Mallorca,Betis,2025-01-25,E,0,1,ESP1,2024-25,2.25,3.0,3.5
+Mainz,Stuttgart,2025-01-25,D,2,0,GER1,2024-25,2.8,3.5,2.45
+Napoli,Juventus,2025-01-25,D,2,1,ITA1,2024-25,2.15,3.1,3.8
+Crystal Palace,Brentford,2025-01-26,E,1,2,ENG1,2024-25,2.05,3.75,3.3
+Lecce,Inter,2025-01-26,E,0,4,ITA1,2024-25,9.5,5.25,1.33
+Tottenham,Leicester,2025-01-26,E,1,2,ENG1,2024-25,1.45,5.5,5.5
+Udinese,Roma,2025-01-26,E,1,2,ITA1,2024-25,3.3,3.3,2.25
+Milan,Parma,2025-01-26,D,3,2,ITA1,2024-25,1.3,6.0,8.5
+Nice,Marseille,2025-01-26,D,2,0,FRA1,2024-25,2.8,3.5,2.45
+Toulouse,Montpellier,2025-01-26,E,1,2,FRA1,2024-25,1.62,4.0,5.25
+Nantes,Lyon,2025-01-26,N,1,1,FRA1,2024-25,3.3,3.5,2.1
+Lens,Angers,2025-01-26,D,1,0,FRA1,2024-25,1.42,4.33,7.5
+Lazio,Fiorentina,2025-01-26,E,1,2,ITA1,2024-25,2.0,3.5,3.8
+Aston Villa,West Ham,2025-01-26,N,1,1,ENG1,2024-25,1.53,4.33,5.75
+St Pauli,Union Berlin,2025-01-26,D,3,0,GER1,2024-25,2.55,3.1,3.0
+Sociedad,Getafe,2025-01-26,E,0,3,ESP1,2024-25,1.75,3.4,5.5
+Ath Bilbao,Leganes,2025-01-26,N,0,0,ESP1,2024-25,1.38,5.0,7.5
+Barcelona,Valencia,2025-01-26,D,7,1,ESP1,2024-25,1.22,7.5,10.0
+Le Havre,Brest,2025-01-26,E,0,1,FRA1,2024-25,3.3,3.1,2.35
+Fulham,Man United,2025-01-26,E,0,1,ENG1,2024-25,2.3,3.4,3.1
+Hoffenheim,Ein Frankfurt,2025-01-26,N,2,2,GER1,2024-25,3.1,3.6,2.2
+Vallecano,Girona,2025-01-26,D,2,1,ESP1,2024-25,2.75,2.9,2.88
+Alaves,Celta,2025-01-27,N,1,1,ESP1,2024-25,2.63,3.0,3.0
+Genoa,Monza,2025-01-27,D,2,0,ITA1,2024-25,2.25,3.0,3.6
+Venezia,Verona,2025-01-27,N,1,1,ITA1,2024-25,2.15,3.5,3.25
+Montpellier,Lens,2025-01-31,E,0,2,FRA1,2024-25,4.33,3.7,1.83
+Parma,Lecce,2025-01-31,E,1,3,ITA1,2024-25,2.15,3.4,3.5
+Leganes,Vallecano,2025-01-31,E,0,1,ESP1,2024-25,3.3,3.0,2.38
+Werder Bremen,Mainz,2025-01-31,D,1,0,GER1,2024-25,2.25,3.3,3.2
+St Pauli,Augsburg,2025-02-01,N,1,1,GER1,2024-25,2.35,3.3,3.1
+Bayern Munich,Holstein Kiel,2025-02-01,D,4,3,GER1,2024-25,1.05,17.0,26.0
+Bochum,Freiburg,2025-02-01,E,0,1,GER1,2024-25,2.8,3.4,2.5
+Bologna,Como,2025-02-01,D,2,0,ITA1,2024-25,1.9,3.5,4.2
+Newcastle,Fulham,2025-02-01,E,1,2,ENG1,2024-25,1.7,4.0,4.75
+Lille,St Etienne,2025-02-01,D,4,1,FRA1,2024-25,1.4,4.5,8.0
+Monaco,Auxerre,2025-02-01,D,4,2,FRA1,2024-25,1.33,5.5,8.5
+Brest,Paris SG,2025-02-01,E,2,5,FRA1,2024-25,6.25,5.0,1.44
+Wolves,Aston Villa,2025-02-01,D,2,0,ENG1,2024-25,3.3,3.6,2.1
+Heidenheim,Dortmund,2025-02-01,E,1,2,GER1,2024-25,4.33,3.9,1.75
+Union Berlin,RB Leipzig,2025-02-01,N,0,0,GER1,2024-25,3.1,3.5,2.25
+Nott'm Forest,Brighton,2025-02-01,D,7,0,ENG1,2024-25,2.38,3.5,2.8
+Stuttgart,M'gladbach,2025-02-01,E,1,2,GER1,2024-25,1.57,4.5,5.0
+Getafe,Sevilla,2025-02-01,N,0,0,ESP1,2024-25,2.45,2.9,3.25
+Villarreal,Valladolid,2025-02-01,D,5,1,ESP1,2024-25,1.22,7.0,10.0
+Ath Madrid,Mallorca,2025-02-01,D,2,0,ESP1,2024-25,1.4,4.33,8.5
+Espanol,Real Madrid,2025-02-01,D,1,0,ESP1,2024-25,9.0,5.75,1.3
+Bournemouth,Liverpool,2025-02-01,E,0,2,ENG1,2024-25,4.5,4.33,1.67
+Everton,Leicester,2025-02-01,D,4,0,ENG1,2024-25,1.75,3.75,4.5
+Ipswich,Southampton,2025-02-01,E,1,2,ENG1,2024-25,1.95,3.6,3.8
+Monza,Verona,2025-02-01,E,0,1,ITA1,2024-25,2.3,3.0,3.5
+Udinese,Venezia,2025-02-01,D,3,2,ITA1,2024-25,1.83,3.4,4.5
+Atalanta,Torino,2025-02-01,N,1,1,ITA1,2024-25,1.42,4.5,7.5
+Arsenal,Man City,2025-02-02,D,5,1,ENG1,2024-25,1.95,3.5,4.0
+Man United,Crystal Palace,2025-02-02,E,0,2,ENG1,2024-25,2.0,3.5,3.8
+Brentford,Tottenham,2025-02-02,E,0,2,ENG1,2024-25,2.1,3.9,3.2
+Toulouse,Nice,2025-02-02,N,1,1,FRA1,2024-25,2.5,3.4,2.75
+Angers,Le Havre,2025-02-02,N,1,1,FRA1,2024-25,1.95,3.4,3.9
+Leverkusen,Hoffenheim,2025-02-02,D,3,1,GER1,2024-25,1.25,7.0,9.5
+Rennes,Strasbourg,2025-02-02,D,1,0,FRA1,2024-25,2.05,3.5,3.6
+Ein Frankfurt,Wolfsburg,2025-02-02,N,1,1,GER1,2024-25,1.95,3.8,3.6
+Milan,Inter,2025-02-02,N,1,1,ITA1,2024-25,4.0,3.5,1.91
+Fiorentina,Genoa,2025-02-02,D,2,1,ITA1,2024-25,1.65,3.9,5.25
+Juventus,Empoli,2025-02-02,D,4,1,ITA1,2024-25,1.36,4.75,9.0
+Roma,Napoli,2025-02-02,N,1,1,ITA1,2024-25,3.1,3.2,2.38
+Betis,Ath Bilbao,2025-02-02,N,2,2,ESP1,2024-25,2.9,3.3,2.45
+Osasuna,Sociedad,2025-02-02,D,2,1,ESP1,2024-25,3.0,3.0,2.55
+Valencia,Celta,2025-02-02,D,2,1,ESP1,2024-25,2.3,3.1,3.25
+Barcelona,Alaves,2025-02-02,D,1,0,ESP1,2024-25,1.2,7.5,13.0
+Reims,Nantes,2025-02-02,E,1,2,FRA1,2024-25,2.15,3.4,3.4
+Marseille,Lyon,2025-02-02,D,3,2,FRA1,2024-25,2.0,3.9,3.3
+Cagliari,Lazio,2025-02-03,E,1,2,ITA1,2024-25,3.9,3.4,2.0
+Chelsea,West Ham,2025-02-03,D,2,1,ENG1,2024-25,1.36,4.75,8.0
+Girona,Las Palmas,2025-02-03,D,2,1,ESP1,2024-25,1.6,4.2,5.0
+Fiorentina,Inter,2025-02-06,D,3,0,ITA1,2024-25,3.6,3.5,2.05
+Paris SG,Monaco,2025-02-07,D,4,1,FRA1,2024-25,1.38,5.5,6.5
+Como,Juventus,2025-02-07,E,1,2,ITA1,2024-25,3.7,3.4,2.05
+Vallecano,Valladolid,2025-02-07,D,1,0,ESP1,2024-25,1.5,4.1,7.0
+Bayern Munich,Werder Bremen,2025-02-07,D,3,0,GER1,2024-25,1.1,11.0,17.0
+Nantes,Brest,2025-02-07,E,0,2,FRA1,2024-25,2.45,3.1,3.1
+Verona,Atalanta,2025-02-08,E,0,5,ITA1,2024-25,6.25,4.1,1.53
+Empoli,Milan,2025-02-08,E,0,2,ITA1,2024-25,5.5,3.8,1.65
+Torino,Genoa,2025-02-08,N,1,1,ITA1,2024-25,2.2,3.1,3.6
+Dortmund,Stuttgart,2025-02-08,E,1,2,GER1,2024-25,1.85,3.8,3.9
+Freiburg,Heidenheim,2025-02-08,D,1,0,GER1,2024-25,1.7,3.75,4.75
+Hoffenheim,Union Berlin,2025-02-08,E,0,4,GER1,2024-25,2.2,3.5,3.2
+Mainz,Augsburg,2025-02-08,N,0,0,GER1,2024-25,1.75,3.5,5.0
+M'gladbach,Ein Frankfurt,2025-02-08,N,1,1,GER1,2024-25,2.63,3.5,2.55
+Celta,Betis,2025-02-08,D,3,2,ESP1,2024-25,2.25,3.4,3.2
+Ath Bilbao,Girona,2025-02-08,D,3,0,ESP1,2024-25,1.65,4.0,5.0
+Las Palmas,Villarreal,2025-02-08,E,1,2,ESP1,2024-25,4.75,3.9,1.7
+St Etienne,Rennes,2025-02-08,E,0,2,FRA1,2024-25,3.3,3.4,2.15
+Lille,Le Havre,2025-02-08,E,1,2,FRA1,2024-25,1.36,5.5,8.0
+Nice,Lens,2025-02-08,D,2,0,FRA1,2024-25,2.35,3.3,3.1
+Wolfsburg,Leverkusen,2025-02-08,N,0,0,GER1,2024-25,4.33,3.6,1.8
+Real Madrid,Ath Madrid,2025-02-08,N,1,1,ESP1,2024-25,1.85,3.6,4.2
+Lazio,Monza,2025-02-09,D,5,1,ITA1,2024-25,1.38,4.75,8.5
+Lecce,Bologna,2025-02-09,N,0,0,ITA1,2024-25,4.2,3.5,1.91
+Napoli,Udinese,2025-02-09,N,1,1,ITA1,2024-25,1.44,4.5,7.5
+Cagliari,Parma,2025-02-09,D,2,1,ITA1,2024-25,1.85,3.6,4.1
+Venezia,Roma,2025-02-09,E,0,1,ITA1,2024-25,5.0,3.7,1.73
+Lyon,Reims,2025-02-09,D,4,0,FRA1,2024-25,1.53,4.5,5.75
+Strasbourg,Montpellier,2025-02-09,D,2,0,FRA1,2024-25,1.75,4.1,4.1
+Angers,Marseille,2025-02-09,E,0,2,FRA1,2024-25,5.5,4.0,1.62
+Alaves,Getafe,2025-02-09,E,0,1,ESP1,2024-25,2.3,2.9,3.6
+Valencia,Leganes,2025-02-09,D,2,0,ESP1,2024-25,1.73,3.4,5.5
+Sociedad,Espanol,2025-02-09,D,2,1,ESP1,2024-25,1.6,3.9,5.75
+Sevilla,Barcelona,2025-02-09,E,1,4,ESP1,2024-25,5.25,4.5,1.55
+Holstein Kiel,Bochum,2025-02-09,N,2,2,GER1,2024-25,2.25,3.5,3.0
+RB Leipzig,St Pauli,2025-02-09,D,2,0,GER1,2024-25,1.57,4.2,5.25
+Auxerre,Toulouse,2025-02-09,N,2,2,FRA1,2024-25,3.0,3.4,2.35
+Inter,Fiorentina,2025-02-10,D,2,1,ITA1,2024-25,1.48,4.75,6.5
+Mallorca,Osasuna,2025-02-10,N,1,1,ESP1,2024-25,2.0,3.0,4.33
+Everton,Liverpool,2025-02-12,N,2,2,ENG1,2024-25,7.5,4.5,1.44
+Brest,Auxerre,2025-02-14,N,2,2,FRA1,2024-25,2.25,3.3,3.3
+Bologna,Torino,2025-02-14,D,3,2,ITA1,2024-25,1.8,3.4,5.0
+Augsburg,RB Leipzig,2025-02-14,N,0,0,GER1,2024-25,2.9,3.3,2.4
+Brighton,Chelsea,2025-02-14,D,3,0,ENG1,2024-25,2.7,3.6,2.45
+Girona,Getafe,2025-02-14,E,1,2,ESP1,2024-25,1.95,3.25,4.33
+Lazio,Napoli,2025-02-15,N,2,2,ITA1,2024-25,2.63,3.2,2.8
+Fulham,Nott'm Forest,2025-02-15,D,2,1,ENG1,2024-25,2.2,3.4,3.3
+Aston Villa,Ipswich,2025-02-15,N,1,1,ENG1,2024-25,1.4,4.75,7.0
+Leverkusen,Bayern Munich,2025-02-15,N,0,0,GER1,2024-25,2.9,3.7,2.25
+Union Berlin,M'gladbach,2025-02-15,E,1,2,GER1,2024-25,2.2,3.5,3.1
+Stuttgart,Wolfsburg,2025-02-15,E,1,2,GER1,2024-25,1.73,4.2,4.2
+Leicester,Arsenal,2025-02-15,E,0,2,ENG1,2024-25,8.5,5.0,1.33
+Bochum,Dortmund,2025-02-15,D,2,0,GER1,2024-25,5.0,3.9,1.67
+Milan,Verona,2025-02-15,D,1,0,ITA1,2024-25,1.33,4.75,9.5
+Man City,Newcastle,2025-02-15,D,4,0,ENG1,2024-25,1.95,4.2,3.3
+Atalanta,Cagliari,2025-02-15,N,0,0,ITA1,2024-25,1.44,4.75,6.5
+St Pauli,Freiburg,2025-02-15,E,0,1,GER1,2024-25,2.5,3.25,2.88
+Southampton,Bournemouth,2025-02-15,E,1,3,ENG1,2024-25,6.0,4.5,1.5
+West Ham,Brentford,2025-02-15,E,0,1,ENG1,2024-25,2.35,3.6,2.88
+Crystal Palace,Everton,2025-02-15,E,1,2,ENG1,2024-25,1.8,3.4,5.0
+Villarreal,Valencia,2025-02-15,N,1,1,ESP1,2024-25,1.5,4.5,5.5
+Toulouse,Paris SG,2025-02-15,E,0,1,FRA1,2024-25,5.75,4.75,1.5
+Monaco,Nantes,2025-02-15,D,7,1,FRA1,2024-25,1.55,4.2,6.0
+Marseille,St Etienne,2025-02-15,D,5,1,FRA1,2024-25,1.25,6.5,9.5
+Leganes,Alaves,2025-02-15,N,3,3,ESP1,2024-25,3.1,2.9,2.6
+Osasuna,Real Madrid,2025-02-15,N,1,1,ESP1,2024-25,5.75,4.1,1.57
+Ath Madrid,Celta,2025-02-15,N,1,1,ESP1,2024-25,1.39,4.5,8.0
+Werder Bremen,Hoffenheim,2025-02-16,E,1,3,GER1,2024-25,1.85,3.8,3.9
+Betis,Sociedad,2025-02-16,D,3,0,ESP1,2024-25,2.55,3.1,2.9
+Mallorca,Las Palmas,2025-02-16,D,3,1,ESP1,2024-25,1.73,3.5,5.25
+Valladolid,Sevilla,2025-02-16,E,0,4,ESP1,2024-25,4.0,3.4,1.95
+Espanol,Ath Bilbao,2025-02-16,N,1,1,ESP1,2024-25,5.5,3.4,1.73
+Juventus,Inter,2025-02-16,D,1,0,ITA1,2024-25,3.4,3.2,2.25
+Parma,Roma,2025-02-16,E,0,1,ITA1,2024-25,3.6,3.5,2.05
+Udinese,Empoli,2025-02-16,D,3,0,ITA1,2024-25,1.8,3.5,4.75
+Fiorentina,Como,2025-02-16,E,0,2,ITA1,2024-25,2.0,3.5,3.75
+Ein Frankfurt,Holstein Kiel,2025-02-16,D,3,1,GER1,2024-25,1.33,5.75,7.5
+Montpellier,Lyon,2025-02-16,E,1,4,FRA1,2024-25,4.75,4.5,1.58
+Le Havre,Nice,2025-02-16,E,1,3,FRA1,2024-25,5.0,4.0,1.62
+Lens,Strasbourg,2025-02-16,E,0,2,FRA1,2024-25,1.72,3.8,4.75
+Reims,Angers,2025-02-16,E,0,1,FRA1,2024-25,2.0,3.4,3.9
+Rennes,Lille,2025-02-16,E,0,2,FRA1,2024-25,2.7,3.25,2.7
+Tottenham,Man United,2025-02-16,D,1,0,ENG1,2024-25,2.45,3.75,2.62
+Liverpool,Wolves,2025-02-16,D,2,1,ENG1,2024-25,1.15,8.0,12.0
+Monza,Lecce,2025-02-16,N,0,0,ITA1,2024-25,2.7,3.2,2.7
+Heidenheim,Mainz,2025-02-16,E,0,2,GER1,2024-25,3.6,3.5,2.05
+Genoa,Venezia,2025-02-17,D,2,0,ITA1,2024-25,1.85,3.4,4.5
+Barcelona,Vallecano,2025-02-17,D,1,0,ESP1,2024-25,1.22,7.0,11.0
+Aston Villa,Liverpool,2025-02-19,N,2,2,ENG1,2024-25,3.9,4.0,1.83
+Rennes,Reims,2025-02-21,D,1,0,FRA1,2024-25,2.15,3.4,3.4
+Lecce,Udinese,2025-02-21,E,0,1,ITA1,2024-25,3.0,3.0,2.6
+Freiburg,Werder Bremen,2025-02-21,D,5,0,GER1,2024-25,2.0,3.5,3.75
+Celta,Osasuna,2025-02-21,D,1,0,ESP1,2024-25,1.67,3.75,5.25
+Leicester,Brentford,2025-02-21,E,0,4,ENG1,2024-25,3.6,3.8,1.91
+Valencia,Ath Madrid,2025-02-22,E,0,3,ESP1,2024-25,4.2,3.4,1.91
+Vallecano,Villarreal,2025-02-22,E,0,1,ESP1,2024-25,2.88,3.5,2.38
+Alaves,Espanol,2025-02-22,E,0,1,ESP1,2024-25,1.8,3.25,5.25
+Torino,Milan,2025-02-22,D,2,1,ITA1,2024-25,3.9,3.3,2.0
+Lille,Monaco,2025-02-22,D,2,1,FRA1,2024-25,2.15,3.7,3.1
+St Etienne,Angers,2025-02-22,N,3,3,FRA1,2024-25,2.4,3.3,3.0
+Auxerre,Marseille,2025-02-22,D,3,0,FRA1,2024-25,5.5,4.33,1.55
+Inter,Genoa,2025-02-22,D,1,0,ITA1,2024-25,1.27,5.25,13.0
+Venezia,Lazio,2025-02-22,N,0,0,ITA1,2024-25,5.0,4.0,1.67
+Parma,Bologna,2025-02-22,D,2,0,ITA1,2024-25,4.0,3.5,1.91
+Holstein Kiel,Leverkusen,2025-02-22,E,0,2,GER1,2024-25,11.0,6.0,1.25
+M'gladbach,Augsburg,2025-02-22,E,0,3,GER1,2024-25,1.85,3.75,4.0
+Mainz,St Pauli,2025-02-22,D,2,0,GER1,2024-25,1.8,3.5,4.75
+Aston Villa,Chelsea,2025-02-22,D,2,1,ENG1,2024-25,2.63,3.4,2.6
+Dortmund,Union Berlin,2025-02-22,D,6,0,GER1,2024-25,1.53,4.5,5.5
+Las Palmas,Barcelona,2025-02-22,E,0,2,ESP1,2024-25,8.5,7.0,1.25
+Everton,Man United,2025-02-22,N,2,2,ENG1,2024-25,2.5,3.2,2.9
+Arsenal,West Ham,2025-02-22,E,0,1,ENG1,2024-25,1.27,6.0,10.0
+Bournemouth,Wolves,2025-02-22,E,0,1,ENG1,2024-25,1.53,4.5,5.5
+Fulham,Crystal Palace,2025-02-22,E,0,2,ENG1,2024-25,2.05,3.4,3.7
+Wolfsburg,Bochum,2025-02-22,N,1,1,GER1,2024-25,1.53,4.2,6.0
+Southampton,Brighton,2025-02-22,E,0,4,ENG1,2024-25,6.0,4.1,1.55
+Ipswich,Tottenham,2025-02-22,E,1,4,ENG1,2024-25,4.1,3.6,1.9
+Nice,Montpellier,2025-02-23,D,2,0,FRA1,2024-25,1.38,5.0,7.5
+Nantes,Lens,2025-02-23,D,3,1,FRA1,2024-25,3.7,3.4,2.05
+Strasbourg,Brest,2025-02-23,N,0,0,FRA1,2024-25,2.0,3.6,3.6
+Man City,Liverpool,2025-02-23,E,0,2,ENG1,2024-25,2.88,3.8,2.25
+Sociedad,Leganes,2025-02-23,D,3,0,ESP1,2024-25,1.55,3.75,7.0
+Getafe,Betis,2025-02-23,E,1,2,ESP1,2024-25,2.6,3.1,2.9
+Real Madrid,Girona,2025-02-23,D,2,0,ESP1,2024-25,1.29,6.25,8.5
+Ath Bilbao,Valladolid,2025-02-23,D,7,1,ESP1,2024-25,1.17,7.0,19.0
+Newcastle,Nott'm Forest,2025-02-23,D,4,3,ENG1,2024-25,1.8,3.8,4.2
+Lyon,Paris SG,2025-02-23,E,2,3,FRA1,2024-25,4.2,4.33,1.7
+Le Havre,Toulouse,2025-02-23,E,1,4,FRA1,2024-25,4.0,3.4,1.95
+Verona,Fiorentina,2025-02-23,D,1,0,ITA1,2024-25,4.33,3.4,1.9
+Empoli,Atalanta,2025-02-23,E,0,5,ITA1,2024-25,6.25,3.9,1.57
+Cagliari,Juventus,2025-02-23,E,0,1,ITA1,2024-25,4.1,3.5,1.9
+Como,Napoli,2025-02-23,D,2,1,ITA1,2024-25,3.6,3.0,2.25
+Hoffenheim,Stuttgart,2025-02-23,N,1,1,GER1,2024-25,3.5,3.9,1.95
+Bayern Munich,Ein Frankfurt,2025-02-23,D,4,0,GER1,2024-25,1.3,6.5,7.5
+RB Leipzig,Heidenheim,2025-02-23,N,2,2,GER1,2024-25,1.33,5.0,8.5
+Roma,Monza,2025-02-24,D,4,0,ITA1,2024-25,1.33,4.75,11.0
+Sevilla,Mallorca,2025-02-24,N,1,1,ESP1,2024-25,2.05,3.2,3.9
+Crystal Palace,Aston Villa,2025-02-25,D,4,1,ENG1,2024-25,2.45,3.4,2.8
+Wolves,Fulham,2025-02-25,E,1,2,ENG1,2024-25,2.63,3.3,2.63
+Chelsea,Southampton,2025-02-25,D,4,0,ENG1,2024-25,1.17,8.0,13.0
+Brighton,Bournemouth,2025-02-25,D,2,1,ENG1,2024-25,2.0,3.8,3.3
+Tottenham,Man City,2025-02-26,E,0,1,ENG1,2024-25,3.25,4.0,2.0
+Brentford,Everton,2025-02-26,N,1,1,ENG1,2024-25,2.0,3.7,3.5
+Man United,Ipswich,2025-02-26,D,3,2,ENG1,2024-25,1.53,4.33,6.0
+Liverpool,Newcastle,2025-02-26,D,2,0,ENG1,2024-25,1.5,4.5,5.75
+Nott'm Forest,Arsenal,2025-02-26,N,0,0,ENG1,2024-25,3.9,3.6,1.95
+Bologna,Milan,2025-02-27,D,2,1,ITA1,2024-25,2.88,3.3,2.5
+West Ham,Leicester,2025-02-27,D,2,0,ENG1,2024-25,1.62,4.2,5.0
+Stuttgart,Bayern Munich,2025-02-28,E,1,3,GER1,2024-25,4.75,4.2,1.65
+Fiorentina,Lecce,2025-02-28,D,1,0,ITA1,2024-25,1.75,3.4,5.0
+Monaco,Reims,2025-02-28,D,3,0,FRA1,2024-25,1.38,5.0,7.5
+Valladolid,Las Palmas,2025-02-28,N,1,1,ESP1,2024-25,3.1,3.2,2.4
+Heidenheim,M'gladbach,2025-03-01,E,0,3,GER1,2024-25,3.1,3.5,2.25
+Bochum,Hoffenheim,2025-03-01,E,0,1,GER1,2024-25,2.4,3.6,2.8
+Girona,Celta,2025-03-01,N,2,2,ESP1,2024-25,2.2,3.5,3.25
+Vallecano,Sevilla,2025-03-01,N,1,1,ESP1,2024-25,2.3,3.2,3.3
+Betis,Real Madrid,2025-03-01,D,2,1,ESP1,2024-25,4.33,4.0,1.73
+Ath Madrid,Ath Bilbao,2025-03-01,D,1,0,ESP1,2024-25,2.05,3.5,3.6
+Udinese,Parma,2025-03-01,D,1,0,ITA1,2024-25,1.8,3.6,4.5
+St Pauli,Dortmund,2025-03-01,E,0,2,GER1,2024-25,4.1,3.8,1.83
+St Etienne,Nice,2025-03-01,E,1,3,FRA1,2024-25,5.0,4.0,1.67
+Atalanta,Venezia,2025-03-01,N,0,0,ITA1,2024-25,1.2,6.5,15.0
+Napoli,Inter,2025-03-01,N,1,1,ITA1,2024-25,3.1,3.2,2.38
+Lens,Le Havre,2025-03-01,E,3,4,FRA1,2024-25,1.38,5.0,7.5
+Paris SG,Lille,2025-03-01,D,4,1,FRA1,2024-25,1.4,4.75,7.5
+Ein Frankfurt,Leverkusen,2025-03-01,E,1,4,GER1,2024-25,4.75,3.75,1.73
+Werder Bremen,Wolfsburg,2025-03-01,E,1,2,GER1,2024-25,2.63,3.4,2.6
+RB Leipzig,Mainz,2025-03-01,E,1,2,GER1,2024-25,1.95,3.7,3.75
+Lyon,Brest,2025-03-02,D,2,1,FRA1,2024-25,1.65,3.9,5.25
+Barcelona,Sociedad,2025-03-02,D,4,0,ESP1,2024-25,1.25,5.75,12.0
+Auxerre,Strasbourg,2025-03-02,E,0,1,FRA1,2024-25,2.8,3.4,2.5
+Montpellier,Rennes,2025-03-02,E,0,4,FRA1,2024-25,3.5,3.4,2.1
+Marseille,Nantes,2025-03-02,D,2,0,FRA1,2024-25,1.4,5.0,7.0
+Leganes,Getafe,2025-03-02,D,1,0,ESP1,2024-25,3.1,2.88,2.6
+Angers,Toulouse,2025-03-02,E,0,4,FRA1,2024-25,3.3,3.1,2.35
+Bologna,Cagliari,2025-03-02,D,2,1,ITA1,2024-25,1.57,3.75,6.5
+Roma,Como,2025-03-02,D,2,1,ITA1,2024-25,1.87,3.6,4.0
+Milan,Lazio,2025-03-02,E,1,2,ITA1,2024-25,2.05,3.6,3.5
+Osasuna,Valencia,2025-03-02,N,3,3,ESP1,2024-25,2.3,3.2,3.3
+Union Berlin,Holstein Kiel,2025-03-02,E,0,1,GER1,2024-25,1.57,4.33,5.25
+Augsburg,Freiburg,2025-03-02,N,0,0,GER1,2024-25,2.63,3.25,2.7
+Monza,Torino,2025-03-02,E,0,2,ITA1,2024-25,4.1,3.3,1.95
+Genoa,Empoli,2025-03-02,N,1,1,ITA1,2024-25,1.91,3.1,4.75
+Mallorca,Alaves,2025-03-02,N,1,1,ESP1,2024-25,2.25,3.1,3.5
+Juventus,Verona,2025-03-03,D,2,0,ITA1,2024-25,1.3,5.0,12.0
+Cagliari,Genoa,2025-03-07,N,1,1,ITA1,2024-25,2.45,3.0,3.2
+Toulouse,Monaco,2025-03-07,N,1,1,FRA1,2024-25,3.25,3.5,2.15
+M'gladbach,Mainz,2025-03-07,E,1,3,GER1,2024-25,2.6,3.3,2.7
+Celta,Leganes,2025-03-08,D,2,1,ESP1,2024-25,1.55,3.8,7.0
+Alaves,Villarreal,2025-03-08,D,1,0,ESP1,2024-25,3.1,3.25,2.38
+Valencia,Valladolid,2025-03-08,D,2,1,ESP1,2024-25,1.38,4.5,9.0
+Lille,Montpellier,2025-03-08,D,1,0,FRA1,2024-25,1.37,4.75,7.5
+Marseille,Lens,2025-03-08,E,0,1,FRA1,2024-25,1.53,4.33,6.0
+Rennes,Paris SG,2025-03-08,E,1,4,FRA1,2024-25,4.75,3.9,1.7
+Inter,Monza,2025-03-08,D,3,2,ITA1,2024-25,1.14,7.0,21.0
+Lecce,Milan,2025-03-08,E,2,3,ITA1,2024-25,4.75,3.6,1.75
+Parma,Torino,2025-03-08,N,2,2,ITA1,2024-25,3.0,3.25,2.4
+Como,Venezia,2025-03-08,N,1,1,ITA1,2024-25,1.57,3.8,6.5
+Freiburg,RB Leipzig,2025-03-08,N,0,0,GER1,2024-25,2.55,3.3,2.7
+Brentford,Aston Villa,2025-03-08,E,0,1,ENG1,2024-25,2.2,3.8,2.9
+Wolves,Everton,2025-03-08,N,1,1,ENG1,2024-25,2.6,3.1,2.88
+Crystal Palace,Ipswich,2025-03-08,D,1,0,ENG1,2024-25,1.45,4.75,6.25
+Brighton,Fulham,2025-03-08,D,2,1,ENG1,2024-25,1.95,3.6,3.75
+Nott'm Forest,Man City,2025-03-08,D,1,0,ENG1,2024-25,4.0,3.75,1.85
+Bayern Munich,Bochum,2025-03-08,E,2,3,GER1,2024-25,1.11,9.5,19.0
+Dortmund,Augsburg,2025-03-08,E,0,1,GER1,2024-25,1.53,4.33,5.75
+Holstein Kiel,Stuttgart,2025-03-08,N,2,2,GER1,2024-25,5.75,4.33,1.53
+Leverkusen,Werder Bremen,2025-03-08,E,0,2,GER1,2024-25,1.27,5.75,11.0
+Liverpool,Southampton,2025-03-08,D,3,1,ENG1,2024-25,1.1,9.0,19.0
+Wolfsburg,St Pauli,2025-03-08,N,1,1,GER1,2024-25,1.75,3.5,5.0
+Juventus,Atalanta,2025-03-09,E,0,4,ITA1,2024-25,2.5,3.25,2.88
+Empoli,Roma,2025-03-09,E,0,1,ITA1,2024-25,3.9,3.3,2.0
+Verona,Bologna,2025-03-09,E,1,2,ITA1,2024-25,5.25,3.3,1.75
+Napoli,Fiorentina,2025-03-09,D,2,1,ITA1,2024-25,1.55,4.0,6.25
+Reims,Auxerre,2025-03-09,E,0,2,FRA1,2024-25,2.4,3.3,3.0
+Sociedad,Sevilla,2025-03-09,E,0,1,ESP1,2024-25,2.2,3.2,3.5
+Betis,Las Palmas,2025-03-09,D,1,0,ESP1,2024-25,1.42,4.5,7.5
+Getafe,Ath Madrid,2025-03-09,D,2,1,ESP1,2024-25,4.5,3.1,1.95
+Nice,Lyon,2025-03-09,E,0,2,FRA1,2024-25,2.0,3.7,3.5
+Chelsea,Leicester,2025-03-09,D,1,0,ENG1,2024-25,1.18,8.0,12.0
+Ath Bilbao,Mallorca,2025-03-09,N,1,1,ESP1,2024-25,1.62,3.7,6.0
+Man United,Arsenal,2025-03-09,N,1,1,ENG1,2024-25,5.75,3.5,1.7
+Tottenham,Bournemouth,2025-03-09,N,2,2,ENG1,2024-25,2.7,3.9,2.35
+Hoffenheim,Heidenheim,2025-03-09,N,1,1,GER1,2024-25,1.75,4.0,4.33
+Nantes,Strasbourg,2025-03-09,E,0,1,FRA1,2024-25,2.6,3.25,2.75
+Le Havre,St Etienne,2025-03-09,N,1,1,FRA1,2024-25,2.3,3.4,3.1
+Brest,Angers,2025-03-09,D,2,0,FRA1,2024-25,1.73,3.6,5.0
+Ein Frankfurt,Union Berlin,2025-03-09,E,1,2,GER1,2024-25,1.73,4.0,4.5
+Real Madrid,Vallecano,2025-03-09,D,2,1,ESP1,2024-25,1.29,5.75,9.5
+West Ham,Newcastle,2025-03-10,E,0,1,ENG1,2024-25,3.25,3.4,2.2
+Espanol,Girona,2025-03-10,N,1,1,ESP1,2024-25,3.1,3.2,2.4
+Lazio,Udinese,2025-03-10,N,1,1,ITA1,2024-25,1.73,3.5,5.25
+Genoa,Lecce,2025-03-14,D,2,1,ITA1,2024-25,2.15,2.9,4.2
+Nice,Auxerre,2025-03-14,N,1,1,FRA1,2024-25,1.57,3.9,6.0
+St Pauli,Hoffenheim,2025-03-14,D,1,0,GER1,2024-25,2.25,3.25,3.3
+Las Palmas,Alaves,2025-03-14,N,2,2,ESP1,2024-25,2.88,3.0,2.75
+Nantes,Lille,2025-03-15,D,1,0,FRA1,2024-25,3.6,3.2,2.15
+Angers,Monaco,2025-03-15,E,0,2,FRA1,2024-25,6.5,4.75,1.42
+Augsburg,Wolfsburg,2025-03-15,D,1,0,GER1,2024-25,2.55,3.3,2.75
+Mainz,Freiburg,2025-03-15,N,2,2,GER1,2024-25,1.95,3.3,4.1
+Union Berlin,Bayern Munich,2025-03-15,N,1,1,GER1,2024-25,8.5,5.0,1.36
+Lens,Rennes,2025-03-15,D,1,0,FRA1,2024-25,2.05,3.5,3.6
+Southampton,Wolves,2025-03-15,E,1,2,ENG1,2024-25,3.7,3.4,2.0
+Everton,West Ham,2025-03-15,N,1,1,ENG1,2024-25,2.05,3.2,3.9
+Man City,Brighton,2025-03-15,N,2,2,ENG1,2024-25,1.67,4.33,4.5
+Ipswich,Nott'm Forest,2025-03-15,E,2,4,ENG1,2024-25,3.75,3.5,2.0
+Werder Bremen,M'gladbach,2025-03-15,E,2,4,GER1,2024-25,2.35,3.6,2.8
+Valladolid,Celta,2025-03-15,E,0,1,ESP1,2024-25,5.0,3.8,1.63
+Mallorca,Espanol,2025-03-15,D,2,1,ESP1,2024-25,1.77,3.3,5.0
+Villarreal,Real Madrid,2025-03-15,E,1,2,ESP1,2024-25,3.1,3.75,2.15
+Girona,Valencia,2025-03-15,N,1,1,ESP1,2024-25,1.92,3.5,3.9
+Monza,Parma,2025-03-15,N,1,1,ITA1,2024-25,3.1,3.0,2.45
+Udinese,Verona,2025-03-15,E,0,1,ITA1,2024-25,1.73,3.5,5.0
+Milan,Como,2025-03-15,D,2,1,ITA1,2024-25,1.8,3.6,4.5
+Torino,Empoli,2025-03-15,D,1,0,ITA1,2024-25,1.8,3.3,5.0
+Bournemouth,Brentford,2025-03-15,E,1,2,ENG1,2024-25,1.73,4.2,4.2
+RB Leipzig,Dortmund,2025-03-15,D,2,0,GER1,2024-25,2.38,3.6,2.88
+Lyon,Le Havre,2025-03-16,D,4,2,FRA1,2024-25,1.36,5.5,7.0
+Brest,Reims,2025-03-16,N,0,0,FRA1,2024-25,1.67,3.9,5.0
+Montpellier,St Etienne,2025-03-16,E,0,2,FRA1,2024-25,2.2,3.5,3.2
+Heidenheim,Holstein Kiel,2025-03-16,D,3,1,GER1,2024-25,2.0,3.5,3.75
+Strasbourg,Toulouse,2025-03-16,D,2,1,FRA1,2024-25,2.25,3.25,3.25
+Venezia,Napoli,2025-03-16,N,0,0,ITA1,2024-25,5.75,4.33,1.53
+Bologna,Lazio,2025-03-16,D,5,0,ITA1,2024-25,2.4,3.1,3.25
+Atalanta,Inter,2025-03-16,E,0,2,ITA1,2024-25,2.55,3.3,2.8
+Paris SG,Marseille,2025-03-16,D,3,1,FRA1,2024-25,1.45,5.0,6.0
+Fiorentina,Juventus,2025-03-16,D,3,0,ITA1,2024-25,3.4,3.2,2.25
+Bochum,Ein Frankfurt,2025-03-16,E,1,3,GER1,2024-25,3.1,3.6,2.2
+Roma,Cagliari,2025-03-16,D,1,0,ITA1,2024-25,1.55,4.2,5.75
+Fulham,Tottenham,2025-03-16,D,2,0,ENG1,2024-25,2.0,3.75,3.6
+Arsenal,Chelsea,2025-03-16,D,1,0,ENG1,2024-25,1.8,3.6,4.5
+Leganes,Betis,2025-03-16,E,2,3,ESP1,2024-25,3.8,3.3,2.05
+Leicester,Man United,2025-03-16,E,0,3,ENG1,2024-25,4.5,3.5,1.83
+Osasuna,Getafe,2025-03-16,E,1,2,ESP1,2024-25,2.25,2.88,3.8
+Vallecano,Sociedad,2025-03-16,N,2,2,ESP1,2024-25,2.5,3.0,3.1
+Ath Madrid,Barcelona,2025-03-16,E,2,4,ESP1,2024-25,3.1,3.6,2.2
+Sevilla,Ath Bilbao,2025-03-16,E,0,1,ESP1,2024-25,2.9,3.2,2.5
+Stuttgart,Leverkusen,2025-03-16,E,3,4,GER1,2024-25,3.1,3.4,2.3
+Barcelona,Osasuna,2025-03-27,D,3,0,ESP1,2024-25,1.29,7.0,7.0
+Leverkusen,Bochum,2025-03-28,D,3,1,GER1,2024-25,1.22,6.5,12.0
+Strasbourg,Lyon,2025-03-28,D,4,2,FRA1,2024-25,2.7,3.6,2.45
+Como,Empoli,2025-03-29,N,1,1,ITA1,2024-25,1.75,3.3,5.25
+Alaves,Vallecano,2025-03-29,E,0,2,ESP1,2024-25,2.15,2.9,4.1
+Real Madrid,Leganes,2025-03-29,D,3,2,ESP1,2024-25,1.14,8.0,17.0
+Espanol,Ath Madrid,2025-03-29,N,1,1,ESP1,2024-25,5.5,3.75,1.62
+Holstein Kiel,Werder Bremen,2025-03-29,E,0,3,GER1,2024-25,3.2,3.9,2.05
+M'gladbach,RB Leipzig,2025-03-29,D,1,0,GER1,2024-25,2.88,3.7,2.3
+Hoffenheim,Augsburg,2025-03-29,N,1,1,GER1,2024-25,2.35,3.3,3.1
+Wolfsburg,Heidenheim,2025-03-29,E,0,1,GER1,2024-25,1.67,3.75,5.0
+Ein Frankfurt,Stuttgart,2025-03-29,D,1,0,GER1,2024-25,2.5,3.8,2.5
+Lecce,Roma,2025-03-29,E,0,1,ITA1,2024-25,4.75,3.5,1.75
+Bayern Munich,St Pauli,2025-03-29,D,3,2,GER1,2024-25,1.14,8.0,15.0
+Venezia,Bologna,2025-03-29,E,0,1,ITA1,2024-25,5.0,3.5,1.75
+Monaco,Nice,2025-03-29,D,2,1,FRA1,2024-25,1.9,3.9,3.75
+Juventus,Genoa,2025-03-29,D,1,0,ITA1,2024-25,1.53,3.9,7.0
+Reims,Marseille,2025-03-29,D,3,1,FRA1,2024-25,5.5,4.2,1.57
+St Etienne,Paris SG,2025-03-29,E,1,6,FRA1,2024-25,17.0,8.5,1.14
+Sociedad,Valladolid,2025-03-29,D,2,1,ESP1,2024-25,1.33,4.75,11.0
+Getafe,Villarreal,2025-03-30,E,1,2,ESP1,2024-25,3.25,3.1,2.35
+Barcelona,Girona,2025-03-30,D,4,1,ESP1,2024-25,1.25,6.5,10.0
+Ath Bilbao,Osasuna,2025-03-30,N,0,0,ESP1,2024-25,1.45,4.1,7.0
+Cagliari,Monza,2025-03-30,D,3,0,ITA1,2024-25,1.67,3.5,5.5
+Fiorentina,Atalanta,2025-03-30,D,1,0,ITA1,2024-25,3.75,3.3,2.05
+Inter,Udinese,2025-03-30,D,2,1,ITA1,2024-25,1.4,4.33,8.5
+Dortmund,Mainz,2025-03-30,D,3,1,GER1,2024-25,1.62,3.9,5.0
+Freiburg,Union Berlin,2025-03-30,E,1,2,GER1,2024-25,2.0,3.5,3.7
+Valencia,Mallorca,2025-03-30,D,1,0,ESP1,2024-25,2.15,3.1,3.75
+Betis,Sevilla,2025-03-30,D,2,1,ESP1,2024-25,1.83,3.5,4.33
+Napoli,Milan,2025-03-30,D,2,1,ITA1,2024-25,1.91,3.7,3.75
+Toulouse,Brest,2025-03-30,E,2,4,FRA1,2024-25,2.0,3.25,4.1
+Angers,Rennes,2025-03-30,E,0,3,FRA1,2024-25,4.2,3.6,1.82
+Auxerre,Montpellier,2025-03-30,D,1,0,FRA1,2024-25,1.69,3.8,4.5
+Le Havre,Nantes,2025-03-30,D,3,2,FRA1,2024-25,3.1,3.2,2.37
+Lille,Lens,2025-03-30,D,1,0,FRA1,2024-25,2.0,3.4,3.75
+Celta,Las Palmas,2025-03-31,N,1,1,ESP1,2024-25,1.57,4.1,5.5
+Verona,Parma,2025-03-31,N,0,0,ITA1,2024-25,2.4,3.1,3.1
+Lazio,Torino,2025-03-31,N,1,1,ITA1,2024-25,1.75,3.3,5.25
+Arsenal,Fulham,2025-04-01,D,2,1,ENG1,2024-25,1.48,4.33,7.0
+Wolves,West Ham,2025-04-01,D,1,0,ENG1,2024-25,2.5,3.2,2.9
+Nott'm Forest,Man United,2025-04-01,D,1,0,ENG1,2024-25,2.3,3.4,3.1
+Brighton,Aston Villa,2025-04-02,E,0,3,ENG1,2024-25,2.05,3.8,3.25
+Newcastle,Brentford,2025-04-02,D,2,1,ENG1,2024-25,1.73,4.5,4.0
+Man City,Leicester,2025-04-02,D,2,0,ENG1,2024-25,1.2,8.0,10.0
+Southampton,Crystal Palace,2025-04-02,N,1,1,ENG1,2024-25,5.75,3.8,1.62
+Bournemouth,Ipswich,2025-04-02,E,1,2,ENG1,2024-25,1.36,5.25,7.5
+Liverpool,Everton,2025-04-02,D,1,0,ENG1,2024-25,1.36,5.0,8.0
+Chelsea,Tottenham,2025-04-03,D,1,0,ENG1,2024-25,1.65,4.5,4.5
+Nice,Nantes,2025-04-04,E,1,2,FRA1,2024-25,1.5,4.2,6.5
+Vallecano,Espanol,2025-04-04,E,0,4,ESP1,2024-25,1.65,3.5,6.0
+Augsburg,Bayern Munich,2025-04-04,E,1,3,GER1,2024-25,7.5,4.75,1.42
+Genoa,Udinese,2025-04-04,D,1,0,ITA1,2024-25,2.45,2.88,3.4
+RB Leipzig,Hoffenheim,2025-04-05,D,3,1,GER1,2024-25,1.55,4.2,5.5
+Freiburg,Dortmund,2025-04-05,E,1,4,GER1,2024-25,3.1,3.5,2.2
+Heidenheim,Leverkusen,2025-04-05,E,0,1,GER1,2024-25,6.5,4.75,1.44
+Mainz,Holstein Kiel,2025-04-05,N,1,1,GER1,2024-25,1.45,4.5,7.0
+Lyon,Lille,2025-04-05,D,2,1,FRA1,2024-25,2.2,3.6,3.1
+Bochum,Stuttgart,2025-04-05,E,0,4,GER1,2024-25,3.1,3.7,2.15
+Aston Villa,Nott'm Forest,2025-04-05,D,2,1,ENG1,2024-25,1.95,3.6,3.7
+Girona,Alaves,2025-04-05,E,0,1,ESP1,2024-25,2.05,3.4,3.6
+Ipswich,Wolves,2025-04-05,E,1,2,ENG1,2024-25,2.7,3.25,2.63
+Crystal Palace,Brighton,2025-04-05,D,2,1,ENG1,2024-25,2.35,3.6,2.8
+Everton,Arsenal,2025-04-05,N,1,1,ENG1,2024-25,5.25,3.25,1.75
+Barcelona,Betis,2025-04-05,N,1,1,ESP1,2024-25,1.36,5.5,7.0
+Mallorca,Celta,2025-04-05,E,1,2,ESP1,2024-25,2.63,3.2,2.8
+Real Madrid,Valencia,2025-04-05,E,1,2,ESP1,2024-25,1.3,5.75,8.5
+Paris SG,Angers,2025-04-05,D,1,0,FRA1,2024-25,1.14,8.0,19.0
+West Ham,Bournemouth,2025-04-05,N,2,2,ENG1,2024-25,3.0,3.5,2.3
+Werder Bremen,Ein Frankfurt,2025-04-05,D,2,0,GER1,2024-25,2.63,3.5,2.5
+Brest,Monaco,2025-04-05,D,2,1,FRA1,2024-25,4.0,3.6,1.9
+Monza,Como,2025-04-05,E,1,3,ITA1,2024-25,5.0,3.8,1.7
+Parma,Inter,2025-04-05,N,2,2,ITA1,2024-25,6.5,4.5,1.48
+Milan,Fiorentina,2025-04-05,N,2,2,ITA1,2024-25,1.9,3.5,4.2
+Rennes,Auxerre,2025-04-06,E,0,1,FRA1,2024-25,1.85,3.6,4.33
+Fulham,Liverpool,2025-04-06,D,3,2,ENG1,2024-25,4.5,3.5,1.83
+Brentford,Chelsea,2025-04-06,N,0,0,ENG1,2024-25,3.2,3.6,2.15
+Las Palmas,Sociedad,2025-04-06,E,1,3,ESP1,2024-25,3.2,3.2,2.35
+Reims,Strasbourg,2025-04-06,E,0,1,FRA1,2024-25,3.2,3.6,2.15
+Villarreal,Ath Bilbao,2025-04-06,N,0,0,ESP1,2024-25,2.2,3.3,3.25
+Roma,Juventus,2025-04-06,N,1,1,ITA1,2024-25,2.5,3.1,3.0
+Atalanta,Lazio,2025-04-06,E,0,1,ITA1,2024-25,1.7,3.8,5.0
+Lens,St Etienne,2025-04-06,D,1,0,FRA1,2024-25,1.55,4.1,6.0
+Empoli,Cagliari,2025-04-06,N,0,0,ITA1,2024-25,2.45,3.0,3.1
+Man United,Man City,2025-04-06,N,0,0,ENG1,2024-25,3.4,3.6,2.1
+Sevilla,Ath Madrid,2025-04-06,E,1,2,ESP1,2024-25,3.5,3.2,2.2
+Montpellier,Le Havre,2025-04-06,E,0,2,FRA1,2024-25,2.4,3.25,3.0
+Lecce,Venezia,2025-04-06,N,1,1,ITA1,2024-25,2.3,3.1,3.4
+St Pauli,M'gladbach,2025-04-06,N,1,1,GER1,2024-25,2.5,3.3,2.75
+Union Berlin,Wolfsburg,2025-04-06,D,1,0,GER1,2024-25,2.45,3.3,2.88
+Marseille,Toulouse,2025-04-06,D,3,2,FRA1,2024-25,1.75,3.8,4.5
+Valladolid,Getafe,2025-04-06,E,0,4,ESP1,2024-25,4.75,3.1,1.9
+Torino,Verona,2025-04-06,N,1,1,ITA1,2024-25,1.8,3.2,5.25
+Tottenham,Southampton,2025-04-06,D,3,1,ENG1,2024-25,1.38,5.5,6.5
+Bologna,Napoli,2025-04-07,N,1,1,ITA1,2024-25,2.9,3.0,2.7
+Leicester,Newcastle,2025-04-07,E,0,3,ENG1,2024-25,6.5,4.2,1.48
+Leganes,Osasuna,2025-04-07,N,1,1,ESP1,2024-25,2.7,3.1,2.75
+Udinese,Milan,2025-04-11,E,0,4,ITA1,2024-25,4.0,3.6,1.91
+Valencia,Sevilla,2025-04-11,D,1,0,ESP1,2024-25,2.3,3.1,3.4
+Wolfsburg,RB Leipzig,2025-04-11,E,2,3,GER1,2024-25,2.88,3.75,2.3
+Lens,Reims,2025-04-11,E,0,2,FRA1,2024-25,1.53,4.1,6.25
+Inter,Cagliari,2025-04-12,D,3,1,ITA1,2024-25,1.33,5.25,8.0
+Venezia,Monza,2025-04-12,D,1,0,ITA1,2024-25,1.73,3.6,5.0
+Strasbourg,Nice,2025-04-12,N,2,2,FRA1,2024-25,2.55,3.3,2.75
+Holstein Kiel,St Pauli,2025-04-12,E,1,2,GER1,2024-25,3.25,3.3,2.25
+Toulouse,Lille,2025-04-12,E,1,2,FRA1,2024-25,2.8,3.3,2.55
+Hoffenheim,Mainz,2025-04-12,D,2,0,GER1,2024-25,2.7,3.5,2.55
+Bochum,Augsburg,2025-04-12,E,1,2,GER1,2024-25,2.5,3.4,2.8
+M'gladbach,Freiburg,2025-04-12,E,1,2,GER1,2024-25,2.15,3.6,3.25
+Bayern Munich,Dortmund,2025-04-12,N,2,2,GER1,2024-25,1.44,5.25,6.0
+Sociedad,Mallorca,2025-04-12,E,0,2,ESP1,2024-25,1.75,3.4,5.5
+Juventus,Lecce,2025-04-12,D,2,1,ITA1,2024-25,1.33,4.5,10.0
+Celta,Espanol,2025-04-12,E,0,2,ESP1,2024-25,1.62,3.7,6.0
+Getafe,Las Palmas,2025-04-12,E,1,3,ESP1,2024-25,1.75,3.3,5.5
+Southampton,Aston Villa,2025-04-12,E,0,3,ENG1,2024-25,6.0,4.2,1.55
+Nott'm Forest,Everton,2025-04-12,E,0,1,ENG1,2024-25,2.1,3.3,3.7
+Brighton,Leicester,2025-04-12,N,2,2,ENG1,2024-25,1.29,6.0,10.0
+Man City,Crystal Palace,2025-04-12,D,5,2,ENG1,2024-25,1.5,4.75,5.75
+Leganes,Barcelona,2025-04-12,E,0,1,ESP1,2024-25,8.5,6.0,1.3
+Leverkusen,Union Berlin,2025-04-12,N,0,0,GER1,2024-25,1.33,4.75,9.5
+Monaco,Marseille,2025-04-12,D,3,0,FRA1,2024-25,2.0,3.8,3.4
+Arsenal,Brentford,2025-04-12,N,1,1,ENG1,2024-25,1.6,4.33,5.0
+Ath Bilbao,Vallecano,2025-04-13,D,3,1,ESP1,2024-25,1.75,3.4,5.5
+St Etienne,Brest,2025-04-13,N,3,3,FRA1,2024-25,3.5,3.6,2.05
+Angers,Montpellier,2025-04-13,D,2,0,FRA1,2024-25,1.9,3.5,4.1
+Betis,Villarreal,2025-04-13,E,1,2,ESP1,2024-25,2.35,3.3,3.1
+Chelsea,Ipswich,2025-04-13,N,2,2,ENG1,2024-25,1.27,7.0,8.5
+Liverpool,West Ham,2025-04-13,D,2,1,ENG1,2024-25,1.3,6.0,8.0
+Stuttgart,Werder Bremen,2025-04-13,E,1,2,GER1,2024-25,1.65,4.33,4.5
+Ein Frankfurt,Heidenheim,2025-04-13,D,3,0,GER1,2024-25,1.73,4.2,4.2
+Osasuna,Girona,2025-04-13,D,2,1,ESP1,2024-25,2.45,3.2,3.1
+Lazio,Roma,2025-04-13,N,1,1,ITA1,2024-25,2.8,3.2,2.63
+Como,Torino,2025-04-13,D,1,0,ITA1,2024-25,1.91,3.5,4.1
+Verona,Genoa,2025-04-13,N,0,0,ITA1,2024-25,3.0,2.9,2.63
+Fiorentina,Parma,2025-04-13,N,0,0,ITA1,2024-25,1.73,3.8,4.75
+Atalanta,Bologna,2025-04-13,D,2,0,ITA1,2024-25,1.95,3.5,3.9
+Auxerre,Lyon,2025-04-13,E,1,3,FRA1,2024-25,3.6,3.6,2.0
+Wolves,Tottenham,2025-04-13,D,4,2,ENG1,2024-25,2.2,3.6,3.1
+Newcastle,Man United,2025-04-13,D,4,1,ENG1,2024-25,1.65,4.2,4.75
+Alaves,Real Madrid,2025-04-13,E,0,1,ESP1,2024-25,5.25,4.1,1.62
+Le Havre,Rennes,2025-04-13,E,1,5,FRA1,2024-25,3.5,3.4,2.1
+Ath Madrid,Valladolid,2025-04-14,D,4,2,ESP1,2024-25,1.14,8.0,19.0
+Bournemouth,Fulham,2025-04-14,D,1,0,ENG1,2024-25,2.15,3.5,3.3
+Napoli,Empoli,2025-04-14,D,3,0,ITA1,2024-25,1.33,5.0,9.5
+Newcastle,Crystal Palace,2025-04-16,D,5,0,ENG1,2024-25,1.67,3.9,5.0
+Espanol,Getafe,2025-04-18,D,1,0,ESP1,2024-25,2.88,2.63,3.0
+Rennes,Nantes,2025-04-18,D,2,1,FRA1,2024-25,1.8,3.5,4.75
+Barcelona,Celta,2025-04-19,D,4,3,ESP1,2024-25,1.3,5.75,8.0
+Heidenheim,Bayern Munich,2025-04-19,E,0,4,GER1,2024-25,9.0,6.0,1.29
+Mainz,Wolfsburg,2025-04-19,N,2,2,GER1,2024-25,2.0,3.6,3.6
+RB Leipzig,Holstein Kiel,2025-04-19,N,1,1,GER1,2024-25,1.33,5.75,7.5
+Werder Bremen,Bochum,2025-04-19,D,1,0,GER1,2024-25,1.73,4.1,4.33
+Roma,Verona,2025-04-19,D,1,0,ITA1,2024-25,1.4,4.5,8.5
+Mallorca,Leganes,2025-04-19,N,0,0,ESP1,2024-25,1.85,3.1,5.0
+Lecce,Como,2025-04-19,E,0,3,ITA1,2024-25,3.75,3.3,2.05
+Monza,Napoli,2025-04-19,E,0,1,ITA1,2024-25,13.0,5.0,1.29
+Paris SG,Le Havre,2025-04-19,D,2,1,FRA1,2024-25,1.13,9.0,17.0
+Monaco,Strasbourg,2025-04-19,N,0,0,FRA1,2024-25,1.57,4.75,4.75
+Union Berlin,Stuttgart,2025-04-19,N,4,4,GER1,2024-25,2.8,3.4,2.45
+Las Palmas,Ath Madrid,2025-04-19,D,1,0,ESP1,2024-25,5.75,4.2,1.55
+Freiburg,Hoffenheim,2025-04-19,D,3,2,GER1,2024-25,1.91,3.7,3.75
+Marseille,Montpellier,2025-04-19,D,5,1,FRA1,2024-25,1.22,7.0,11.0
+Brentford,Brighton,2025-04-19,D,4,2,ENG1,2024-25,2.4,3.75,2.63
+Crystal Palace,Bournemouth,2025-04-19,N,0,0,ENG1,2024-25,2.45,3.6,2.63
+Everton,Man City,2025-04-19,E,0,2,ENG1,2024-25,3.7,3.6,1.91
+West Ham,Southampton,2025-04-19,N,1,1,ENG1,2024-25,1.48,4.33,6.5
+Aston Villa,Newcastle,2025-04-19,D,4,1,ENG1,2024-25,2.3,3.6,2.75
+Vallecano,Valencia,2025-04-19,N,1,1,ESP1,2024-25,2.25,3.0,3.4
+Brest,Lens,2025-04-20,E,1,3,FRA1,2024-25,2.35,3.3,3.1
+Nice,Angers,2025-04-20,D,2,1,FRA1,2024-25,1.38,5.0,8.0
+Reims,Toulouse,2025-04-20,D,1,0,FRA1,2024-25,3.3,3.25,2.25
+St Etienne,Lyon,2025-04-20,D,2,1,FRA1,2024-25,5.25,4.2,1.62
+Milan,Atalanta,2025-04-20,E,0,1,ITA1,2024-25,2.5,3.4,2.75
+Bologna,Inter,2025-04-20,D,1,0,ITA1,2024-25,3.4,3.1,2.3
+Empoli,Venezia,2025-04-20,N,2,2,ITA1,2024-25,2.25,3.0,3.6
+Leicester,Liverpool,2025-04-20,E,0,1,ENG1,2024-25,11.0,6.25,1.22
+Valladolid,Osasuna,2025-04-20,E,2,3,ESP1,2024-25,4.5,3.4,1.83
+Villarreal,Sociedad,2025-04-20,N,2,2,ESP1,2024-25,1.7,3.7,5.0
+Fulham,Chelsea,2025-04-20,E,1,2,ENG1,2024-25,2.7,3.7,2.35
+St Pauli,Leverkusen,2025-04-20,N,1,1,GER1,2024-25,5.25,3.8,1.67
+Dortmund,M'gladbach,2025-04-20,D,3,2,GER1,2024-25,1.42,5.25,6.5
+Augsburg,Ein Frankfurt,2025-04-20,N,0,0,GER1,2024-25,2.55,3.3,2.75
+Lille,Auxerre,2025-04-20,D,3,1,FRA1,2024-25,1.5,4.2,7.0
+Real Madrid,Ath Bilbao,2025-04-20,D,1,0,ESP1,2024-25,1.65,3.9,5.25
+Sevilla,Alaves,2025-04-20,N,1,1,ESP1,2024-25,2.0,3.1,4.2
+Man United,Wolves,2025-04-20,E,0,1,ENG1,2024-25,2.0,3.6,3.6
+Ipswich,Arsenal,2025-04-20,E,0,4,ENG1,2024-25,8.0,4.5,1.4
+Tottenham,Nott'm Forest,2025-04-21,E,1,2,ENG1,2024-25,2.45,3.6,2.63
+Girona,Betis,2025-04-21,E,1,3,ESP1,2024-25,2.88,3.3,2.45
+Man City,Aston Villa,2025-04-22,D,2,1,ENG1,2024-25,1.8,4.1,3.9
+Nantes,Paris SG,2025-04-22,N,1,1,FRA1,2024-25,6.25,5.5,1.4
+Barcelona,Mallorca,2025-04-22,D,1,0,ESP1,2024-25,1.2,7.0,13.0
+Valencia,Espanol,2025-04-22,N,1,1,ESP1,2024-25,1.95,3.3,4.1
+Torino,Udinese,2025-04-23,D,2,0,ITA1,2024-25,2.4,2.9,3.3
+Arsenal,Crystal Palace,2025-04-23,N,2,2,ENG1,2024-25,1.4,4.75,7.5
+Getafe,Real Madrid,2025-04-23,E,0,1,ESP1,2024-25,4.75,3.6,1.75
+Celta,Villarreal,2025-04-23,D,3,0,ESP1,2024-25,2.5,3.4,2.8
+Ath Bilbao,Las Palmas,2025-04-23,D,1,0,ESP1,2024-25,1.36,5.25,7.0
+Alaves,Sociedad,2025-04-23,D,1,0,ESP1,2024-25,2.35,3.0,3.4
+Cagliari,Fiorentina,2025-04-23,E,1,2,ITA1,2024-25,3.1,3.1,2.45
+Parma,Juventus,2025-04-23,D,1,0,ITA1,2024-25,4.75,3.6,1.75
+Genoa,Lazio,2025-04-23,E,0,2,ITA1,2024-25,3.3,3.2,2.3
+Ath Madrid,Vallecano,2025-04-24,D,3,0,ESP1,2024-25,1.53,4.0,6.5
+Leganes,Girona,2025-04-24,N,1,1,ESP1,2024-25,2.75,3.1,2.75
+Osasuna,Sevilla,2025-04-24,D,1,0,ESP1,2024-25,2.5,3.0,3.2
+Betis,Valladolid,2025-04-24,D,5,1,ESP1,2024-25,1.2,7.0,13.0
+Stuttgart,Heidenheim,2025-04-25,E,0,1,GER1,2024-25,1.48,5.0,5.75
+Paris SG,Nice,2025-04-25,E,1,3,FRA1,2024-25,1.7,4.5,4.1
+Wolves,Leicester,2025-04-26,D,3,0,ENG1,2024-25,1.5,4.2,6.25
+Southampton,Fulham,2025-04-26,E,1,2,ENG1,2024-25,5.25,4.0,1.6
+Newcastle,Ipswich,2025-04-26,D,3,0,ENG1,2024-25,1.18,7.5,13.0
+Brighton,West Ham,2025-04-26,D,3,2,ENG1,2024-25,1.67,4.2,4.75
+Chelsea,Everton,2025-04-26,D,1,0,ENG1,2024-25,1.55,4.0,6.0
+Lyon,Rennes,2025-04-26,D,4,1,FRA1,2024-25,1.75,4.2,4.1
+Leverkusen,Augsburg,2025-04-26,D,2,0,GER1,2024-25,1.36,5.0,8.5
+Strasbourg,St Etienne,2025-04-26,D,3,1,FRA1,2024-25,1.62,4.2,5.0
+Le Havre,Monaco,2025-04-26,N,1,1,FRA1,2024-25,6.5,5.0,1.42
+Bayern Munich,Mainz,2025-04-26,D,3,0,GER1,2024-25,1.22,7.0,11.0
+Hoffenheim,Dortmund,2025-04-26,E,2,3,GER1,2024-25,4.1,4.33,1.73
+Holstein Kiel,M'gladbach,2025-04-26,D,4,3,GER1,2024-25,3.1,3.8,2.15
+Wolfsburg,Freiburg,2025-04-26,E,0,1,GER1,2024-25,2.35,3.5,2.88
+Ein Frankfurt,RB Leipzig,2025-04-26,D,4,0,GER1,2024-25,2.15,3.8,3.0
+Werder Bremen,St Pauli,2025-04-27,N,0,0,GER1,2024-25,1.85,3.6,4.0
+Angers,Lille,2025-04-27,E,0,2,FRA1,2024-25,6.0,3.9,1.57
+Lens,Auxerre,2025-04-27,E,0,4,FRA1,2024-25,1.6,4.0,5.5
+Marseille,Brest,2025-04-27,D,4,1,FRA1,2024-25,1.5,4.5,6.0
+Montpellier,Reims,2025-04-27,N,0,0,FRA1,2024-25,4.5,3.6,1.75
+Inter,Roma,2025-04-27,E,0,1,ITA1,2024-25,1.73,3.8,4.75
+Atalanta,Lecce,2025-04-27,N,1,1,ITA1,2024-25,1.25,6.0,11.0
+Juventus,Monza,2025-04-27,D,2,0,ITA1,2024-25,1.2,7.5,12.0
+Bochum,Union Berlin,2025-04-27,N,1,1,GER1,2024-25,2.25,3.4,3.1
+Fiorentina,Empoli,2025-04-27,D,2,1,ITA1,2024-25,1.83,3.5,4.5
+Venezia,Milan,2025-04-27,E,0,2,ITA1,2024-25,4.75,4.0,1.7
+Como,Genoa,2025-04-27,D,1,0,ITA1,2024-25,1.85,3.4,4.75
+Nantes,Toulouse,2025-04-27,N,0,0,FRA1,2024-25,2.88,3.25,2.45
+Napoli,Torino,2025-04-27,D,2,0,ITA1,2024-25,1.42,4.33,8.0
+Bournemouth,Man United,2025-04-27,N,1,1,ENG1,2024-25,1.67,4.0,4.5
+Villarreal,Espanol,2025-04-27,D,1,0,ESP1,2024-25,1.44,5.0,6.25
+Liverpool,Tottenham,2025-04-27,D,5,1,ENG1,2024-25,1.25,6.0,11.0
+Lazio,Parma,2025-04-28,N,2,2,ITA1,2024-25,1.53,4.5,5.75
+Verona,Cagliari,2025-04-28,E,0,2,ITA1,2024-25,2.5,2.75,3.5
+Udinese,Bologna,2025-04-28,N,0,0,ITA1,2024-25,4.5,3.5,1.85
+Nott'm Forest,Brentford,2025-05-01,E,0,2,ENG1,2024-25,2.15,3.5,3.25
+Torino,Venezia,2025-05-02,N,1,1,ITA1,2024-25,2.5,2.88,3.25
+Vallecano,Getafe,2025-05-02,D,1,0,ESP1,2024-25,2.38,3.0,3.4
+Nice,Reims,2025-05-02,D,1,0,FRA1,2024-25,1.4,4.75,7.5
+Man City,Wolves,2025-05-02,D,1,0,ENG1,2024-25,1.4,4.75,7.5
+Heidenheim,Bochum,2025-05-02,N,0,0,GER1,2024-25,2.25,3.6,3.1
+Union Berlin,Werder Bremen,2025-05-03,N,2,2,GER1,2024-25,2.7,3.4,2.55
+St Pauli,Stuttgart,2025-05-03,E,0,1,GER1,2024-25,2.62,3.5,2.55
+RB Leipzig,Bayern Munich,2025-05-03,N,3,3,GER1,2024-25,4.5,4.33,1.62
+M'gladbach,Hoffenheim,2025-05-03,N,4,4,GER1,2024-25,2.1,4.0,3.0
+Alaves,Ath Madrid,2025-05-03,N,0,0,ESP1,2024-25,3.7,3.1,2.15
+Valladolid,Barcelona,2025-05-03,E,1,2,ESP1,2024-25,15.0,8.0,1.14
+Dortmund,Wolfsburg,2025-05-03,D,4,0,GER1,2024-25,1.33,5.75,7.5
+St Etienne,Monaco,2025-05-03,E,1,3,FRA1,2024-25,6.5,5.25,1.37
+Villarreal,Osasuna,2025-05-03,D,4,2,ESP1,2024-25,1.53,4.2,6.0
+Toulouse,Rennes,2025-05-03,D,2,1,FRA1,2024-25,2.15,3.4,3.4
+Las Palmas,Valencia,2025-05-03,E,2,3,ESP1,2024-25,2.63,3.3,2.7
+Arsenal,Bournemouth,2025-05-03,E,1,2,ENG1,2024-25,2.05,3.7,3.4
+Leicester,Southampton,2025-05-03,D,2,0,ENG1,2024-25,2.3,3.6,2.88
+Everton,Ipswich,2025-05-03,N,2,2,ENG1,2024-25,1.45,4.33,6.5
+Strasbourg,Paris SG,2025-05-03,D,2,1,FRA1,2024-25,2.45,3.75,2.6
+Aston Villa,Fulham,2025-05-03,D,1,0,ENG1,2024-25,1.77,3.75,4.5
+Cagliari,Udinese,2025-05-03,E,1,2,ITA1,2024-25,2.2,3.2,3.5
+Parma,Como,2025-05-03,E,0,1,ITA1,2024-25,3.1,3.3,2.3
+Lecce,Napoli,2025-05-03,E,0,1,ITA1,2024-25,7.0,3.8,1.55
+Inter,Verona,2025-05-03,D,1,0,ITA1,2024-25,1.3,5.25,10.0
+West Ham,Tottenham,2025-05-04,N,1,1,ENG1,2024-25,2.1,3.7,3.25
+Brighton,Newcastle,2025-05-04,N,1,1,ENG1,2024-25,2.88,3.7,2.3
+Brentford,Man United,2025-05-04,D,4,3,ENG1,2024-25,1.65,4.1,4.75
+Empoli,Lazio,2025-05-04,E,0,1,ITA1,2024-25,4.33,3.6,1.83
+Monza,Atalanta,2025-05-04,E,0,4,ITA1,2024-25,13.0,6.0,1.22
+Roma,Fiorentina,2025-05-04,D,1,0,ITA1,2024-25,1.65,3.7,5.5
+Bologna,Juventus,2025-05-04,N,1,1,ITA1,2024-25,2.4,3.1,3.2
+Lyon,Lens,2025-05-04,E,1,2,FRA1,2024-25,1.55,4.33,5.75
+Lille,Marseille,2025-05-04,N,1,1,FRA1,2024-25,2.35,3.25,3.1
+Sociedad,Ath Bilbao,2025-05-04,N,0,0,ESP1,2024-25,2.55,3.0,3.0
+Espanol,Betis,2025-05-04,E,1,2,ESP1,2024-25,3.3,3.0,2.38
+Sevilla,Leganes,2025-05-04,N,2,2,ESP1,2024-25,1.77,3.5,4.75
+Real Madrid,Celta,2025-05-04,D,3,2,ESP1,2024-25,1.33,5.75,7.0
+Chelsea,Liverpool,2025-05-04,D,3,1,ENG1,2024-25,2.15,3.7,3.1
+Freiburg,Leverkusen,2025-05-04,N,2,2,GER1,2024-25,3.2,3.4,2.25
+Augsburg,Holstein Kiel,2025-05-04,E,1,3,GER1,2024-25,1.83,3.9,4.0
+Nantes,Angers,2025-05-04,E,0,1,FRA1,2024-25,1.9,3.2,4.75
+Auxerre,Le Havre,2025-05-04,E,1,2,FRA1,2024-25,2.1,3.6,3.25
+Brest,Montpellier,2025-05-04,D,1,0,FRA1,2024-25,1.36,5.25,7.5
+Mainz,Ein Frankfurt,2025-05-04,N,1,1,GER1,2024-25,2.35,3.5,2.9
+Crystal Palace,Nott'm Forest,2025-05-05,N,1,1,ENG1,2024-25,2.25,3.4,3.2
+Girona,Mallorca,2025-05-05,D,1,0,ESP1,2024-25,2.0,3.1,4.2
+Genoa,Milan,2025-05-05,E,1,2,ITA1,2024-25,4.75,3.7,1.8
+Wolfsburg,Hoffenheim,2025-05-09,N,2,2,GER1,2024-25,2.2,3.6,2.9
+Las Palmas,Vallecano,2025-05-09,E,0,1,ESP1,2024-25,2.45,3.25,3.0
+Milan,Bologna,2025-05-09,D,3,1,ITA1,2024-25,2.3,3.4,3.0
+Fulham,Everton,2025-05-10,E,1,3,ENG1,2024-25,1.82,3.4,4.5
+Brest,Lille,2025-05-10,D,2,0,FRA1,2024-25,4.5,3.8,1.75
+Le Havre,Marseille,2025-05-10,E,1,3,FRA1,2024-25,6.0,4.5,1.5
+Monaco,Lyon,2025-05-10,D,2,0,FRA1,2024-25,1.83,4.2,3.7
+Reims,St Etienne,2025-05-10,E,0,2,FRA1,2024-25,2.1,3.7,3.2
+Mallorca,Valladolid,2025-05-10,D,2,1,ESP1,2024-25,1.33,5.25,9.0
+Toulouse,Lens,2025-05-10,N,1,1,FRA1,2024-25,2.25,3.5,3.1
+Ath Madrid,Sociedad,2025-05-10,D,4,0,ESP1,2024-25,1.67,3.7,5.0
+Auxerre,Nantes,2025-05-10,N,1,1,FRA1,2024-25,2.8,3.4,2.45
+Girona,Villarreal,2025-05-10,E,0,1,ESP1,2024-25,3.1,3.8,2.1
+Celta,Sevilla,2025-05-10,D,3,2,ESP1,2024-25,1.8,3.6,4.5
+Valencia,Getafe,2025-05-10,D,3,0,ESP1,2024-25,2.0,3.0,4.33
+Rennes,Nice,2025-05-10,D,2,0,FRA1,2024-25,3.6,3.8,1.95
+Angers,Strasbourg,2025-05-10,D,2,1,FRA1,2024-25,4.2,3.75,1.8
+Montpellier,Paris SG,2025-05-10,E,1,4,FRA1,2024-25,9.0,7.0,1.25
+Bochum,Mainz,2025-05-10,E,1,4,GER1,2024-25,2.9,3.6,2.3
+Holstein Kiel,Freiburg,2025-05-10,E,1,2,GER1,2024-25,3.1,3.75,2.15
+Union Berlin,Heidenheim,2025-05-10,E,0,3,GER1,2024-25,2.25,3.3,3.3
+Werder Bremen,RB Leipzig,2025-05-10,N,0,0,GER1,2024-25,2.35,3.7,2.8
+Bayern Munich,M'gladbach,2025-05-10,D,2,0,GER1,2024-25,1.17,9.5,11.0
+Empoli,Parma,2025-05-10,D,2,1,ITA1,2024-25,2.15,3.3,3.5
+Lazio,Juventus,2025-05-10,N,1,1,ITA1,2024-25,2.45,3.2,3.0
+Como,Cagliari,2025-05-10,D,3,1,ITA1,2024-25,1.73,3.8,4.75
+Ipswich,Brentford,2025-05-10,E,0,1,ENG1,2024-25,5.0,4.0,1.65
+Bournemouth,Aston Villa,2025-05-10,E,0,1,ENG1,2024-25,2.4,3.6,2.75
+Wolves,Brighton,2025-05-10,E,0,2,ENG1,2024-25,2.7,3.5,2.5
+Southampton,Man City,2025-05-10,N,0,0,ENG1,2024-25,11.0,7.5,1.2
+Torino,Inter,2025-05-11,E,0,2,ITA1,2024-25,5.75,4.0,1.57
+Ath Bilbao,Alaves,2025-05-11,D,1,0,ESP1,2024-25,1.8,2.9,4.5
+Barcelona,Real Madrid,2025-05-11,D,4,3,ESP1,2024-25,1.9,3.7,3.2
+Leganes,Espanol,2025-05-11,D,3,2,ESP1,2024-25,2.4,3.0,3.2
+Ein Frankfurt,St Pauli,2025-05-11,N,2,2,GER1,2024-25,1.53,4.33,5.75
+Betis,Osasuna,2025-05-11,N,1,1,ESP1,2024-25,1.62,3.75,5.75
+Leverkusen,Dortmund,2025-05-11,E,2,4,GER1,2024-25,2.7,3.9,2.35
+Stuttgart,Augsburg,2025-05-11,D,4,0,GER1,2024-25,1.55,4.33,5.75
+Verona,Lecce,2025-05-11,N,1,1,ITA1,2024-25,2.15,3.0,3.75
+Udinese,Monza,2025-05-11,E,1,2,ITA1,2024-25,1.48,4.2,7.0
+Napoli,Genoa,2025-05-11,N,2,2,ITA1,2024-25,1.3,5.25,11.0
+Liverpool,Arsenal,2025-05-11,N,2,2,ENG1,2024-25,2.0,3.6,3.6
+Tottenham,Crystal Palace,2025-05-11,E,0,2,ENG1,2024-25,2.63,3.6,2.5
+Nott'm Forest,Leicester,2025-05-11,N,2,2,ENG1,2024-25,1.33,5.25,8.0
+Man United,West Ham,2025-05-11,E,0,2,ENG1,2024-25,1.9,3.6,4.0
+Newcastle,Chelsea,2025-05-11,D,2,0,ENG1,2024-25,2.1,3.75,3.1
+Venezia,Fiorentina,2025-05-12,D,2,1,ITA1,2024-25,3.1,3.2,2.38
+Atalanta,Roma,2025-05-12,D,2,1,ITA1,2024-25,1.95,3.6,3.75
+Sevilla,Las Palmas,2025-05-13,D,1,0,ESP1,2024-25,1.67,3.7,5.25
+Sociedad,Celta,2025-05-13,E,0,1,ESP1,2024-25,2.3,3.3,3.1
+Valladolid,Girona,2025-05-13,E,0,1,ESP1,2024-25,4.75,3.9,1.73
+Real Madrid,Mallorca,2025-05-14,D,2,1,ESP1,2024-25,1.38,5.25,7.0
+Villarreal,Leganes,2025-05-14,D,3,0,ESP1,2024-25,1.33,5.75,8.0
+Alaves,Valencia,2025-05-14,D,1,0,ESP1,2024-25,2.1,3.1,3.7
+Espanol,Barcelona,2025-05-15,E,0,2,ESP1,2024-25,9.0,5.75,1.3
+Vallecano,Betis,2025-05-15,N,2,2,ESP1,2024-25,3.0,3.2,2.4
+Osasuna,Ath Madrid,2025-05-15,D,2,0,ESP1,2024-25,3.6,3.3,2.1
+Getafe,Ath Bilbao,2025-05-15,E,0,2,ESP1,2024-25,3.2,2.75,2.63
+Aston Villa,Tottenham,2025-05-16,D,2,0,ENG1,2024-25,1.3,6.0,8.5
+Chelsea,Man United,2025-05-16,D,1,0,ENG1,2024-25,1.44,5.0,6.25
+Lille,Reims,2025-05-17,D,2,1,FRA1,2024-25,1.38,4.75,8.5
+Lyon,Angers,2025-05-17,D,2,0,FRA1,2024-25,1.29,6.0,9.0
+Marseille,Rennes,2025-05-17,D,4,2,FRA1,2024-25,1.75,3.9,4.2
+Nantes,Montpellier,2025-05-17,D,3,0,FRA1,2024-25,1.53,4.5,5.5
+Nice,Brest,2025-05-17,D,6,0,FRA1,2024-25,1.48,4.5,6.5
+Paris SG,Auxerre,2025-05-17,D,3,1,FRA1,2024-25,1.2,7.0,13.0
+Lens,Monaco,2025-05-17,D,4,0,FRA1,2024-25,3.9,4.1,1.83
+Strasbourg,Le Havre,2025-05-17,E,2,3,FRA1,2024-25,1.57,4.75,5.0
+Mainz,Leverkusen,2025-05-17,N,2,2,GER1,2024-25,2.15,3.9,3.0
+Dortmund,Holstein Kiel,2025-05-17,D,3,0,GER1,2024-25,1.09,12.0,19.0
+Augsburg,Union Berlin,2025-05-17,E,1,2,GER1,2024-25,2.1,3.5,3.4
+Hoffenheim,Bayern Munich,2025-05-17,E,0,4,GER1,2024-25,5.0,5.25,1.5
+St Etienne,Toulouse,2025-05-17,E,2,3,FRA1,2024-25,1.95,4.2,3.25
+M'gladbach,Wolfsburg,2025-05-17,E,0,1,GER1,2024-25,2.2,4.2,2.8
+RB Leipzig,Stuttgart,2025-05-17,E,2,3,GER1,2024-25,2.0,4.2,3.2
+St Pauli,Bochum,2025-05-17,E,0,2,GER1,2024-25,1.67,4.2,4.5
+Freiburg,Ein Frankfurt,2025-05-17,E,1,3,GER1,2024-25,2.35,3.7,2.8
+Heidenheim,Werder Bremen,2025-05-17,E,1,4,GER1,2024-25,2.3,3.8,2.75
+Genoa,Atalanta,2025-05-17,E,2,3,ITA1,2024-25,4.5,3.9,1.75
+Monza,Empoli,2025-05-18,E,1,3,ITA1,2024-25,5.0,3.6,1.73
+Parma,Napoli,2025-05-18,N,0,0,ITA1,2024-25,6.25,4.2,1.5
+Arsenal,Newcastle,2025-05-18,D,1,0,ENG1,2024-25,1.95,3.7,3.7
+Verona,Como,2025-05-18,N,1,1,ITA1,2024-25,3.5,3.3,2.15
+Ath Madrid,Betis,2025-05-18,D,4,1,ESP1,2024-25,1.91,3.6,3.8
+Leicester,Ipswich,2025-05-18,D,2,0,ENG1,2024-25,2.3,3.6,2.9
+Brentford,Fulham,2025-05-18,E,2,3,ENG1,2024-25,1.91,3.9,3.6
+West Ham,Nott'm Forest,2025-05-18,E,1,2,ENG1,2024-25,2.75,3.3,2.55
+Inter,Lazio,2025-05-18,N,2,2,ITA1,2024-25,1.62,4.2,5.0
+Everton,Southampton,2025-05-18,D,2,0,ENG1,2024-25,1.4,4.75,7.5
+Cagliari,Venezia,2025-05-18,D,3,0,ITA1,2024-25,2.6,3.0,3.0
+Fiorentina,Bologna,2025-05-18,D,3,2,ITA1,2024-25,2.75,3.0,2.75
+Lecce,Torino,2025-05-18,D,1,0,ITA1,2024-25,1.83,3.4,4.6
+Roma,Milan,2025-05-18,D,3,1,ITA1,2024-25,2.3,3.6,2.9
+Barcelona,Villarreal,2025-05-18,E,2,3,ESP1,2024-25,1.83,4.1,3.75
+Juventus,Udinese,2025-05-18,D,2,0,ITA1,2024-25,1.38,4.75,8.5
+Celta,Vallecano,2025-05-18,E,1,2,ESP1,2024-25,1.75,3.9,4.33
+Las Palmas,Leganes,2025-05-18,E,0,1,ESP1,2024-25,2.9,3.5,2.35
+Mallorca,Getafe,2025-05-18,E,1,2,ESP1,2024-25,2.0,3.2,4.2
+Osasuna,Espanol,2025-05-18,D,2,0,ESP1,2024-25,1.8,3.3,4.75
+Sevilla,Real Madrid,2025-05-18,E,0,2,ESP1,2024-25,4.2,4.0,1.75
+Sociedad,Girona,2025-05-18,D,3,2,ESP1,2024-25,2.05,3.1,4.1
+Valencia,Ath Bilbao,2025-05-18,E,0,1,ESP1,2024-25,2.2,3.0,3.8
+Valladolid,Alaves,2025-05-18,E,0,1,ESP1,2024-25,6.0,3.75,1.6
+Brighton,Liverpool,2025-05-19,D,3,2,ENG1,2024-25,2.6,3.75,2.45
+Crystal Palace,Wolves,2025-05-20,D,4,2,ENG1,2024-25,2.25,3.3,3.2
+Man City,Bournemouth,2025-05-20,D,3,1,ENG1,2024-25,1.55,4.33,5.75
+Betis,Valencia,2025-05-23,N,1,1,ESP1,2024-25,1.91,3.75,3.75
+Como,Inter,2025-05-23,E,0,2,ITA1,2024-25,5.0,4.2,1.65
+Napoli,Cagliari,2025-05-23,D,2,0,ITA1,2024-25,1.2,7.0,12.0
+Espanol,Las Palmas,2025-05-24,D,2,0,ESP1,2024-25,1.38,4.75,8.0
+Leganes,Valladolid,2025-05-24,D,3,0,ESP1,2024-25,1.3,5.5,9.5
+Alaves,Osasuna,2025-05-24,N,1,1,ESP1,2024-25,3.2,3.2,2.35
+Getafe,Celta,2025-05-24,E,1,2,ESP1,2024-25,4.1,3.75,1.85
+Bologna,Genoa,2025-05-24,E,1,3,ITA1,2024-25,1.5,4.5,6.0
+Milan,Monza,2025-05-24,D,2,0,ITA1,2024-25,1.22,7.0,11.0
+Vallecano,Mallorca,2025-05-24,N,0,0,ESP1,2024-25,1.53,4.2,6.25
+Real Madrid,Sociedad,2025-05-24,D,2,0,ESP1,2024-25,1.42,5.0,6.5
+Atalanta,Parma,2025-05-25,E,2,3,ITA1,2024-25,1.75,3.5,5.0
+Torino,Roma,2025-05-25,E,0,2,ITA1,2024-25,5.5,4.2,1.57
+Lazio,Lecce,2025-05-25,E,0,1,ITA1,2024-25,1.53,3.7,7.5
+Empoli,Verona,2025-05-25,E,1,2,ITA1,2024-25,1.95,3.2,4.33
+Nott'm Forest,Chelsea,2025-05-25,E,0,1,ENG1,2024-25,3.0,3.75,2.2
+Fulham,Man City,2025-05-25,E,0,2,ENG1,2024-25,5.0,4.2,1.6
+Ipswich,West Ham,2025-05-25,E,1,3,ENG1,2024-25,3.0,3.8,2.2
+Liverpool,Crystal Palace,2025-05-25,N,1,1,ENG1,2024-25,1.4,6.0,5.75
+Man United,Aston Villa,2025-05-25,D,2,0,ENG1,2024-25,4.33,4.2,1.7
+Newcastle,Everton,2025-05-25,E,0,1,ENG1,2024-25,1.33,5.5,8.5
+Southampton,Arsenal,2025-05-25,E,1,2,ENG1,2024-25,8.5,6.0,1.3
+Tottenham,Brighton,2025-05-25,E,1,4,ENG1,2024-25,4.2,4.33,1.7
+Wolves,Brentford,2025-05-25,N,1,1,ENG1,2024-25,2.7,3.7,2.45
+Venezia,Juventus,2025-05-25,E,2,3,ITA1,2024-25,5.75,4.33,1.53
+Ath Bilbao,Barcelona,2025-05-25,E,0,3,ESP1,2024-25,3.2,3.75,2.1
+Villarreal,Sevilla,2025-05-25,D,4,2,ESP1,2024-25,1.48,5.0,6.0
+Girona,Ath Madrid,2025-05-25,E,0,4,ESP1,2024-25,3.8,3.75,1.91
+Bournemouth,Leicester,2025-05-25,D,2,0,ENG1,2024-25,1.33,5.25,8.5
+Udinese,Fiorentina,2025-05-25,E,2,3,ITA1,2024-25,3.7,3.6,2.0

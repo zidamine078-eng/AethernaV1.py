@@ -1,0 +1,3004 @@
+{
+  "config": {
+    "base_rating": 1500.0,
+    "home_advantage": 60.0,
+    "draw_base": 0.27,
+    "draw_adj_max": 0.06,
+    "decay_inactive_days": 180,
+    "decay_alpha": 0.95,
+    "k_new_team": 40.0,
+    "k_upset": 30.0,
+    "k_default": 20.0,
+    "form_window": 5,
+    "form_boost_scale": 100.0,
+    "context_uncertainty_mix": {
+      "derby": 0.1,
+      "relegation": 0.06,
+      "mid_week": 0.04
+    }
+  },
+  "ratings": {
+    "Crystal Palace": 1502.9102594480494,
+    "Arsenal": 1718.9624409963208,
+    "Lyon": 1626.6465142204952,
+    "Ajaccio": 1372.9083587996508,
+    "Ein Frankfurt": 1594.9584821980275,
+    "Bayern Munich": 1690.8462105368008,
+    "Wolfsburg": 1522.6869445297282,
+    "Werder Bremen": 1518.619207630118,
+    "Bournemouth": 1543.7883808449706,
+    "Aston Villa": 1593.464946850159,
+    "Leeds": 1399.8647532585633,
+    "Wolves": 1449.601405744678,
+    "Newcastle": 1574.622399361033,
+    "Nott'm Forest": 1515.7246368875474,
+    "Tottenham": 1559.161765877818,
+    "Southampton": 1355.2742393107083,
+    "Dortmund": 1613.4447616395896,
+    "Leverkusen": 1703.1114984557917,
+    "Everton": 1483.727327886584,
+    "Chelsea": 1632.4478303194774,
+    "Union Berlin": 1492.4118790341668,
+    "Hertha": 1421.9729283558327,
+    "Clermont": 1458.1017078637299,
+    "Paris SG": 1740.4375706141407,
+    "Bochum": 1383.1314533925297,
+    "Mainz": 1525.9449719889665,
+    "Augsburg": 1476.7262632190325,
+    "Freiburg": 1522.9657924512803,
+    "Fulham": 1537.4299581046187,
+    "Liverpool": 1714.586896100541,
+    "Strasbourg": 1479.9756565927769,
+    "Monaco": 1659.1089100571244,
+    "M'gladbach": 1482.6475182262104,
+    "Hoffenheim": 1499.879095706318,
+    "Lille": 1637.583813911205,
+    "Auxerre": 1495.8531185105314,
+    "Toulouse": 1539.574498380824,
+    "Nice": 1599.399122772835,
+    "West Ham": 1507.8171359919502,
+    "Man City": 1714.280588479625,
+    "Man United": 1553.0410245709736,
+    "Brighton": 1558.5788365484957,
+    "Leicester": 1425.7000247260696,
+    "Brentford": 1512.6650509421909,
+    "Angers": 1404.4085737545263,
+    "Nantes": 1451.4409651121323,
+    "Montpellier": 1482.0036814597195,
+    "Troyes": 1370.7235389751586,
+    "Rennes": 1525.7998421136365,
+    "Lorient": 1465.141839727766,
+    "Marseille": 1627.2575206123572,
+    "Reims": 1531.8842335073666,
+    "FC Koln": 1438.1670826717718,
+    "Schalke 04": 1441.6480718373457,
+    "Stuttgart": 1609.4762332897012,
+    "RB Leipzig": 1630.177777214813,
+    "Lens": 1603.0819852038087,
+    "Brest": 1554.33142352136,
+    "Osasuna": 1537.1171873444803,
+    "Sevilla": 1493.9992545698026,
+    "Monza": 1472.014031093035,
+    "Torino": 1517.4540685974866,
+    "Lecce": 1448.9633675116854,
+    "Inter": 1731.4573768479866,
+    "Sampdoria": 1346.0017722641276,
+    "Atalanta": 1669.8125558334514,
+    "Barcelona": 1721.9737961901665,
+    "Vallecano": 1478.76204406157,
+    "Celta": 1495.4308465091742,
+    "Espanol": 1442.8287535427057,
+    "Valladolid": 1419.8326979237193,
+    "Villarreal": 1609.926192644219,
+    "Milan": 1630.751232147127,
+    "Udinese": 1488.4831275451186,
+    "Cadiz": 1449.8229119298524,
+    "Sociedad": 1587.2895632115076,
+    "Valencia": 1460.434095762189,
+    "Girona": 1589.296404048954,
+    "Salernitana": 1362.7806311468544,
+    "Roma": 1543.6478833222557,
+    "Fiorentina": 1618.481755904491,
+    "Cremonese": 1406.8896538802742,
+    "Lazio": 1638.379411868532,
+    "Bologna": 1612.3925615373494,
+    "Spezia": 1421.636744703801,
+    "Empoli": 1503.2086148924875,
+    "Almeria": 1403.133166985839,
+    "Real Madrid": 1749.3618165073137,
+    "Ath Bilbao": 1611.9330801153967,
+    "Mallorca": 1511.7290312732482,
+    "Verona": 1433.2190797386538,
+    "Napoli": 1633.4583349654993,
+    "Juventus": 1642.7940279826228,
+    "Sassuolo": 1426.7012669446785,
+    "Getafe": 1446.8858767056984,
+    "Ath Madrid": 1673.794625368162,
+    "Betis": 1551.8540069287537,
+    "Elche": 1417.1350726309827,
+    "Burnley": 1385.6395961792248,
+    "Sheffield United": 1336.5574426022981,
+    "Las Palmas": 1491.7440297031071,
+    "Luton": 1385.249937621041,
+    "Metz": 1440.499610657418,
+    "Le Havre": 1439.6885820909883,
+    "Granada": 1366.7913473399258,
+    "Alaves": 1477.5498033221863,
+    "Frosinone": 1448.0282775605212,
+    "Genoa": 1502.4657191182885,
+    "Heidenheim": 1460.2896718271752,
+    "Darmstadt": 1362.2803965831279,
+    "Cagliari": 1467.331957641845,
+    "Ipswich": 1427.5029123663533,
+    "St Etienne": 1457.8750799486904,
+    "Leganes": 1468.0643125400136,
+    "Parma": 1495.62308140577,
+    "Venezia": 1437.236865821287,
+    "Como": 1460.9368650789936,
+    "Holstein Kiel": 1404.581863874641,
+    "St Pauli": 1456.2958749305328
+  },
+  "last_match": {
+    "Crystal Palace": "2024-12-07T00:00:00",
+    "Arsenal": "2024-12-08T00:00:00",
+    "Lyon": "2024-12-07T00:00:00",
+    "Ajaccio": "2023-06-03T00:00:00",
+    "Ein Frankfurt": "2024-12-07T00:00:00",
+    "Bayern Munich": "2024-12-07T00:00:00",
+    "Wolfsburg": "2024-11-30T00:00:00",
+    "Werder Bremen": "2024-12-07T00:00:00",
+    "Bournemouth": "2024-12-08T00:00:00",
+    "Aston Villa": "2024-12-07T00:00:00",
+    "Leeds": "2023-05-28T00:00:00",
+    "Wolves": "2024-12-04T00:00:00",
+    "Newcastle": "2024-12-07T00:00:00",
+    "Nott'm Forest": "2024-12-07T00:00:00",
+    "Tottenham": "2024-12-08T00:00:00",
+    "Southampton": "2024-12-07T00:00:00",
+    "Dortmund": "2024-12-07T00:00:00",
+    "Leverkusen": "2024-12-07T00:00:00",
+    "Everton": "2024-12-04T00:00:00",
+    "Chelsea": "2024-12-08T00:00:00",
+    "Union Berlin": "2024-12-06T00:00:00",
+    "Hertha": "2023-05-27T00:00:00",
+    "Clermont": "2024-05-19T00:00:00",
+    "Paris SG": "2024-12-06T00:00:00",
+    "Bochum": "2024-12-07T00:00:00",
+    "Mainz": "2024-12-01T00:00:00",
+    "Augsburg": "2024-12-07T00:00:00",
+    "Freiburg": "2024-11-30T00:00:00",
+    "Fulham": "2024-12-08T00:00:00",
+    "Liverpool": "2024-12-04T00:00:00",
+    "Strasbourg": "2024-12-08T00:00:00",
+    "Monaco": "2024-12-07T00:00:00",
+    "M'gladbach": "2024-12-07T00:00:00",
+    "Hoffenheim": "2024-12-01T00:00:00",
+    "Lille": "2024-12-06T00:00:00",
+    "Auxerre": "2024-12-06T00:00:00",
+    "Toulouse": "2024-12-07T00:00:00",
+    "Nice": "2024-12-07T00:00:00",
+    "West Ham": "2024-12-03T00:00:00",
+    "Man City": "2024-12-07T00:00:00",
+    "Man United": "2024-12-07T00:00:00",
+    "Brighton": "2024-12-05T00:00:00",
+    "Leicester": "2024-12-03T00:00:00",
+    "Brentford": "2024-12-07T00:00:00",
+    "Angers": "2024-12-07T00:00:00",
+    "Nantes": "2024-11-30T00:00:00",
+    "Montpellier": "2024-12-01T00:00:00",
+    "Troyes": "2023-06-03T00:00:00",
+    "Rennes": "2024-11-30T00:00:00",
+    "Lorient": "2024-05-19T00:00:00",
+    "Marseille": "2024-12-08T00:00:00",
+    "Reims": "2024-12-08T00:00:00",
+    "FC Koln": "2024-05-18T00:00:00",
+    "Schalke 04": "2023-05-27T00:00:00",
+    "Stuttgart": "2024-12-06T00:00:00",
+    "RB Leipzig": "2024-12-07T00:00:00",
+    "Lens": "2024-11-29T00:00:00",
+    "Brest": "2024-12-06T00:00:00",
+    "Osasuna": "2024-12-02T00:00:00",
+    "Sevilla": "2024-12-02T00:00:00",
+    "Monza": "2024-11-30T00:00:00",
+    "Torino": "2024-12-07T00:00:00",
+    "Lecce": "2024-12-07T00:00:00",
+    "Inter": "2024-12-06T00:00:00",
+    "Sampdoria": "2023-06-04T00:00:00",
+    "Atalanta": "2024-12-06T00:00:00",
+    "Barcelona": "2024-12-07T00:00:00",
+    "Vallecano": "2024-12-07T00:00:00",
+    "Celta": "2024-12-06T00:00:00",
+    "Espanol": "2024-11-30T00:00:00",
+    "Valladolid": "2024-12-07T00:00:00",
+    "Villarreal": "2024-12-01T00:00:00",
+    "Milan": "2024-12-06T00:00:00",
+    "Udinese": "2024-12-01T00:00:00",
+    "Cadiz": "2024-05-25T00:00:00",
+    "Sociedad": "2024-12-01T00:00:00",
+    "Valencia": "2024-12-07T00:00:00",
+    "Girona": "2024-12-07T00:00:00",
+    "Salernitana": "2024-05-25T00:00:00",
+    "Roma": "2024-12-07T00:00:00",
+    "Fiorentina": "2024-11-24T00:00:00",
+    "Cremonese": "2023-06-03T00:00:00",
+    "Lazio": "2024-12-08T00:00:00",
+    "Bologna": "2024-12-07T00:00:00",
+    "Spezia": "2023-06-04T00:00:00",
+    "Empoli": "2024-12-08T00:00:00",
+    "Almeria": "2024-05-25T00:00:00",
+    "Real Madrid": "2024-12-07T00:00:00",
+    "Ath Bilbao": "2024-12-04T00:00:00",
+    "Mallorca": "2024-12-06T00:00:00",
+    "Verona": "2024-12-08T00:00:00",
+    "Napoli": "2024-12-08T00:00:00",
+    "Juventus": "2024-12-07T00:00:00",
+    "Sassuolo": "2024-05-26T00:00:00",
+    "Getafe": "2024-12-01T00:00:00",
+    "Ath Madrid": "2024-11-30T00:00:00",
+    "Betis": "2024-12-07T00:00:00",
+    "Elche": "2023-06-04T00:00:00",
+    "Burnley": "2024-05-19T00:00:00",
+    "Sheffield United": "2024-05-19T00:00:00",
+    "Las Palmas": "2024-12-07T00:00:00",
+    "Luton": "2024-05-19T00:00:00",
+    "Metz": "2024-05-19T00:00:00",
+    "Le Havre": "2024-12-07T00:00:00",
+    "Granada": "2024-05-24T00:00:00",
+    "Alaves": "2024-11-30T00:00:00",
+    "Frosinone": "2024-05-26T00:00:00",
+    "Genoa": "2024-12-07T00:00:00",
+    "Heidenheim": "2024-12-07T00:00:00",
+    "Darmstadt": "2024-05-18T00:00:00",
+    "Cagliari": "2024-11-29T00:00:00",
+    "Ipswich": "2024-12-08T00:00:00",
+    "St Etienne": "2024-12-08T00:00:00",
+    "Leganes": "2024-11-30T00:00:00",
+    "Parma": "2024-12-06T00:00:00",
+    "Venezia": "2024-12-08T00:00:00",
+    "Como": "2024-12-08T00:00:00",
+    "Holstein Kiel": "2024-12-07T00:00:00",
+    "St Pauli": "2024-12-07T00:00:00"
+  },
+  "matches_played": {
+    "Crystal Palace": 91,
+    "Arsenal": 91,
+    "Lyon": 86,
+    "Ajaccio": 38,
+    "Ein Frankfurt": 81,
+    "Bayern Munich": 81,
+    "Wolfsburg": 80,
+    "Werder Bremen": 81,
+    "Bournemouth": 91,
+    "Aston Villa": 91,
+    "Leeds": 38,
+    "Wolves": 90,
+    "Newcastle": 91,
+    "Nott'm Forest": 91,
+    "Tottenham": 91,
+    "Southampton": 53,
+    "Dortmund": 81,
+    "Leverkusen": 81,
+    "Everton": 90,
+    "Chelsea": 91,
+    "Union Berlin": 81,
+    "Hertha": 34,
+    "Clermont": 72,
+    "Paris SG": 86,
+    "Bochum": 81,
+    "Mainz": 80,
+    "Augsburg": 81,
+    "Freiburg": 80,
+    "Fulham": 91,
+    "Liverpool": 90,
+    "Strasbourg": 86,
+    "Monaco": 86,
+    "M'gladbach": 81,
+    "Hoffenheim": 80,
+    "Lille": 86,
+    "Auxerre": 52,
+    "Toulouse": 86,
+    "Nice": 86,
+    "West Ham": 90,
+    "Man City": 91,
+    "Man United": 91,
+    "Brighton": 90,
+    "Leicester": 52,
+    "Brentford": 91,
+    "Angers": 52,
+    "Nantes": 85,
+    "Montpellier": 85,
+    "Troyes": 38,
+    "Rennes": 85,
+    "Lorient": 72,
+    "Marseille": 86,
+    "Reims": 86,
+    "FC Koln": 68,
+    "Schalke 04": 34,
+    "Stuttgart": 81,
+    "RB Leipzig": 81,
+    "Lens": 85,
+    "Brest": 86,
+    "Osasuna": 91,
+    "Sevilla": 91,
+    "Monza": 90,
+    "Torino": 91,
+    "Lecce": 91,
+    "Inter": 90,
+    "Sampdoria": 38,
+    "Atalanta": 91,
+    "Barcelona": 93,
+    "Vallecano": 91,
+    "Celta": 92,
+    "Espanol": 52,
+    "Valladolid": 54,
+    "Villarreal": 90,
+    "Milan": 90,
+    "Udinese": 90,
+    "Cadiz": 76,
+    "Sociedad": 91,
+    "Valencia": 90,
+    "Girona": 92,
+    "Salernitana": 76,
+    "Roma": 91,
+    "Fiorentina": 89,
+    "Cremonese": 38,
+    "Lazio": 91,
+    "Bologna": 90,
+    "Spezia": 38,
+    "Empoli": 91,
+    "Almeria": 76,
+    "Real Madrid": 92,
+    "Ath Bilbao": 92,
+    "Mallorca": 93,
+    "Verona": 91,
+    "Napoli": 91,
+    "Juventus": 91,
+    "Sassuolo": 76,
+    "Getafe": 91,
+    "Ath Madrid": 91,
+    "Betis": 92,
+    "Elche": 38,
+    "Burnley": 38,
+    "Sheffield United": 38,
+    "Las Palmas": 54,
+    "Luton": 38,
+    "Metz": 34,
+    "Le Havre": 48,
+    "Granada": 38,
+    "Alaves": 53,
+    "Frosinone": 38,
+    "Genoa": 53,
+    "Heidenheim": 47,
+    "Darmstadt": 34,
+    "Cagliari": 52,
+    "Ipswich": 15,
+    "St Etienne": 14,
+    "Leganes": 15,
+    "Parma": 15,
+    "Venezia": 15,
+    "Como": 15,
+    "Holstein Kiel": 13,
+    "St Pauli": 13
+  },
+  "form_history": {
+    "Crystal Palace": [
+      {
+        "points": 0.0,
+        "expected_points": 1.3960879510452986
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.8580787808523402
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.233117850665569
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.2891652011468808
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.9286802790315103
+      }
+    ],
+    "Arsenal": [
+      {
+        "points": 1.0,
+        "expected_points": 1.4664350906716443
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.041448295076174
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.693142915561606
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9357546947334194
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.719537405094059
+      }
+    ],
+    "Lyon": [
+      {
+        "points": 1.0,
+        "expected_points": 1.0855238422738505
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9401079762163724
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.402977907392991
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5342254446992944
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7764799384950578
+      }
+    ],
+    "Ajaccio": [
+      {
+        "points": 1.0,
+        "expected_points": 1.114205558975659
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.5120885396169014
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9313229936392335
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.5012832132327167
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.8062698426886348
+      }
+    ],
+    "Ein Frankfurt": [
+      {
+        "points": 3.0,
+        "expected_points": 2.014875080835944
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.052304393812079
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7507003279100413
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.606994484246274
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.9038266263634382
+      }
+    ],
+    "Bayern Munich": [
+      {
+        "points": 3.0,
+        "expected_points": 1.9517412310196338
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.789325495269184
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.088282759015025
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.4026424000603355
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.1393697278440236
+      }
+    ],
+    "Wolfsburg": [
+      {
+        "points": 1.0,
+        "expected_points": 1.2398104070981408
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.5346590732160528
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.1450444207836443
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.4496384970628775
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.8158631737343071
+      }
+    ],
+    "Werder Bremen": [
+      {
+        "points": 0.0,
+        "expected_points": 1.318985230121483
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7542831907991947
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9635701539967279
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.250198429356504
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5570158721167693
+      }
+    ],
+    "Bournemouth": [
+      {
+        "points": 0.0,
+        "expected_points": 1.3177344531186617
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3927382040927558
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.293532804984058
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.3713971692130191
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.4967593113409907
+      }
+    ],
+    "Aston Villa": [
+      {
+        "points": 0.0,
+        "expected_points": 0.8666676665906222
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.861485850025984
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0913832812778388
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6921769626188239
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.0969830930772133
+      }
+    ],
+    "Leeds": [
+      {
+        "points": 0.0,
+        "expected_points": 0.9641801172390246
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.5356212917673793
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.9215997136722685
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.000082087528696
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1631747398493595
+      }
+    ],
+    "Wolves": [
+      {
+        "points": 1.0,
+        "expected_points": 1.332461578163345
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7322091047869645
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.9121028206572016
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.385156911759744
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.165025752991336
+      }
+    ],
+    "Newcastle": [
+      {
+        "points": 3.0,
+        "expected_points": 1.3691446639800637
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.8063562830758635
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.455671806060243
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1050194824843333
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.4165776278140156
+      }
+    ],
+    "Nott'm Forest": [
+      {
+        "points": 0.0,
+        "expected_points": 1.3069233028938794
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6838261207348799
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6781653063858122
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6820505167873965
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.9671817783390044
+      }
+    ],
+    "Tottenham": [
+      {
+        "points": 0.0,
+        "expected_points": 1.9762336439603323
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.7041020217490401
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.7305538812215442
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3050478095185243
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3310193434927955
+      }
+    ],
+    "Southampton": [
+      {
+        "points": 0.0,
+        "expected_points": 0.9810079701240614
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6022581188951741
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.612177304425924
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7951940024190073
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6295037868738478
+      }
+    ],
+    "Dortmund": [
+      {
+        "points": 3.0,
+        "expected_points": 1.302643961021271
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5579846199810554
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.762445854678428
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.2787617582833022
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.5474707397038319
+      }
+    ],
+    "Leverkusen": [
+      {
+        "points": 1.0,
+        "expected_points": 1.7950851098020677
+      },
+      {
+        "points": 1.0,
+        "expected_points": 2.045941692023898
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.1020016609332397
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7464045492603062
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.1198021751959613
+      }
+    ],
+    "Everton": [
+      {
+        "points": 0.0,
+        "expected_points": 1.6762143212452925
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.098406296787892
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.444543801391289
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9310899297053374
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.532587244595958
+      }
+    ],
+    "Chelsea": [
+      {
+        "points": 1.0,
+        "expected_points": 1.2237134562501533
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6803506595790916
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6136297894300191
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.926799351718449
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.3398926814783607
+      }
+    ],
+    "Union Berlin": [
+      {
+        "points": 0.0,
+        "expected_points": 0.7710650386296622
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.5229074399292049
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2383699599169875
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9676259940835926
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8484001866500237
+      }
+    ],
+    "Hertha": [
+      {
+        "points": 0.0,
+        "expected_points": 0.6346752364259304
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.2948159917061357
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8532491208853995
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.3747630058707352
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.7970750760992991
+      }
+    ],
+    "Clermont": [
+      {
+        "points": 0.0,
+        "expected_points": 0.847788157001214
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.3776399001760358
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7460946573391779
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1309351002333041
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.239820645510539
+      }
+    ],
+    "Paris SG": [
+      {
+        "points": 3.0,
+        "expected_points": 1.935536073060246
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.100261170723427
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.065173995177683
+      },
+      {
+        "points": 1.0,
+        "expected_points": 2.25508550842155
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.9017907516155907
+      }
+    ],
+    "Bochum": [
+      {
+        "points": 0.0,
+        "expected_points": 0.7097377474921323
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.6794391975357792
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6570458608350955
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9449266308575269
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.143010128110612
+      }
+    ],
+    "Mainz": [
+      {
+        "points": 1.0,
+        "expected_points": 1.629567946929206
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.0724968988763415
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.1421336305700447
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.4331130519867676
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5649089587257943
+      }
+    ],
+    "Augsburg": [
+      {
+        "points": 1.0,
+        "expected_points": 1.163165219337567
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.5107328602395167
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6380286153954817
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7704088086934666
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.8173638708065856
+      }
+    ],
+    "Freiburg": [
+      {
+        "points": 0.0,
+        "expected_points": 0.8204280113700871
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.634135080621725
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1737014205972125
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9524662884492426
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5688455960630583
+      }
+    ],
+    "Fulham": [
+      {
+        "points": 3.0,
+        "expected_points": 1.2843162094062937
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.8049649542342239
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.9825662452671602
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.388525379120364
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.9929260427806612
+      }
+    ],
+    "Liverpool": [
+      {
+        "points": 3.0,
+        "expected_points": 1.9546274291155712
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8525271665252219
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.124755048486182
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5327475332928695
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.5987599705468098
+      }
+    ],
+    "Strasbourg": [
+      {
+        "points": 0.0,
+        "expected_points": 1.3943107511255983
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.105398301896859
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8457323765573476
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9776176920746662
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.356922529920792
+      }
+    ],
+    "Monaco": [
+      {
+        "points": 0.0,
+        "expected_points": 2.200875460156152
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5983460696403498
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8108648696027054
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2931527490294923
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8032010153282456
+      }
+    ],
+    "M'gladbach": [
+      {
+        "points": 3.0,
+        "expected_points": 1.3545767913893474
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.7070524105159398
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6343607591319325
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1322896366955288
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1516325082295795
+      }
+    ],
+    "Hoffenheim": [
+      {
+        "points": 1.0,
+        "expected_points": 1.1755232869409065
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.688436790105338
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1845723520314306
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.0305029528540772
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1358612943480495
+      }
+    ],
+    "Lille": [
+      {
+        "points": 1.0,
+        "expected_points": 1.620002335918047
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.2519927375648618
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8712409429263461
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.685384237714939
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.758287959596446
+      }
+    ],
+    "Auxerre": [
+      {
+        "points": 3.0,
+        "expected_points": 1.2897976733736902
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.8330693271221676
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8127753700839944
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0567781569772936
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.8193259917202524
+      }
+    ],
+    "Toulouse": [
+      {
+        "points": 3.0,
+        "expected_points": 1.4423284614820897
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.1709967443566713
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6606455923252519
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6511268254385174
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.913782304586362
+      }
+    ],
+    "Nice": [
+      {
+        "points": 3.0,
+        "expected_points": 1.1881642624980253
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.4339107930308708
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8743470120708308
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1635547288333954
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9712314592327502
+      }
+    ],
+    "West Ham": [
+      {
+        "points": 0.0,
+        "expected_points": 1.2154619716701345
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.6059784529459922
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.9107778145485577
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0176633340997518
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5403051142451953
+      }
+    ],
+    "Man City": [
+      {
+        "points": 0.0,
+        "expected_points": 1.7883294598373163
+      },
+      {
+        "points": 0.0,
+        "expected_points": 2.0206595558384675
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1648818564406878
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.043267182965057
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.7875344731880096
+      }
+    ],
+    "Man United": [
+      {
+        "points": 3.0,
+        "expected_points": 1.8726863173415063
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.5344382955225468
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7849971678523677
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7865373993770276
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.7468751918420593
+      }
+    ],
+    "Brighton": [
+      {
+        "points": 0.0,
+        "expected_points": 0.7682691137102979
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.9279251042962227
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.28714686605208
+      },
+      {
+        "points": 1.0,
+        "expected_points": 2.114650251462502
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2906989995089777
+      }
+    ],
+    "Leicester": [
+      {
+        "points": 1.0,
+        "expected_points": 1.210212619040153
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8473276545773915
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.029607794476448
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9212053858665937
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.1580886222850246
+      }
+    ],
+    "Brentford": [
+      {
+        "points": 3.0,
+        "expected_points": 1.356094173116389
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.2427937940317708
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.795399388497992
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.018566312698093
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.2668856562196165
+      }
+    ],
+    "Angers": [
+      {
+        "points": 3.0,
+        "expected_points": 0.5273335078027671
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6262904985481326
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.904661407162358
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.0038907594241568
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9391720125625637
+      }
+    ],
+    "Nantes": [
+      {
+        "points": 0.0,
+        "expected_points": 1.0625236354598724
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.114068449904872
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7822451173299063
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5557914427859711
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.4737744346905992
+      }
+    ],
+    "Montpellier": [
+      {
+        "points": 0.0,
+        "expected_points": 1.489529714231076
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.328535619064382
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.1940996466819676
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2149461403158939
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.0249114023542976
+      }
+    ],
+    "Troyes": [
+      {
+        "points": 0.0,
+        "expected_points": 0.768673312755811
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7090092557998414
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1427981038626769
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.268977957979338
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.8610313517258783
+      }
+    ],
+    "Rennes": [
+      {
+        "points": 3.0,
+        "expected_points": 1.8581570291603593
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.389595342496028
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5259285362415032
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8487158422982857
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6494518418235693
+      }
+    ],
+    "Lorient": [
+      {
+        "points": 0.0,
+        "expected_points": 0.817629586682171
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2981057762691552
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8001422893043479
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8402671911943826
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.4479691319246486
+      }
+    ],
+    "Marseille": [
+      {
+        "points": 3.0,
+        "expected_points": 1.5888606255864377
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.8875180770792996
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.125822918290444
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.3856090699075412
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6522320341401278
+      }
+    ],
+    "Reims": [
+      {
+        "points": 0.0,
+        "expected_points": 1.2447141705988845
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.4224775468974573
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.278476886869027
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3479369462988169
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.317051081266668
+      }
+    ],
+    "FC Koln": [
+      {
+        "points": 0.0,
+        "expected_points": 1.8044642714273016
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.008000587819959
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.2937016392299183
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.437360284531982
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0153580106975744
+      }
+    ],
+    "Schalke 04": [
+      {
+        "points": 3.0,
+        "expected_points": 1.3720570811388035
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.8611218453899716
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7534507931791687
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.3724397912947115
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7553989158297414
+      }
+    ],
+    "Stuttgart": [
+      {
+        "points": 1.0,
+        "expected_points": 0.9215042424724742
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.655951176209631
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.0688545965259433
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.4359890648171891
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8715696235522394
+      }
+    ],
+    "RB Leipzig": [
+      {
+        "points": 0.0,
+        "expected_points": 1.374279465960028
+      },
+      {
+        "points": 1.0,
+        "expected_points": 2.017631637673866
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.6793906572941137
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.905383431052393
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7995593591649535
+      }
+    ],
+    "Lens": [
+      {
+        "points": 0.0,
+        "expected_points": 1.5173037969990988
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7867488208140867
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9401921296553446
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5759618011758156
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.3244427022035077
+      }
+    ],
+    "Brest": [
+      {
+        "points": 0.0,
+        "expected_points": 1.5066986669164308
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.500019442084895
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9064823873881506
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7358086890245032
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9563994186672822
+      }
+    ],
+    "Osasuna": [
+      {
+        "points": 3.0,
+        "expected_points": 1.0074185052826548
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8390840163081403
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6783774483987136
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.2854313001624935
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.2950685911159097
+      }
+    ],
+    "Sevilla": [
+      {
+        "points": 3.0,
+        "expected_points": 1.3312265049719119
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3836516756778547
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2866148424078476
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5593317099639286
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.383328502272125
+      }
+    ],
+    "Monza": [
+      {
+        "points": 0.0,
+        "expected_points": 0.8033845244458468
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0742686138055941
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.073345068613966
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.0107685505799864
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.2057510291351352
+      }
+    ],
+    "Torino": [
+      {
+        "points": 0.0,
+        "expected_points": 1.281900494678358
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8414928533642752
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.7005126579853929
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.148725149981999
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1465310341246633
+      }
+    ],
+    "Lecce": [
+      {
+        "points": 0.0,
+        "expected_points": 0.7285954888595751
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.3124993056038239
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.1081537822892682
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.9606811815524545
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9937886649352963
+      }
+    ],
+    "Inter": [
+      {
+        "points": 3.0,
+        "expected_points": 1.8448368289792112
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.172693717086481
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.820201922851594
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9698515681628421
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.10296326284577
+      }
+    ],
+    "Sampdoria": [
+      {
+        "points": 0.0,
+        "expected_points": 0.7329430773010238
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1165983918061329
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6025644378196209
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.071680970278764
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.4803898426166157
+      }
+    ],
+    "Atalanta": [
+      {
+        "points": 3.0,
+        "expected_points": 1.1249239613531
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9474575895707886
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.678380910871511
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5532794011964457
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6350463960389368
+      }
+    ],
+    "Barcelona": [
+      {
+        "points": 0.0,
+        "expected_points": 1.7214858435977083
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.9065946528546944
+      },
+      {
+        "points": 0.0,
+        "expected_points": 2.1707564699197075
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7284532628943643
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.6994121655135506
+      }
+    ],
+    "Vallecano": [
+      {
+        "points": 3.0,
+        "expected_points": 1.5427633586106586
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.6494009102730904
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1409143954384624
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1684094317664133
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.11783860640314
+      }
+    ],
+    "Celta": [
+      {
+        "points": 3.0,
+        "expected_points": 1.5739508908721689
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.918617084378688
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.8146954309515378
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3646707506470839
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.4094426571176522
+      }
+    ],
+    "Espanol": [
+      {
+        "points": 0.0,
+        "expected_points": 0.8422357246741846
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3396385056333138
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.4822304316919917
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7486392696596662
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.3106402065173561
+      }
+    ],
+    "Valladolid": [
+      {
+        "points": 0.0,
+        "expected_points": 0.8795380881394362
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.0998554980665374
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1807816941379339
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8283340199920313
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9353460240266911
+      }
+    ],
+    "Villarreal": [
+      {
+        "points": 1.0,
+        "expected_points": 1.9688516137919256
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6319134110395275
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9093466737259528
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.394769148113265
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.5820285731084278
+      }
+    ],
+    "Milan": [
+      {
+        "points": 3.0,
+        "expected_points": 1.632215740797207
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.7397113883549005
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.450855412914902
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9157916921711244
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0716554001668839
+      }
+    ],
+    "Udinese": [
+      {
+        "points": 0.0,
+        "expected_points": 1.3927190988962461
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1503644082047595
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7752132703005211
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1511388220325112
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5467621930921767
+      }
+    ],
+    "Cadiz": [
+      {
+        "points": 0.0,
+        "expected_points": 0.4893810569626935
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.3433725541925474
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.9259361216406743
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.6478795579547556
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3881316780063584
+      }
+    ],
+    "Sociedad": [
+      {
+        "points": 0.0,
+        "expected_points": 1.70408976865779
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.294797263309844
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.9910952093913308
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2450015810714938
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.617410455292605
+      }
+    ],
+    "Valencia": [
+      {
+        "points": 0.0,
+        "expected_points": 1.7690453283810426
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.174133876240169
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.187856167168787
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0404109891157498
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5847284072194225
+      }
+    ],
+    "Girona": [
+      {
+        "points": 3.0,
+        "expected_points": 1.827064369897623
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5598350073878398
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9748690661756543
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1202995863435654
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1153637924401154
+      }
+    ],
+    "Salernitana": [
+      {
+        "points": 0.0,
+        "expected_points": 0.9498944956997698
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7953262411340589
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.543953552916062
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2543059044441673
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.5234519320095514
+      }
+    ],
+    "Roma": [
+      {
+        "points": 0.0,
+        "expected_points": 1.59577747122103
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.368099588132548
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9005372398667018
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1463883855394679
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7186191374491453
+      }
+    ],
+    "Fiorentina": [
+      {
+        "points": 3.0,
+        "expected_points": 1.5865081357450506
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5457964684018406
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.398941570159777
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9741666101516038
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.687104305321823
+      }
+    ],
+    "Cremonese": [
+      {
+        "points": 3.0,
+        "expected_points": 1.5326524930715442
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7374036168426937
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.267050252404454
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6621677022802137
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.2208273527049163
+      }
+    ],
+    "Lazio": [
+      {
+        "points": 3.0,
+        "expected_points": 1.964036817994901
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6332163456704447
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5709176114838255
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.6684344581693495
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.0953881417154498
+      }
+    ],
+    "Bologna": [
+      {
+        "points": 3.0,
+        "expected_points": 1.9954992400999632
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.30779252623355
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1304080889293264
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.0046455680520254
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.092630426975014
+      }
+    ],
+    "Spezia": [
+      {
+        "points": 0.0,
+        "expected_points": 1.1649671781573896
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.9611983236333079
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.173710888101263
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2754037982224928
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8666781673944635
+      }
+    ],
+    "Empoli": [
+      {
+        "points": 3.0,
+        "expected_points": 1.5678138325232807
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.3624280173478622
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.5480180173612956
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8058236235585592
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.3184545040034583
+      }
+    ],
+    "Almeria": [
+      {
+        "points": 3.0,
+        "expected_points": 0.8856750605115791
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7172336914671098
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7135785953085971
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.9162292984122129
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.2910305050612967
+      }
+    ],
+    "Real Madrid": [
+      {
+        "points": 3.0,
+        "expected_points": 2.0470289757367595
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.9602097845715243
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.227523648541804
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.6581666075809904
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5874414090702824
+      }
+    ],
+    "Ath Bilbao": [
+      {
+        "points": 1.0,
+        "expected_points": 1.5358459820532018
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.6043977535942722
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.4419967081852483
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.528815660514386
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.0502483891477568
+      }
+    ],
+    "Mallorca": [
+      {
+        "points": 0.0,
+        "expected_points": 1.1154537865328982
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.2313726671522054
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.6687523746724873
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9845431871571966
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2729775110254749
+      }
+    ],
+    "Verona": [
+      {
+        "points": 3.0,
+        "expected_points": 1.1077482730843302
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7493211086670355
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7535085466807846
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1625805708375292
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3552208388022708
+      }
+    ],
+    "Napoli": [
+      {
+        "points": 0.0,
+        "expected_points": 1.576949907846219
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.897578339950376
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.817100442232963
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5506923651873605
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.6092684341565786
+      }
+    ],
+    "Juventus": [
+      {
+        "points": 3.0,
+        "expected_points": 1.5488763090567124
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8787588290581376
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.2373117600301433
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.7537583764287734
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.612272137553358
+      }
+    ],
+    "Sassuolo": [
+      {
+        "points": 0.0,
+        "expected_points": 0.8272713990039583
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.6275374732578293
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9464367019792654
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.448133795260064
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.668509460235513
+      }
+    ],
+    "Getafe": [
+      {
+        "points": 1.0,
+        "expected_points": 1.5224241034592023
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1276516245959407
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1404587408482099
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5149839839769255
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.5010250029354697
+      }
+    ],
+    "Ath Madrid": [
+      {
+        "points": 0.0,
+        "expected_points": 1.495385778773648
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.0368425450277297
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5873427885669265
+      },
+      {
+        "points": 3.0,
+        "expected_points": 2.040341714928863
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.8924383142469963
+      }
+    ],
+    "Betis": [
+      {
+        "points": 1.0,
+        "expected_points": 1.1620987892547643
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.7981206644606291
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5070449290622687
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0879081341674695
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.0117987333853984
+      }
+    ],
+    "Elche": [
+      {
+        "points": 3.0,
+        "expected_points": 0.7608118911459643
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.0689381729996295
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1465875287728045
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.9327887138305035
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.3792125628773402
+      }
+    ],
+    "Burnley": [
+      {
+        "points": 3.0,
+        "expected_points": 1.240561273930109
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.7133309373659007
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.025421606233149
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7605342216893733
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.4258345859113946
+      }
+    ],
+    "Sheffield United": [
+      {
+        "points": 0.0,
+        "expected_points": 0.6194633282703732
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6092514240865061
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2580563473123967
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6933425091643242
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8642769024608077
+      }
+    ],
+    "Las Palmas": [
+      {
+        "points": 0.0,
+        "expected_points": 0.6883211397935142
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.0583775015380128
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.4576729800635104
+      },
+      {
+        "points": 3.0,
+        "expected_points": 0.5570206194901237
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.7805132730598556
+      }
+    ],
+    "Luton": [
+      {
+        "points": 0.0,
+        "expected_points": 1.312966423919163
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9619990768216837
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1538948302264767
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8905267659900253
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.177558894262161
+      }
+    ],
+    "Metz": [
+      {
+        "points": 3.0,
+        "expected_points": 1.181363382649117
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0857429243698073
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2913731775480084
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1099314384532377
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7985770803697169
+      }
+    ],
+    "Le Havre": [
+      {
+        "points": 3.0,
+        "expected_points": 1.3429363022862382
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.261831028735216
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.144117593459194
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.7078540461231422
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7521696412955656
+      }
+    ],
+    "Granada": [
+      {
+        "points": 0.0,
+        "expected_points": 0.8248290646217293
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6087296090442761
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0036887935982182
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1971212665101898
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.5752500015620307
+      }
+    ],
+    "Alaves": [
+      {
+        "points": 0.0,
+        "expected_points": 1.1558754316170223
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.2900141379882129
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8120416362824381
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6849062445440066
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.5296715830440175
+      }
+    ],
+    "Frosinone": [
+      {
+        "points": 3.0,
+        "expected_points": 1.765163144616918
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.12044874541516
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7610605559325668
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.000486249120833
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.484616224794482
+      }
+    ],
+    "Genoa": [
+      {
+        "points": 3.0,
+        "expected_points": 1.1349035441778796
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.6601072001070583
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.649684809170514
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.1522715462069484
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.553121533437012
+      }
+    ],
+    "Heidenheim": [
+      {
+        "points": 0.0,
+        "expected_points": 1.407434665403689
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5547663806826968
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6245841134346475
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.097474480861512
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.5879003201874409
+      }
+    ],
+    "Darmstadt": [
+      {
+        "points": 3.0,
+        "expected_points": 0.9125795736230031
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.2120313042251585
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8459276752687432
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1627598819165312
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.5607752207756835
+      }
+    ],
+    "Cagliari": [
+      {
+        "points": 0.0,
+        "expected_points": 1.1818090945741322
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7591487161167496
+      },
+      {
+        "points": 1.0,
+        "expected_points": 0.9739395822071826
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.0581144642824896
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.5353098285719846
+      }
+    ],
+    "Ipswich": [
+      {
+        "points": 3.0,
+        "expected_points": 0.7473146179070654
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1633635411632302
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0316452855887994
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.3903457450460857
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.1969913826981062
+      }
+    ],
+    "St Etienne": [
+      {
+        "points": 3.0,
+        "expected_points": 1.285818690960854
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7823265355652211
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.4764250883801766
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0583303137865165
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0557536803561007
+      }
+    ],
+    "Leganes": [
+      {
+        "points": 3.0,
+        "expected_points": 1.4121425552005782
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.8910270117766403
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.3933682878032871
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7628591839873382
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.1676419117248438
+      }
+    ],
+    "Parma": [
+      {
+        "points": 0.0,
+        "expected_points": 1.5659650222486765
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.1926577836806944
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0314443088775627
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.040706749332611
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6236412669026956
+      }
+    ],
+    "Venezia": [
+      {
+        "points": 0.0,
+        "expected_points": 0.5551127302204426
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5016435137682804
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.5953340604201953
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.7196975821454599
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.4708749125053928
+      }
+    ],
+    "Como": [
+      {
+        "points": 0.0,
+        "expected_points": 1.133226136976496
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.0484466408263535
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0233054834903847
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.4868590171526128
+      },
+      {
+        "points": 1.0,
+        "expected_points": 1.219821528473407
+      }
+    ],
+    "Holstein Kiel": [
+      {
+        "points": 3.0,
+        "expected_points": 1.2746877367814182
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9601852399799627
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.252680999394644
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0606778195627427
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9172482853218918
+      }
+    ],
+    "St Pauli": [
+      {
+        "points": 3.0,
+        "expected_points": 1.0220610531557406
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.9269788251040791
+      },
+      {
+        "points": 0.0,
+        "expected_points": 1.0722885263578772
+      },
+      {
+        "points": 3.0,
+        "expected_points": 1.646917391815806
+      },
+      {
+        "points": 0.0,
+        "expected_points": 0.6071208422115077
+      }
+    ]
+  },
+  "trained": true
+}
